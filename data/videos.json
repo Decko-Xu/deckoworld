@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-11-27T19:46:22-05:00",
-  "updated": "2026-11-27T19:46:22-05:00",
+  "fetchedAt": "2026-11-28T07:43:15-05:00",
+  "updated": "2026-11-28T07:43:15-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/b8_p2VHrSe8",
       "published": "2026-11-28T00:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/b8_p2VHrSe8/hqdefault.jpg",
-      "views": 442,
+      "views": 770,
       "isShort": true,
       "description": "El café amaneció como pedido de Temu: no es lo que esperabas, pero ya llegó para alegrarte el día. Y se fue caminando, colita en alto."
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/MD8SrhBnebU",
       "published": "2026-11-27T21:13:11+00:00",
       "thumb": "https://i2.ytimg.com/vi/MD8SrhBnebU/hqdefault.jpg",
-      "views": 830,
+      "views": 864,
       "isShort": true,
       "description": "Boca arriba, merendando dedos y con esa lengüita a cámara: el más bonito, y punto. Parece un peluche, pero tiene carácter."
     },
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/170NojC6jRo",
       "published": "2026-11-25T19:30:32+00:00",
       "thumb": "https://i2.ytimg.com/vi/170NojC6jRo/hqdefault.jpg",
-      "views": 974,
+      "views": 988,
       "isShort": true,
       "description": "Francesca pregunta cosas a sus suscritores, Ates de dormir todo el día. Trabajo, ni de lejos..."
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/SrO9FfAVnn4",
       "published": "2026-11-25T17:00:25+00:00",
       "thumb": "https://i4.ytimg.com/vi/SrO9FfAVnn4/hqdefault.jpg",
-      "views": 1038,
+      "views": 1041,
       "isShort": true,
       "description": "Muy temprano para confesarlo, pero los mantenidos ya no aguantan más: tienen hambre. La fiestera come, los cuatro arrasan con el plato... y no queda ni una migaja."
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/-nRTktBbEso",
       "published": "2026-11-24T19:45:06+00:00",
       "thumb": "https://i2.ytimg.com/vi/-nRTktBbEso/hqdefault.jpg",
-      "views": 1000,
+      "views": 1001,
       "isShort": true,
       "description": "La familia de mantenidos, toda en el sofá. Siesta general: nadie trabaja, todos duermen."
     },
@@ -80,7 +80,7 @@
       "url": "https://www.youtube.com/shorts/raqWXyxCmsY",
       "published": "2026-11-23T20:55:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/raqWXyxCmsY/hqdefault.jpg",
-      "views": 87,
+      "views": 90,
       "isShort": true,
       "description": "#dji"
     },
@@ -90,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/aYkQ8AjVNr8",
       "published": "2026-11-22T21:37:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/aYkQ8AjVNr8/hqdefault.jpg",
-      "views": 1033,
+      "views": 1035,
       "isShort": true,
       "description": "Los mantenidos se le echaron encima a la fiestera. Trabajo, ni de lejos."
     },
@@ -100,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/0WH2t_-6z5g",
       "published": "2026-11-21T22:15:30+00:00",
       "thumb": "https://i1.ytimg.com/vi/0WH2t_-6z5g/hqdefault.jpg",
-      "views": 1043,
+      "views": 1044,
       "isShort": true,
       "description": "Los mantenidos se le echaron encima a la fiestera. Trabajo, ni de lejos."
     },
@@ -120,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/80z5EfOR16Q",
       "published": "2026-11-20T22:23:52+00:00",
       "thumb": "https://i1.ytimg.com/vi/80z5EfOR16Q/hqdefault.jpg",
-      "views": 991,
+      "views": 992,
       "isShort": true,
       "description": "Francesca lo tiene claro: no tiene trabajo, no paga arriendo, no aporta nada… y aun así está agotada."
     },
@@ -130,7 +130,7 @@
       "url": "https://www.youtube.com/shorts/msfavqMZoEY",
       "published": "2026-11-20T16:45:17+00:00",
       "thumb": "https://i2.ytimg.com/vi/msfavqMZoEY/hqdefault.jpg",
-      "views": 1439,
+      "views": 1441,
       "isShort": true,
       "description": "Los mantenidos se agarraron otra vez: el cremita y el café, sobre la alfombra. El cremita no lo suelta. Pelea de mantenidos, round 3."
     },
@@ -140,7 +140,7 @@
       "url": "https://www.youtube.com/shorts/i2FEdQYLD0o",
       "published": "2026-11-19T21:45:10+00:00",
       "thumb": "https://i2.ytimg.com/vi/i2FEdQYLD0o/hqdefault.jpg",
-      "views": 1051,
+      "views": 1052,
       "isShort": true,
       "description": "Después de atacar el árbol de Navidad, Francesca no descansa: ahora entrena. Muerde, acecha y pega un salto de nivel ninja. El árbol no tiene ninguna oportunidad."
     },
