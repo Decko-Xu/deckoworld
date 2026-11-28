@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-11-28T07:43:15-05:00",
-  "updated": "2026-11-28T07:43:15-05:00",
+  "fetchedAt": "2026-11-28T13:31:44-05:00",
+  "updated": "2026-11-28T13:31:44-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/b8_p2VHrSe8",
       "published": "2026-11-28T00:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/b8_p2VHrSe8/hqdefault.jpg",
-      "views": 770,
+      "views": 776,
       "isShort": true,
       "description": "El café amaneció como pedido de Temu: no es lo que esperabas, pero ya llegó para alegrarte el día. Y se fue caminando, colita en alto."
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/MD8SrhBnebU",
       "published": "2026-11-27T21:13:11+00:00",
       "thumb": "https://i2.ytimg.com/vi/MD8SrhBnebU/hqdefault.jpg",
-      "views": 864,
+      "views": 875,
       "isShort": true,
       "description": "Boca arriba, merendando dedos y con esa lengüita a cámara: el más bonito, y punto. Parece un peluche, pero tiene carácter."
     },
@@ -90,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/aYkQ8AjVNr8",
       "published": "2026-11-22T21:37:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/aYkQ8AjVNr8/hqdefault.jpg",
-      "views": 1035,
+      "views": 1036,
       "isShort": true,
       "description": "Los mantenidos se le echaron encima a la fiestera. Trabajo, ni de lejos."
     },
