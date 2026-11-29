@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-11-29T07:44:21-05:00",
-  "updated": "2026-11-29T07:44:21-05:00",
+  "fetchedAt": "2026-11-29T13:33:22-05:00",
+  "updated": "2026-11-29T13:33:22-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "FtWDwyQ8QSg",
+      "title": "La nueva mantenida 🐱 #Shorts",
+      "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
+      "published": "2026-11-29T16:47:01+00:00",
+      "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
+      "views": 622,
+      "isShort": true,
+      "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
+    },
     {
       "id": "b8_p2VHrSe8",
       "title": "Amanecí como pedido de Temu 😂🐶 #shorts #dog #temu",
       "url": "https://www.youtube.com/shorts/b8_p2VHrSe8",
       "published": "2026-11-28T00:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/b8_p2VHrSe8/hqdefault.jpg",
-      "views": 980,
+      "views": 986,
       "isShort": true,
       "description": "El café amaneció como pedido de Temu: no es lo que esperabas, pero ya llegó para alegrarte el día. Y se fue caminando, colita en alto."
     },
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/MD8SrhBnebU",
       "published": "2026-11-27T21:13:11+00:00",
       "thumb": "https://i2.ytimg.com/vi/MD8SrhBnebU/hqdefault.jpg",
-      "views": 937,
+      "views": 1002,
       "isShort": true,
       "description": "Boca arriba, merendando dedos y con esa lengüita a cámara: el más bonito, y punto. Parece un peluche, pero tiene carácter."
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/170NojC6jRo",
       "published": "2026-11-25T19:30:32+00:00",
       "thumb": "https://i2.ytimg.com/vi/170NojC6jRo/hqdefault.jpg",
-      "views": 1085,
+      "views": 1161,
       "isShort": true,
       "description": "Francesca pregunta cosas a sus suscritores, Ates de dormir todo el día. Trabajo, ni de lejos..."
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/SrO9FfAVnn4",
       "published": "2026-11-25T17:00:25+00:00",
       "thumb": "https://i4.ytimg.com/vi/SrO9FfAVnn4/hqdefault.jpg",
-      "views": 1057,
+      "views": 1058,
       "isShort": true,
       "description": "Muy temprano para confesarlo, pero los mantenidos ya no aguantan más: tienen hambre. La fiestera come, los cuatro arrasan con el plato... y no queda ni una migaja."
     },
@@ -143,16 +153,6 @@
       "views": 1052,
       "isShort": true,
       "description": "Después de atacar el árbol de Navidad, Francesca no descansa: ahora entrena. Muerde, acecha y pega un salto de nivel ninja. El árbol no tiene ninguna oportunidad."
-    },
-    {
-      "id": "8G4sqyLhdY4",
-      "title": "¡Suéltame, gorila! 🥊 #Shorts #dog",
-      "url": "https://www.youtube.com/shorts/8G4sqyLhdY4",
-      "published": "2026-11-19T15:45:11+00:00",
-      "thumb": "https://i1.ytimg.com/vi/8G4sqyLhdY4/hqdefault.jpg",
-      "views": 1004,
-      "isShort": true,
-      "description": "Pelea de mantenidos, round 2. La cremita quedó patas arriba y el dorado no la suelta ni rogándole. Aquí nadie trabaja, pero pelear sí saben."
     }
   ]
 }
