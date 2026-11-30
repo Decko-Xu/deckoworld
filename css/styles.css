@@ -1,29 +1,37 @@
-/* Decko World — primera versión estática
-   Paleta: fondo oscuro + acentos de la bandera de Colombia
+/* Decko World
+   Paleta clara de viaje: mar (turquesa, teal, azul) y arena (beige cálido),
+   con acentos de la bandera de Colombia
    (amarillo #FCD116, azul #003893, rojo #CE1126)
 */
 
 :root {
-  --bg: #07080b;
-  --bg-2: #0d0f14;
-  --bg-card: #12141b;
-  --bg-card-hover: #181b24;
-  --ink: #f4f1ea;
-  --ink-soft: #c8c3b6;
-  --muted: #8e897c;
-  --line: rgba(244, 241, 234, 0.1);
+  --bg: #f4efe4;
+  --bg-2: #e7f5f5;
+  --bg-card: #fffdf8;
+  --bg-card-hover: #f8f3e9;
+  --ink: #163547;
+  --ink-soft: #35586a;
+  --muted: #4f6a6e;
+  --line: rgba(22, 53, 71, 0.14);
   --yellow: #fcd116;
-  --yellow-dim: rgba(252, 209, 22, 0.14);
+  --yellow-dim: rgba(232, 170, 20, 0.18);
+  --accent: #0f6f7a;
+  --accent-soft: #1a8a8c;
+  --sea: #1e6f86;
+  --turquoise: #2bb5b0;
+  --sand: #e8d5b5;
+  --foam: #f7fcfc;
   --blue: #003893;
-  --blue-bright: #3d6fe0;
+  --blue-bright: #1a8aaf;
   --red: #ce1126;
-  --ring: 0 0 0 3px var(--bg), 0 0 0 6px var(--yellow);
+  --on-dark: #f6f3ec;
+  --ring: 0 0 0 3px var(--bg), 0 0 0 6px var(--accent);
   --font-display: "Syne", "Segoe UI", sans-serif;
   --font: "Outfit", "Segoe UI", system-ui, sans-serif;
   --wrap: 1120px;
   --header: 4.25rem;
   --radius: 1.1rem;
-  --shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  --shadow: 0 18px 44px rgba(22, 53, 71, 0.12);
 }
 
 *,
@@ -33,9 +41,10 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header) + 12px);
+  color-scheme: light;
 }
 
-html, body { margin: 0; padding: 0; }
+html, body { margin: 0; padding: 0; overflow-x: hidden; }
 
 body {
   font-family: var(--font);
@@ -52,7 +61,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 a { color: inherit; }
 
 :focus-visible {
-  outline: 3px solid var(--yellow);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
 
@@ -94,7 +103,7 @@ a { color: inherit; }
   position: sticky;
   top: 7px;
   z-index: 50;
-  background: rgba(7, 8, 11, 0.82);
+  background: rgba(244, 239, 228, 0.88);
   backdrop-filter: blur(18px) saturate(1.2);
   -webkit-backdrop-filter: blur(18px) saturate(1.2);
   border-bottom: 1px solid var(--line);
@@ -128,7 +137,7 @@ a { color: inherit; }
 
 .logo em {
   font-style: normal;
-  color: var(--yellow);
+  color: var(--accent);
   font-weight: 700;
 }
 
@@ -166,7 +175,7 @@ a { color: inherit; }
   top: calc(7px + var(--header));
   left: 0;
   right: 0;
-  background: rgba(10, 11, 16, 0.97);
+  background: rgba(247, 252, 252, 0.98);
   border-bottom: 1px solid var(--line);
   padding: 0.75rem 1rem 1.1rem;
   flex-direction: column;
@@ -203,16 +212,18 @@ a { color: inherit; }
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--ink);
-  background: rgba(255,255,255,0.03);
+  background: rgba(255,255,255,0.75);
 }
-.chip-link:hover { border-color: var(--yellow); color: var(--yellow); }
+.chip-link:hover { border-color: var(--accent); color: var(--accent); }
 .chip-link svg { width: 0.95rem; height: 0.95rem; fill: currentColor; }
 
 /* Hero */
 .hero {
   position: relative;
   overflow: hidden;
-  padding: 2.4rem 0 3.2rem;
+  padding: 2.4rem 0 5.2rem;
+  background:
+    linear-gradient(180deg, #cfeaf1 0%, #e7f5f5 46%, #f4efe4 100%);
 }
 
 .hero::before {
@@ -221,9 +232,9 @@ a { color: inherit; }
   inset: -20% -10% auto;
   height: 70%;
   background:
-    radial-gradient(ellipse at 20% 0%, rgba(252, 209, 22, 0.12), transparent 55%),
-    radial-gradient(ellipse at 90% 30%, rgba(0, 56, 147, 0.28), transparent 50%),
-    radial-gradient(ellipse at 70% 80%, rgba(206, 17, 38, 0.12), transparent 45%);
+    radial-gradient(ellipse at 18% 0%, rgba(252, 209, 22, 0.28), transparent 55%),
+    radial-gradient(ellipse at 88% 18%, rgba(43, 181, 176, 0.28), transparent 52%),
+    radial-gradient(ellipse at 70% 80%, rgba(232, 213, 181, 0.55), transparent 48%);
   pointer-events: none;
 }
 
@@ -238,7 +249,7 @@ a { color: inherit; }
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  color: var(--yellow);
+  color: var(--accent);
   font-weight: 600;
   font-size: 0.78rem;
   letter-spacing: 0.16em;
@@ -250,7 +261,7 @@ a { color: inherit; }
   content: "";
   width: 1.6rem;
   height: 2px;
-  background: var(--yellow);
+  background: var(--accent);
 }
 
 .hero h1 {
@@ -264,7 +275,7 @@ a { color: inherit; }
 
 .hero h1 span {
   display: block;
-  color: var(--yellow);
+  color: var(--accent);
 }
 
 .hero-sub {
@@ -317,7 +328,7 @@ a { color: inherit; }
   color: var(--ink);
   border-color: var(--line);
 }
-.btn-ghost:hover { border-color: var(--ink-soft); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
 
 .hero-meta {
   display: flex;
@@ -379,7 +390,14 @@ a { color: inherit; }
 
 /* Sections */
 .section { padding: 3.4rem 0; }
-.section + .section { border-top: 1px solid var(--line); }
+.section { position: relative; }
+.section + .section { border-top: 0; }
+#videos { background: var(--bg); }
+#viajes { background: var(--bg-2); }
+#historias { background: var(--bg); }
+#acerca {
+  background: linear-gradient(180deg, var(--bg) 0%, #e8f3ef 100%);
+}
 
 .section-head {
   display: flex;
@@ -538,7 +556,7 @@ a { color: inherit; }
   top: 0.6rem;
   left: 0.6rem;
   background: rgba(0,0,0,0.72);
-  color: var(--ink);
+  color: var(--on-dark);
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -556,7 +574,7 @@ a { color: inherit; }
   margin: 0;
 }
 .video-card h3 a { text-decoration: none; }
-.video-card h3 a:hover { color: var(--yellow); }
+.video-card h3 a:hover { color: var(--accent); }
 
 .empty-msg {
   color: var(--muted);
@@ -580,7 +598,7 @@ a { color: inherit; }
   flex-direction: column;
   min-height: 100%;
 }
-.travel-card:hover { border-color: rgba(252, 209, 22, 0.35); }
+.travel-card:hover { border-color: rgba(15, 111, 122, 0.4); }
 
 .travel-card.is-placeholder {
   border-style: dashed;
@@ -589,8 +607,8 @@ a { color: inherit; }
       -45deg,
       transparent,
       transparent 8px,
-      rgba(255,255,255,0.015) 8px,
-      rgba(255,255,255,0.015) 16px
+      rgba(15, 111, 122, 0.06) 8px,
+      rgba(15, 111, 122, 0.06) 16px
     ),
     var(--bg-2);
 }
@@ -598,8 +616,8 @@ a { color: inherit; }
 .travel-visual {
   aspect-ratio: 16 / 9;
   background:
-    radial-gradient(circle at 30% 20%, rgba(252,209,22,0.16), transparent 45%),
-    radial-gradient(circle at 80% 80%, rgba(0,56,147,0.35), transparent 50%),
+    radial-gradient(circle at 30% 20%, rgba(252,209,22,0.28), transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(30, 111, 134, 0.28), transparent 50%),
     var(--bg-2);
   position: relative;
   display: block;
@@ -759,7 +777,10 @@ a { color: inherit; }
 .author-portrait img {
   display: block;
   width: 100%;
+  aspect-ratio: 3 / 4;
   height: auto;
+  object-fit: cover;
+  object-position: center 40%;
   border-radius: 0.95rem;
 }
 .author-copy h2 {
@@ -915,16 +936,18 @@ a.stat:focus-visible {
 
 /* Footer */
 .site-footer {
-  border-top: 1px solid var(--line);
+  border-top: 0;
   padding: 0 0 2rem;
-  background: #05060a;
+  background: #000;
+  position: relative;
+  color: #c5d4d8;
 }
 
 .watermark-wrap {
   display: flex;
   justify-content: center;
   background: #000;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 0;
   padding: 0.4rem 0;
 }
 .watermark-wrap img {
@@ -947,10 +970,10 @@ a.stat:focus-visible {
   justify-content: space-between;
   gap: 0.8rem 1.5rem;
   padding-top: 1.3rem;
-  color: var(--muted);
+  color: #9aafb4;
   font-size: 0.85rem;
 }
-.footer-row a { color: var(--ink-soft); text-decoration: none; }
+.footer-row a { color: #d5e4e6; text-decoration: none; }
 .footer-row a:hover { color: var(--yellow); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 0.8rem 1.1rem; }
 
@@ -981,14 +1004,14 @@ a.stat:focus-visible {
   gap: 1rem;
   padding: 0.65rem 0.8rem;
   background: #111;
-  color: var(--ink-soft);
+  color: #c8c3b6;
   font-size: 0.9rem;
 }
-.lightbox-bar strong { color: var(--ink); font-weight: 600; }
+.lightbox-bar strong { color: var(--on-dark); font-weight: 600; }
 .lightbox-close {
   background: transparent;
-  border: 1px solid var(--line);
-  color: var(--ink);
+  border: 1px solid rgba(244, 241, 234, 0.18);
+  color: var(--on-dark);
   border-radius: 999px;
   padding: 0.3rem 0.75rem;
   font: inherit;
@@ -1013,7 +1036,7 @@ body.no-scroll { overflow: hidden; }
 @media (min-width: 720px) {
   .video-grid,
   .travel-grid { grid-template-columns: repeat(2, 1fr); }
-  .hero { padding: 3.2rem 0 4.2rem; }
+  .hero { padding: 3.2rem 0 6rem; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .featured { grid-template-columns: 1.4fr 1fr; align-items: center; }
   .featured-body { padding: 1.4rem 1.4rem 1.4rem 0.2rem; }
@@ -1054,6 +1077,7 @@ body.no-scroll { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .btn, .video-card, .play-icon { transition: none; }
+  .wave, .gull, .hero-foam { animation: none !important; }
 }
 
 button.travel-visual,
@@ -1066,8 +1090,162 @@ button.card-media {
 code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.86em;
-  color: var(--yellow);
-  background: var(--yellow-dim);
+  color: var(--accent);
+  background: rgba(15, 111, 122, 0.1);
   padding: 0.1em 0.35em;
   border-radius: 0.3em;
+}
+
+
+/* --- Decoración de viaje: olas, gaviotas y sellos --- */
+.decor {
+  pointer-events: none;
+  user-select: none;
+}
+
+.hero-gulls,
+.hero-stamps {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hero-grid { z-index: 1; }
+
+.gull {
+  position: absolute;
+  color: var(--sea);
+  opacity: 0.28;
+  animation: gull-drift 9s ease-in-out infinite;
+}
+.gull-1 { width: 3.4rem; top: 12%; left: 8%; opacity: 0.38; animation-delay: -1s; }
+.gull-2 { width: 2.4rem; top: 22%; right: 14%; opacity: 0.32; animation-duration: 11s; animation-delay: -4s; }
+.gull-3 { width: 1.8rem; top: 8%; right: 28%; opacity: 0.26; animation-duration: 8s; animation-delay: -2.5s; }
+.gull-4 { width: 2.8rem; top: 36%; left: 42%; opacity: 0.24; animation-duration: 13s; animation-delay: -6s; }
+
+@keyframes gull-drift {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(14px, -10px); }
+}
+
+.stamp {
+  position: absolute;
+  opacity: 0.22;
+  filter: drop-shadow(0 1px 0 rgba(22, 53, 71, 0.08));
+}
+.stamp-colombia {
+  width: 7.4rem;
+  top: 18%;
+  right: 4%;
+  transform: rotate(12deg);
+  color: #0f6f7a;
+}
+.stamp-huellas {
+  width: 6.6rem;
+  bottom: 22%;
+  left: 2%;
+  transform: rotate(-16deg);
+  color: #7a3b3b;
+}
+.stamp-rd {
+  width: 7.8rem;
+  top: 58%;
+  right: 18%;
+  transform: rotate(8deg);
+  color: #1e6f86;
+  opacity: 0.18;
+}
+
+.wave-break {
+  position: relative;
+  height: 4.5rem;
+  margin-top: -1px;
+  overflow: hidden;
+  line-height: 0;
+  z-index: 2;
+}
+.wave-break svg,
+.hero-waves svg {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 200%;
+  height: 100%;
+  min-width: 2400px;
+}
+.hero-waves {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6.2rem;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.wave {
+  animation: wave-shift 18s linear infinite;
+}
+.wave-2 { animation-duration: 13s; animation-direction: reverse; opacity: 0.85; }
+.wave-3 { animation-duration: 22s; opacity: 0.95; }
+
+@keyframes wave-shift {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.wave-break-sand { background: var(--bg); }
+.wave-break-sea { background: var(--bg-2); }
+.wave-break-hero { background: transparent; }
+
+#viajes .section-stamps,
+#acerca .section-stamps {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+#viajes > .wrap,
+#acerca > .wrap { position: relative; z-index: 1; }
+
+.stamp-viajes {
+  position: absolute;
+  width: 7.2rem;
+  top: 1.6rem;
+  right: 4%;
+  opacity: 0.16;
+  transform: rotate(18deg);
+  color: #0f6f7a;
+}
+.stamp-acerca {
+  position: absolute;
+  width: 6.4rem;
+  bottom: 8%;
+  right: 6%;
+  opacity: 0.15;
+  transform: rotate(-12deg);
+  color: #7a3b3b;
+}
+
+@media (max-width: 719px) {
+  .gull-4, .stamp-rd, .stamp-huellas, .stamp-acerca { display: none; }
+  .stamp-colombia { top: 8%; right: -0.4rem; width: 5.6rem; opacity: 0.16; }
+  .stamp-viajes { width: 5.4rem; top: 0.8rem; right: -0.5rem; }
+  .gull-3 { display: none; }
+  .hero-waves { height: 4.4rem; }
+  .wave-break { height: 3.2rem; }
+}
+
+@media (min-width: 960px) {
+  .hero-waves { height: 7rem; }
+  .wave-break { height: 5.2rem; }
+}
+
+.svg-sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
 }
