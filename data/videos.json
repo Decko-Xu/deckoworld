@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-11-30T07:53:30-05:00",
-  "updated": "2026-11-30T07:53:30-05:00",
+  "fetchedAt": "2026-11-30T13:51:54-05:00",
+  "updated": "2026-11-30T13:51:54-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "Gw2bgW8HAPg",
+      "title": "¡A comer, mantenidos! 🐶 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/Gw2bgW8HAPg",
+      "published": "2026-11-30T16:09:22+00:00",
+      "thumb": "https://i4.ytimg.com/vi/Gw2bgW8HAPg/hqdefault.jpg",
+      "views": 618,
+      "isShort": true,
+      "description": "A comer, tenemos hambre, pero mucha hambre, mantenidos. Este se escondió detrás de la cobija, asomó la cabecita con esos ojotes y ya no hay quien lo baje: ¡se oye el plato!"
+    },
     {
       "id": "FtWDwyQ8QSg",
       "title": "La nueva mantenida 🐱 #Shorts",
       "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
       "published": "2026-11-29T16:47:01+00:00",
       "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
-      "views": 859,
+      "views": 864,
       "isShort": true,
       "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/MD8SrhBnebU",
       "published": "2026-11-27T21:13:11+00:00",
       "thumb": "https://i2.ytimg.com/vi/MD8SrhBnebU/hqdefault.jpg",
-      "views": 1049,
+      "views": 1053,
       "isShort": true,
       "description": "Boca arriba, merendando dedos y con esa lengüita a cámara: el más bonito, y punto. Parece un peluche, pero tiene carácter."
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/170NojC6jRo",
       "published": "2026-11-25T19:30:32+00:00",
       "thumb": "https://i2.ytimg.com/vi/170NojC6jRo/hqdefault.jpg",
-      "views": 1229,
+      "views": 1224,
       "isShort": true,
       "description": "Francesca pregunta cosas a sus suscritores, Ates de dormir todo el día. Trabajo, ni de lejos..."
     },
@@ -90,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/raqWXyxCmsY",
       "published": "2026-11-23T20:55:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/raqWXyxCmsY/hqdefault.jpg",
-      "views": 90,
+      "views": 93,
       "isShort": true,
       "description": "#dji"
     },
@@ -143,16 +153,6 @@
       "views": 1442,
       "isShort": true,
       "description": "Los mantenidos se agarraron otra vez: el cremita y el café, sobre la alfombra. El cremita no lo suelta. Pelea de mantenidos, round 3."
-    },
-    {
-      "id": "i2FEdQYLD0o",
-      "title": "Francesca entrenando para el árbol 🥷🎄 #shorts",
-      "url": "https://www.youtube.com/shorts/i2FEdQYLD0o",
-      "published": "2026-11-19T21:45:10+00:00",
-      "thumb": "https://i2.ytimg.com/vi/i2FEdQYLD0o/hqdefault.jpg",
-      "views": 1052,
-      "isShort": true,
-      "description": "Después de atacar el árbol de Navidad, Francesca no descansa: ahora entrena. Muerde, acecha y pega un salto de nivel ninja. El árbol no tiene ninguna oportunidad."
     }
   ]
 }
