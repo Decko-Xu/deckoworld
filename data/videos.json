@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-11-29T13:33:22-05:00",
-  "updated": "2026-11-29T13:33:22-05:00",
+  "fetchedAt": "2026-11-29T19:40:41-05:00",
+  "updated": "2026-11-29T19:40:41-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
       "published": "2026-11-29T16:47:01+00:00",
       "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
-      "views": 622,
+      "views": 833,
       "isShort": true,
       "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/b8_p2VHrSe8",
       "published": "2026-11-28T00:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/b8_p2VHrSe8/hqdefault.jpg",
-      "views": 986,
+      "views": 993,
       "isShort": true,
       "description": "El café amaneció como pedido de Temu: no es lo que esperabas, pero ya llegó para alegrarte el día. Y se fue caminando, colita en alto."
     },
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/MD8SrhBnebU",
       "published": "2026-11-27T21:13:11+00:00",
       "thumb": "https://i2.ytimg.com/vi/MD8SrhBnebU/hqdefault.jpg",
-      "views": 1002,
+      "views": 1021,
       "isShort": true,
       "description": "Boca arriba, merendando dedos y con esa lengüita a cámara: el más bonito, y punto. Parece un peluche, pero tiene carácter."
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/170NojC6jRo",
       "published": "2026-11-25T19:30:32+00:00",
       "thumb": "https://i2.ytimg.com/vi/170NojC6jRo/hqdefault.jpg",
-      "views": 1161,
+      "views": 1229,
       "isShort": true,
       "description": "Francesca pregunta cosas a sus suscritores, Ates de dormir todo el día. Trabajo, ni de lejos..."
     },
@@ -50,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/SrO9FfAVnn4",
       "published": "2026-11-25T17:00:25+00:00",
       "thumb": "https://i4.ytimg.com/vi/SrO9FfAVnn4/hqdefault.jpg",
-      "views": 1058,
+      "views": 1059,
       "isShort": true,
       "description": "Muy temprano para confesarlo, pero los mantenidos ya no aguantan más: tienen hambre. La fiestera come, los cuatro arrasan con el plato... y no queda ni una migaja."
     },
