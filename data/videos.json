@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-02T08:44:07-05:00",
-  "updated": "2026-12-02T08:44:07-05:00",
+  "fetchedAt": "2026-12-02T14:42:38-05:00",
+  "updated": "2026-12-02T14:42:38-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "uaj4O6G0umw",
+      "title": "Modo Navidad, nivel mantenida 🐱 #Shorts #cat",
+      "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
+      "published": "2026-12-02T18:23:57+00:00",
+      "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
+      "views": 543,
+      "isShort": true,
+      "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
+    },
     {
       "id": "vSEUa-xYNwk",
       "title": "911 Pelea urgente, llegó el café 🐶 #Shorts #dog",
       "url": "https://www.youtube.com/shorts/vSEUa-xYNwk",
       "published": "2026-12-01T21:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/vSEUa-xYNwk/hqdefault.jpg",
-      "views": 863,
+      "views": 860,
       "isShort": true,
       "description": "Se armó la pelea urgente en la cobija: la fiestera está de espaldas y los mantenidos no la sueltan. El café se despierta, camina hasta el montón y entra como árbitro… o como refuerzo. Él dice que se…"
     },
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/pN3Nbf8Ef9I",
       "published": "2026-12-01T15:00:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/pN3Nbf8Ef9I/hqdefault.jpg",
-      "views": 806,
+      "views": 807,
       "isShort": true,
       "description": "Le preguntaron por qué no trabaja y dijo que tenía un problema en la vista. ¿Cuál era? Con esa mirada, la disculpa se entiende sola."
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/Gw2bgW8HAPg",
       "published": "2026-11-30T16:09:22+00:00",
       "thumb": "https://i4.ytimg.com/vi/Gw2bgW8HAPg/hqdefault.jpg",
-      "views": 980,
+      "views": 999,
       "isShort": true,
       "description": "A comer, tenemos hambre, pero mucha hambre, mantenidos. Este se escondió detrás de la cobija, asomó la cabecita con esos ojotes y ya no hay quien lo baje: ¡se oye el plato!"
     },
@@ -50,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
       "published": "2026-11-29T16:47:01+00:00",
       "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
-      "views": 1028,
+      "views": 1035,
       "isShort": true,
       "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
     },
@@ -141,16 +151,6 @@
       "published": "2026-11-22T21:37:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/aYkQ8AjVNr8/hqdefault.jpg",
       "views": 1036,
-      "isShort": true,
-      "description": "Los mantenidos se le echaron encima a la fiestera. Trabajo, ni de lejos."
-    },
-    {
-      "id": "0WH2t_-6z5g",
-      "title": "Cuatro mantenidos contra la fiestera 🐶 #Shorts",
-      "url": "https://www.youtube.com/shorts/0WH2t_-6z5g",
-      "published": "2026-11-21T22:15:30+00:00",
-      "thumb": "https://i1.ytimg.com/vi/0WH2t_-6z5g/hqdefault.jpg",
-      "views": 1044,
       "isShort": true,
       "description": "Los mantenidos se le echaron encima a la fiestera. Trabajo, ni de lejos."
     }
