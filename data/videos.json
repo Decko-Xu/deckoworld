@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-01T14:41:21-05:00",
-  "updated": "2026-12-01T14:41:21-05:00",
+  "fetchedAt": "2026-12-01T20:29:01-05:00",
+  "updated": "2026-12-01T20:29:01-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "vSEUa-xYNwk",
+      "title": "911 Pelea urgente, llegó el café 🐶 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/vSEUa-xYNwk",
+      "published": "2026-12-01T21:00:02+00:00",
+      "thumb": "https://i3.ytimg.com/vi/vSEUa-xYNwk/hqdefault.jpg",
+      "views": 858,
+      "isShort": true,
+      "description": "Se armó la pelea urgente en la cobija: la fiestera está de espaldas y los mantenidos no la sueltan. El café se despierta, camina hasta el montón y entra como árbitro… o como refuerzo. Él dice que se…"
+    },
     {
       "id": "pN3Nbf8Ef9I",
       "title": "Un problema en la vista 👀 #Shorts #Perritos",
       "url": "https://www.youtube.com/shorts/pN3Nbf8Ef9I",
       "published": "2026-12-01T15:00:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/pN3Nbf8Ef9I/hqdefault.jpg",
-      "views": 800,
+      "views": 804,
       "isShort": true,
       "description": "Le preguntaron por qué no trabaja y dijo que tenía un problema en la vista. ¿Cuál era? Con esa mirada, la disculpa se entiende sola."
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/Gw2bgW8HAPg",
       "published": "2026-11-30T16:09:22+00:00",
       "thumb": "https://i4.ytimg.com/vi/Gw2bgW8HAPg/hqdefault.jpg",
-      "views": 790,
+      "views": 794,
       "isShort": true,
       "description": "A comer, tenemos hambre, pero mucha hambre, mantenidos. Este se escondió detrás de la cobija, asomó la cabecita con esos ojotes y ya no hay quien lo baje: ¡se oye el plato!"
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
       "published": "2026-11-29T16:47:01+00:00",
       "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
-      "views": 1016,
+      "views": 1021,
       "isShort": true,
       "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
     },
@@ -60,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/MD8SrhBnebU",
       "published": "2026-11-27T21:13:11+00:00",
       "thumb": "https://i2.ytimg.com/vi/MD8SrhBnebU/hqdefault.jpg",
-      "views": 1073,
+      "views": 1074,
       "isShort": true,
       "description": "Boca arriba, merendando dedos y con esa lengüita a cámara: el más bonito, y punto. Parece un peluche, pero tiene carácter."
     },
@@ -143,16 +153,6 @@
       "views": 1044,
       "isShort": true,
       "description": "Los mantenidos se le echaron encima a la fiestera. Trabajo, ni de lejos."
-    },
-    {
-      "id": "jLpunahT8PM",
-      "title": "Francesca vigilando el árbol de Navidad 🎄 #Shorts",
-      "url": "https://www.youtube.com/shorts/jLpunahT8PM",
-      "published": "2026-11-21T16:00:10+00:00",
-      "thumb": "https://i3.ytimg.com/vi/jLpunahT8PM/hqdefault.jpg",
-      "views": 1070,
-      "isShort": true,
-      "description": "Francesca se plantó de guardia: llegó el árbol de Amazon y nadie lo toca. Hasta que se oyó un ruido..."
     }
   ]
 }
