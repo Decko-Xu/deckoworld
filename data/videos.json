@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-02T20:49:53-05:00",
-  "updated": "2026-12-02T20:49:53-05:00",
+  "fetchedAt": "2026-12-03T03:02:31-05:00",
+  "updated": "2026-12-03T03:02:31-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/fI-Wg_epPC4",
       "published": "2026-12-02T22:15:26+00:00",
       "thumb": "https://i3.ytimg.com/vi/fI-Wg_epPC4/hqdefault.jpg",
-      "views": 700,
+      "views": 772,
       "isShort": true,
       "description": "Los cuatro mantenidos comen juntos, del mismo plato de papel. Llega la fiestera, mira a cámara con esos ojos y se sienta frente a su propio tazón de metal: rango de jefa de la casa. El café, el…"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
       "published": "2026-12-02T18:23:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
-      "views": 794,
+      "views": 796,
       "isShort": true,
       "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
     },
@@ -70,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
       "published": "2026-11-29T16:47:01+00:00",
       "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
-      "views": 1056,
+      "views": 1060,
       "isShort": true,
       "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
     },
