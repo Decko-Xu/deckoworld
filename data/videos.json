@@ -1,9 +1,19 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-03T08:48:57-05:00",
-  "updated": "2026-12-03T08:48:57-05:00",
+  "fetchedAt": "2026-12-03T14:36:12-05:00",
+  "updated": "2026-12-03T14:36:12-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "3YHW7m4vtp0",
+      "title": "No me veo trabajando. #cats",
+      "url": "https://www.youtube.com/shorts/3YHW7m4vtp0",
+      "published": "2026-12-03T17:00:40+00:00",
+      "thumb": "https://i4.ytimg.com/vi/3YHW7m4vtp0/hqdefault.jpg",
+      "views": 654,
+      "isShort": true,
+      "description": "La nueva mantenida no desea trabajar, solo comer, dormir y jugar con sus dueños. #cat"
+    },
     {
       "id": "fI-Wg_epPC4",
       "title": "La jefa come aparte 🐶 #Shorts #dog",
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
       "published": "2026-12-02T18:23:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
-      "views": 797,
+      "views": 795,
       "isShort": true,
       "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/vSEUa-xYNwk",
       "published": "2026-12-01T21:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/vSEUa-xYNwk/hqdefault.jpg",
-      "views": 866,
+      "views": 1023,
       "isShort": true,
       "description": "Se armó la pelea urgente en la cobija: la fiestera está de espaldas y los mantenidos no la sueltan. El café se despierta, camina hasta el montón y entra como árbitro… o como refuerzo. Él dice que se…"
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/pN3Nbf8Ef9I",
       "published": "2026-12-01T15:00:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/pN3Nbf8Ef9I/hqdefault.jpg",
-      "views": 1030,
+      "views": 1033,
       "isShort": true,
       "description": "Le preguntaron por qué no trabaja y dijo que tenía un problema en la vista. ¿Cuál era? Con esa mirada, la disculpa se entiende sola."
     },
@@ -60,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/Gw2bgW8HAPg",
       "published": "2026-11-30T16:09:22+00:00",
       "thumb": "https://i4.ytimg.com/vi/Gw2bgW8HAPg/hqdefault.jpg",
-      "views": 999,
+      "views": 1001,
       "isShort": true,
       "description": "A comer, tenemos hambre, pero mucha hambre, mantenidos. Este se escondió detrás de la cobija, asomó la cabecita con esos ojotes y ya no hay quien lo baje: ¡se oye el plato!"
     },
@@ -70,7 +80,7 @@
       "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
       "published": "2026-11-29T16:47:01+00:00",
       "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
-      "views": 1061,
+      "views": 1062,
       "isShort": true,
       "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
     },
@@ -143,16 +153,6 @@
       "views": 1003,
       "isShort": true,
       "description": "Francesca acomoda la cobija para dormir todo el día. Trabajo, ni de lejos: modo hibernación."
-    },
-    {
-      "id": "raqWXyxCmsY",
-      "title": "Prueba Cámara DJI Osmo Pocket 4.",
-      "url": "https://www.youtube.com/shorts/raqWXyxCmsY",
-      "published": "2026-11-23T20:55:02+00:00",
-      "thumb": "https://i3.ytimg.com/vi/raqWXyxCmsY/hqdefault.jpg",
-      "views": 93,
-      "isShort": true,
-      "description": "#dji"
     }
   ]
 }
