@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-02T14:42:38-05:00",
-  "updated": "2026-12-02T14:42:38-05:00",
+  "fetchedAt": "2026-12-02T20:49:53-05:00",
+  "updated": "2026-12-02T20:49:53-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "fI-Wg_epPC4",
+      "title": "La jefa come aparte 🐶 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/fI-Wg_epPC4",
+      "published": "2026-12-02T22:15:26+00:00",
+      "thumb": "https://i3.ytimg.com/vi/fI-Wg_epPC4/hqdefault.jpg",
+      "views": 700,
+      "isShort": true,
+      "description": "Los cuatro mantenidos comen juntos, del mismo plato de papel. Llega la fiestera, mira a cámara con esos ojos y se sienta frente a su propio tazón de metal: rango de jefa de la casa. El café, el…"
+    },
     {
       "id": "uaj4O6G0umw",
       "title": "Modo Navidad, nivel mantenida 🐱 #Shorts #cat",
       "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
       "published": "2026-12-02T18:23:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
-      "views": 543,
+      "views": 794,
       "isShort": true,
       "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
     },
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/vSEUa-xYNwk",
       "published": "2026-12-01T21:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/vSEUa-xYNwk/hqdefault.jpg",
-      "views": 860,
+      "views": 861,
       "isShort": true,
       "description": "Se armó la pelea urgente en la cobija: la fiestera está de espaldas y los mantenidos no la sueltan. El café se despierta, camina hasta el montón y entra como árbitro… o como refuerzo. Él dice que se…"
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/JFbiHi0gjns",
       "published": "2026-11-30T21:52:25+00:00",
       "thumb": "https://i3.ytimg.com/vi/JFbiHi0gjns/hqdefault.jpg",
-      "views": 1001,
+      "views": 1000,
       "isShort": true,
       "description": "Me olió a almuerzo y no hubo quien lo parara. Estaba tranquilito en la cobija, abrió los ojitos y ¡sale disparado hacia la cámara!"
     },
@@ -60,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
       "published": "2026-11-29T16:47:01+00:00",
       "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
-      "views": 1035,
+      "views": 1056,
       "isShort": true,
       "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
     },
@@ -70,7 +80,7 @@
       "url": "https://www.youtube.com/shorts/b8_p2VHrSe8",
       "published": "2026-11-28T00:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/b8_p2VHrSe8/hqdefault.jpg",
-      "views": 1027,
+      "views": 1028,
       "isShort": true,
       "description": "El café amaneció como pedido de Temu: no es lo que esperabas, pero ya llegó para alegrarte el día. Y se fue caminando, colita en alto."
     },
@@ -143,16 +153,6 @@
       "views": 93,
       "isShort": true,
       "description": "#dji"
-    },
-    {
-      "id": "aYkQ8AjVNr8",
-      "title": "Carita de yo no fui la fiestera. 🐶 #Shorts #mascotas #puppy #pets",
-      "url": "https://www.youtube.com/shorts/aYkQ8AjVNr8",
-      "published": "2026-11-22T21:37:57+00:00",
-      "thumb": "https://i2.ytimg.com/vi/aYkQ8AjVNr8/hqdefault.jpg",
-      "views": 1036,
-      "isShort": true,
-      "description": "Los mantenidos se le echaron encima a la fiestera. Trabajo, ni de lejos."
     }
   ]
 }
