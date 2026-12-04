@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-03T20:51:56-05:00",
-  "updated": "2026-12-03T20:51:56-05:00",
+  "fetchedAt": "2026-12-04T01:55:53-05:00",
+  "updated": "2026-12-04T01:55:53-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/FfN4YS9fFHI",
       "published": "2026-12-03T22:43:33+00:00",
       "thumb": "https://i3.ytimg.com/vi/FfN4YS9fFHI/hqdefault.jpg",
-      "views": 618,
+      "views": 768,
       "isShort": true,
       "description": "La nueva mantenida, la gatita atigrada que acaba de llegar, se concentra en lo suyo: el tazón. El narrador dice que es el animal más vago de la creación y que su especialidad es no hacer nada. En…"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/pN3Nbf8Ef9I",
       "published": "2026-12-01T15:00:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/pN3Nbf8Ef9I/hqdefault.jpg",
-      "views": 1019,
+      "views": 1015,
       "isShort": true,
       "description": "Le preguntaron por qué no trabaja y dijo que tenía un problema en la vista. ¿Cuál era? Con esa mirada, la disculpa se entiende sola."
     },
@@ -90,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
       "published": "2026-11-29T16:47:01+00:00",
       "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
-      "views": 1063,
+      "views": 1067,
       "isShort": true,
       "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
     },
