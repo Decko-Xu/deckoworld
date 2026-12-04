@@ -1,9 +1,19 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-04T07:59:24-05:00",
-  "updated": "2026-12-04T07:59:24-05:00",
+  "fetchedAt": "2026-12-04T13:50:53-05:00",
+  "updated": "2026-12-04T13:50:53-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "_kbtHKcoL_4",
+      "title": "En esta casa todo es NO. #dog",
+      "url": "https://www.youtube.com/shorts/_kbtHKcoL_4",
+      "published": "2026-12-04T15:34:52+00:00",
+      "thumb": "https://i4.ytimg.com/vi/_kbtHKcoL_4/hqdefault.jpg",
+      "views": 679,
+      "isShort": true,
+      "description": "La fiestera y los mantenidos están en la cama, a medio dormir, esperando. Pregunto: «¿Qué será que no huele a almuerzo?». Vuelvo a preguntar: «¿Ah? ¿No huele a almuerzo?». Y al final: «¿Qué será?».…"
+    },
     {
       "id": "FfN4YS9fFHI",
       "title": "Su especialidad: comer 🐱 #Shorts",
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/3YHW7m4vtp0",
       "published": "2026-12-03T17:00:40+00:00",
       "thumb": "https://i4.ytimg.com/vi/3YHW7m4vtp0/hqdefault.jpg",
-      "views": 1337,
+      "views": 1932,
       "isShort": true,
       "description": "La nueva mantenida no desea trabajar, solo comer, dormir y jugar con sus dueños. #cat"
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/fI-Wg_epPC4",
       "published": "2026-12-02T22:15:26+00:00",
       "thumb": "https://i3.ytimg.com/vi/fI-Wg_epPC4/hqdefault.jpg",
-      "views": 989,
+      "views": 991,
       "isShort": true,
       "description": "Los cuatro mantenidos comen juntos, del mismo plato de papel. Llega la fiestera, mira a cámara con esos ojos y se sienta frente a su propio tazón de metal: rango de jefa de la casa. El café, el…"
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
       "published": "2026-12-02T18:23:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
-      "views": 800,
+      "views": 1013,
       "isShort": true,
       "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
     },
@@ -50,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/vSEUa-xYNwk",
       "published": "2026-12-01T21:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/vSEUa-xYNwk/hqdefault.jpg",
-      "views": 1024,
+      "views": 1015,
       "isShort": true,
       "description": "Se armó la pelea urgente en la cobija: la fiestera está de espaldas y los mantenidos no la sueltan. El café se despierta, camina hasta el montón y entra como árbitro… o como refuerzo. Él dice que se…"
     },
@@ -143,16 +153,6 @@
       "views": 740,
       "isShort": true,
       "description": "Según él, es el más bonito de los mantenidos. La fiestera está al lado, pero la cámara es toda suya."
-    },
-    {
-      "id": "-nRTktBbEso",
-      "title": "La familia mantenida, en siesta #Shorts",
-      "url": "https://www.youtube.com/shorts/-nRTktBbEso",
-      "published": "2026-11-24T19:45:06+00:00",
-      "thumb": "https://i2.ytimg.com/vi/-nRTktBbEso/hqdefault.jpg",
-      "views": 1001,
-      "isShort": true,
-      "description": "La familia de mantenidos, toda en el sofá. Siesta general: nadie trabaja, todos duermen."
     }
   ]
 }
