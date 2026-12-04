@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-03T14:36:12-05:00",
-  "updated": "2026-12-03T14:36:12-05:00",
+  "fetchedAt": "2026-12-03T20:51:56-05:00",
+  "updated": "2026-12-03T20:51:56-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "FfN4YS9fFHI",
+      "title": "Su especialidad: comer 🐱 #Shorts",
+      "url": "https://www.youtube.com/shorts/FfN4YS9fFHI",
+      "published": "2026-12-03T22:43:33+00:00",
+      "thumb": "https://i3.ytimg.com/vi/FfN4YS9fFHI/hqdefault.jpg",
+      "views": 618,
+      "isShort": true,
+      "description": "La nueva mantenida, la gatita atigrada que acaba de llegar, se concentra en lo suyo: el tazón. El narrador dice que es el animal más vago de la creación y que su especialidad es no hacer nada. En…"
+    },
     {
       "id": "3YHW7m4vtp0",
       "title": "No me veo trabajando. #cats",
       "url": "https://www.youtube.com/shorts/3YHW7m4vtp0",
       "published": "2026-12-03T17:00:40+00:00",
       "thumb": "https://i4.ytimg.com/vi/3YHW7m4vtp0/hqdefault.jpg",
-      "views": 654,
+      "views": 1187,
       "isShort": true,
       "description": "La nueva mantenida no desea trabajar, solo comer, dormir y jugar con sus dueños. #cat"
     },
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/fI-Wg_epPC4",
       "published": "2026-12-02T22:15:26+00:00",
       "thumb": "https://i3.ytimg.com/vi/fI-Wg_epPC4/hqdefault.jpg",
-      "views": 772,
+      "views": 773,
       "isShort": true,
       "description": "Los cuatro mantenidos comen juntos, del mismo plato de papel. Llega la fiestera, mira a cámara con esos ojos y se sienta frente a su propio tazón de metal: rango de jefa de la casa. El café, el…"
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
       "published": "2026-12-02T18:23:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
-      "views": 795,
+      "views": 799,
       "isShort": true,
       "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/vSEUa-xYNwk",
       "published": "2026-12-01T21:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/vSEUa-xYNwk/hqdefault.jpg",
-      "views": 1023,
+      "views": 1024,
       "isShort": true,
       "description": "Se armó la pelea urgente en la cobija: la fiestera está de espaldas y los mantenidos no la sueltan. El café se despierta, camina hasta el montón y entra como árbitro… o como refuerzo. Él dice que se…"
     },
@@ -50,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/pN3Nbf8Ef9I",
       "published": "2026-12-01T15:00:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/pN3Nbf8Ef9I/hqdefault.jpg",
-      "views": 1033,
+      "views": 1019,
       "isShort": true,
       "description": "Le preguntaron por qué no trabaja y dijo que tenía un problema en la vista. ¿Cuál era? Con esa mirada, la disculpa se entiende sola."
     },
@@ -80,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/FtWDwyQ8QSg",
       "published": "2026-11-29T16:47:01+00:00",
       "thumb": "https://i3.ytimg.com/vi/FtWDwyQ8QSg/hqdefault.jpg",
-      "views": 1062,
+      "views": 1063,
       "isShort": true,
       "description": "Kucing Prancis Chat Noir #cat #cute #videos #trending"
     },
@@ -143,16 +153,6 @@
       "views": 1001,
       "isShort": true,
       "description": "La familia de mantenidos, toda en el sofá. Siesta general: nadie trabaja, todos duermen."
-    },
-    {
-      "id": "JHKpOuEwLJY",
-      "title": "Francesca en modo hibernación #shorts #cat",
-      "url": "https://www.youtube.com/shorts/JHKpOuEwLJY",
-      "published": "2026-11-24T15:50:43+00:00",
-      "thumb": "https://i3.ytimg.com/vi/JHKpOuEwLJY/hqdefault.jpg",
-      "views": 1003,
-      "isShort": true,
-      "description": "Francesca acomoda la cobija para dormir todo el día. Trabajo, ni de lejos: modo hibernación."
     }
   ]
 }
