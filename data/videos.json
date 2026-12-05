@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-04T19:54:25-05:00",
-  "updated": "2026-12-04T19:54:25-05:00",
+  "fetchedAt": "2026-12-05T01:51:17-05:00",
+  "updated": "2026-12-05T01:51:17-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/_kbtHKcoL_4",
       "published": "2026-12-04T15:34:52+00:00",
       "thumb": "https://i4.ytimg.com/vi/_kbtHKcoL_4/hqdefault.jpg",
-      "views": 1018,
+      "views": 1299,
       "isShort": true,
       "description": "La fiestera y los mantenidos están en la cama, a medio dormir, esperando. Pregunto: «¿Qué será que no huele a almuerzo?». Vuelvo a preguntar: «¿Ah? ¿No huele a almuerzo?». Y al final: «¿Qué será?».…"
     },
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/3YHW7m4vtp0",
       "published": "2026-12-03T17:00:40+00:00",
       "thumb": "https://i4.ytimg.com/vi/3YHW7m4vtp0/hqdefault.jpg",
-      "views": 3300,
+      "views": 3761,
       "isShort": true,
       "description": "La nueva mantenida no desea trabajar, solo comer, dormir y jugar con sus dueños. #cat"
     },
