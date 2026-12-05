@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-05T07:45:21-05:00",
-  "updated": "2026-12-05T07:45:21-05:00",
+  "fetchedAt": "2026-12-05T13:36:51-05:00",
+  "updated": "2026-12-05T13:36:51-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "oePwXJlSF4k",
+      "title": "¿La adoptamos para la manada? #shorts #goat #goal t",
+      "url": "https://www.youtube.com/shorts/oePwXJlSF4k",
+      "published": "2026-12-05T14:43:17+00:00",
+      "thumb": "https://i4.ytimg.com/vi/oePwXJlSF4k/hqdefault.jpg",
+      "views": 895,
+      "isShort": true,
+      "description": "Será que adoptamos esta cabra para completar la manada. Es una cabra grande, de pelo rojizo, picando unas ramas secas detrás del muro, con la casita verde y blanca atrás. En esta casa la manada ya…"
+    },
     {
       "id": "_kbtHKcoL_4",
       "title": "En esta casa todo es NO. #dog",
       "url": "https://www.youtube.com/shorts/_kbtHKcoL_4",
       "published": "2026-12-04T15:34:52+00:00",
       "thumb": "https://i4.ytimg.com/vi/_kbtHKcoL_4/hqdefault.jpg",
-      "views": 1414,
+      "views": 2305,
       "isShort": true,
       "description": "La fiestera y los mantenidos están en la cama, a medio dormir, esperando. Pregunto: «¿Qué será que no huele a almuerzo?». Vuelvo a preguntar: «¿Ah? ¿No huele a almuerzo?». Y al final: «¿Qué será?».…"
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/3YHW7m4vtp0",
       "published": "2026-12-03T17:00:40+00:00",
       "thumb": "https://i4.ytimg.com/vi/3YHW7m4vtp0/hqdefault.jpg",
-      "views": 3821,
+      "views": 3855,
       "isShort": true,
       "description": "La nueva mantenida no desea trabajar, solo comer, dormir y jugar con sus dueños. #cat"
     },
@@ -50,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
       "published": "2026-12-02T18:23:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
-      "views": 1016,
+      "views": 1012,
       "isShort": true,
       "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
     },
@@ -143,16 +153,6 @@
       "views": 1060,
       "isShort": true,
       "description": "Muy temprano para confesarlo, pero los mantenidos ya no aguantan más: tienen hambre. La fiestera come, los cuatro arrasan con el plato... y no queda ni una migaja."
-    },
-    {
-      "id": "RXayjNZe-iM",
-      "title": "Soy el más bonito, dice él 🐶 #shorts #dogs #doggielife",
-      "url": "https://www.youtube.com/shorts/RXayjNZe-iM",
-      "published": "2026-11-25T15:11:21+00:00",
-      "thumb": "https://i3.ytimg.com/vi/RXayjNZe-iM/hqdefault.jpg",
-      "views": 740,
-      "isShort": true,
-      "description": "Según él, es el más bonito de los mantenidos. La fiestera está al lado, pero la cámara es toda suya."
     }
   ]
 }
