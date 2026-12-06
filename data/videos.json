@@ -1,16 +1,46 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-05T13:36:51-05:00",
-  "updated": "2026-12-05T13:36:51-05:00",
+  "fetchedAt": "2026-12-05T19:38:40-05:00",
+  "updated": "2026-12-05T19:38:40-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "TQ0K3mRPz4o",
+      "title": "Algo hicieron y se esconden. 🐶 #Shorts #911",
+      "url": "https://www.youtube.com/shorts/TQ0K3mRPz4o",
+      "published": "2026-12-05T22:30:38+00:00",
+      "thumb": "https://i1.ytimg.com/vi/TQ0K3mRPz4o/hqdefault.jpg",
+      "views": 791,
+      "isShort": true,
+      "description": "Encontré a los mantenidos en el sofá, a oscuras, y en cuanto prendí la luz del celular se lanzaron a esconderse entre las almohadas. Algo hicieron. El café se quedó en el hueco con cara de culpable,…"
+    },
+    {
+      "id": "P9OUOqBhLF8",
+      "title": "¿Puedes seguirme el ritmo? #GATOS #cat",
+      "url": "https://www.youtube.com/shorts/P9OUOqBhLF8",
+      "published": "2026-12-05T20:40:41+00:00",
+      "thumb": "https://i1.ytimg.com/vi/P9OUOqBhLF8/hqdefault.jpg",
+      "views": 898,
+      "isShort": true,
+      "description": "¿Puedes seguirme el ritmo?"
+    },
+    {
+      "id": "bOv8dSopFr0",
+      "title": "No me importa, y se nota 🐐 #shorts #goat",
+      "url": "https://www.youtube.com/shorts/bOv8dSopFr0",
+      "published": "2026-12-05T18:45:21+00:00",
+      "thumb": "https://i3.ytimg.com/vi/bOv8dSopFr0/hqdefault.jpg",
+      "views": 751,
+      "isShort": true,
+      "description": "La cabra grande se recostó otra vez junto al andén, masticando con calma y mirando fijo a cámara. Esa cara dice todo: no me importa. Yo me sentí identificado."
+    },
     {
       "id": "oePwXJlSF4k",
       "title": "¿La adoptamos para la manada? #shorts #goat #goal t",
       "url": "https://www.youtube.com/shorts/oePwXJlSF4k",
       "published": "2026-12-05T14:43:17+00:00",
       "thumb": "https://i4.ytimg.com/vi/oePwXJlSF4k/hqdefault.jpg",
-      "views": 895,
+      "views": 903,
       "isShort": true,
       "description": "Será que adoptamos esta cabra para completar la manada. Es una cabra grande, de pelo rojizo, picando unas ramas secas detrás del muro, con la casita verde y blanca atrás. En esta casa la manada ya…"
     },
@@ -20,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/_kbtHKcoL_4",
       "published": "2026-12-04T15:34:52+00:00",
       "thumb": "https://i4.ytimg.com/vi/_kbtHKcoL_4/hqdefault.jpg",
-      "views": 2305,
+      "views": 3564,
       "isShort": true,
       "description": "La fiestera y los mantenidos están en la cama, a medio dormir, esperando. Pregunto: «¿Qué será que no huele a almuerzo?». Vuelvo a preguntar: «¿Ah? ¿No huele a almuerzo?». Y al final: «¿Qué será?».…"
     },
@@ -30,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/FfN4YS9fFHI",
       "published": "2026-12-03T22:43:33+00:00",
       "thumb": "https://i3.ytimg.com/vi/FfN4YS9fFHI/hqdefault.jpg",
-      "views": 998,
+      "views": 1000,
       "isShort": true,
       "description": "La nueva mantenida, la gatita atigrada que acaba de llegar, se concentra en lo suyo: el tazón. El narrador dice que es el animal más vago de la creación y que su especialidad es no hacer nada. En…"
     },
@@ -40,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/3YHW7m4vtp0",
       "published": "2026-12-03T17:00:40+00:00",
       "thumb": "https://i4.ytimg.com/vi/3YHW7m4vtp0/hqdefault.jpg",
-      "views": 3855,
+      "views": 4324,
       "isShort": true,
       "description": "La nueva mantenida no desea trabajar, solo comer, dormir y jugar con sus dueños. #cat"
     },
@@ -60,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
       "published": "2026-12-02T18:23:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
-      "views": 1012,
+      "views": 1013,
       "isShort": true,
       "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
     },
@@ -70,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/vSEUa-xYNwk",
       "published": "2026-12-01T21:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/vSEUa-xYNwk/hqdefault.jpg",
-      "views": 1015,
+      "views": 1016,
       "isShort": true,
       "description": "Se armó la pelea urgente en la cobija: la fiestera está de espaldas y los mantenidos no la sueltan. El café se despierta, camina hasta el montón y entra como árbitro… o como refuerzo. Él dice que se…"
     },
@@ -123,36 +153,6 @@
       "views": 1028,
       "isShort": true,
       "description": "El café amaneció como pedido de Temu: no es lo que esperabas, pero ya llegó para alegrarte el día. Y se fue caminando, colita en alto."
-    },
-    {
-      "id": "MD8SrhBnebU",
-      "title": "El más bonito y punto 🐶 #shorts #dog",
-      "url": "https://www.youtube.com/shorts/MD8SrhBnebU",
-      "published": "2026-11-27T21:13:11+00:00",
-      "thumb": "https://i2.ytimg.com/vi/MD8SrhBnebU/hqdefault.jpg",
-      "views": 1075,
-      "isShort": true,
-      "description": "Boca arriba, merendando dedos y con esa lengüita a cámara: el más bonito, y punto. Parece un peluche, pero tiene carácter."
-    },
-    {
-      "id": "170NojC6jRo",
-      "title": "Vamos a ser amigos, pergunta, Francesca? #shorts #cat",
-      "url": "https://www.youtube.com/shorts/170NojC6jRo",
-      "published": "2026-11-25T19:30:32+00:00",
-      "thumb": "https://i2.ytimg.com/vi/170NojC6jRo/hqdefault.jpg",
-      "views": 1224,
-      "isShort": true,
-      "description": "Francesca pregunta cosas a sus suscritores, Ates de dormir todo el día. Trabajo, ni de lejos..."
-    },
-    {
-      "id": "SrO9FfAVnn4",
-      "title": "Ya no lo aguanto más... tengo hambre 🐶 #shorts #dogs",
-      "url": "https://www.youtube.com/shorts/SrO9FfAVnn4",
-      "published": "2026-11-25T17:00:25+00:00",
-      "thumb": "https://i4.ytimg.com/vi/SrO9FfAVnn4/hqdefault.jpg",
-      "views": 1060,
-      "isShort": true,
-      "description": "Muy temprano para confesarlo, pero los mantenidos ya no aguantan más: tienen hambre. La fiestera come, los cuatro arrasan con el plato... y no queda ni una migaja."
     }
   ]
 }
