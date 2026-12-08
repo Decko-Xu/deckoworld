@@ -1,16 +1,36 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-07T13:53:32-05:00",
-  "updated": "2026-12-07T13:53:32-05:00",
+  "fetchedAt": "2026-12-07T19:47:09-05:00",
+  "updated": "2026-12-07T19:47:09-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "WvUfMg7PKMk",
+      "title": "Nadie se acerca al jefe 🐶 #shorts #dog",
+      "url": "https://www.youtube.com/shorts/WvUfMg7PKMk",
+      "published": "2026-12-08T00:27:38+00:00",
+      "thumb": "https://i4.ytimg.com/vi/WvUfMg7PKMk/hqdefault.jpg",
+      "views": 171,
+      "isShort": true,
+      "description": "El perrito de arnés rosado no deja de ladrar: se tomó muy en serio su trabajo de guardaespaldas. Detrás de él, el golden está sentado tan campante, como si nada. Y cuando aparece alguien en moto,…"
+    },
+    {
+      "id": "xVPY4aDVMT0",
+      "title": "Mission: Impossible, Codigo Paloma. #cats #cat",
+      "url": "https://www.youtube.com/shorts/xVPY4aDVMT0",
+      "published": "2026-12-07T21:30:10+00:00",
+      "thumb": "https://i1.ytimg.com/vi/xVPY4aDVMT0/hqdefault.jpg",
+      "views": 621,
+      "isShort": true,
+      "description": "Este par de gatos se puso en modo espía para bajarse una palomita. El atigrado se quedó congelado con la pata estirada como si fuera una misión imposible, el naranja vigilando… y la paloma ni se…"
+    },
     {
       "id": "pBVyPlsAwko",
       "title": "Adiós, Valentino: el campeón se va 🐶 #Shorts #dog",
       "url": "https://www.youtube.com/shorts/pBVyPlsAwko",
       "published": "2026-12-07T17:45:11+00:00",
       "thumb": "https://i1.ytimg.com/vi/pBVyPlsAwko/hqdefault.jpg",
-      "views": 603,
+      "views": 898,
       "isShort": true,
       "description": "Hoy Valentino, el campeón de los mantenidos, abandona la casa estudio. Se va para otro hogar igual de bonito. En este video, el ladrón de llaves se despide a su manera: con el llavero en la boca y…"
     },
@@ -20,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/-vtjE2l92-s",
       "published": "2026-12-06T22:45:12+00:00",
       "thumb": "https://i2.ytimg.com/vi/-vtjE2l92-s/hqdefault.jpg",
-      "views": 787,
+      "views": 784,
       "isShort": true,
       "description": "Policarpo, mi gato atigrado gris, el mantenido, estaba en la cobija junto a la ventana, lamiéndose la pata con toda la tranquilidad del mundo. En el audio ella se defiende: que no es mantenido, que…"
     },
@@ -30,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/4TemaopQkgc",
       "published": "2026-12-06T22:15:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/4TemaopQkgc/hqdefault.jpg",
-      "views": 1140,
+      "views": 2085,
       "isShort": true,
       "description": "El dorado, uno de los mantenidos, se me acercó por la alfombra, se sentó y me miró con esa carita. En el audio se oye \"mira qué hermosura\" y \"mi pequeño bichito peludo\", y al final se lanza hacia mí…"
     },
@@ -40,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/TQ0K3mRPz4o",
       "published": "2026-12-05T22:30:38+00:00",
       "thumb": "https://i1.ytimg.com/vi/TQ0K3mRPz4o/hqdefault.jpg",
-      "views": 2901,
+      "views": 2911,
       "isShort": true,
       "description": "Encontré a los mantenidos en el sofá, a oscuras, y en cuanto prendí la luz del celular se lanzaron a esconderse entre las almohadas. Algo hicieron. El café se quedó en el hueco con cara de culpable,…"
     },
@@ -50,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/P9OUOqBhLF8",
       "published": "2026-12-05T20:40:41+00:00",
       "thumb": "https://i1.ytimg.com/vi/P9OUOqBhLF8/hqdefault.jpg",
-      "views": 1039,
+      "views": 1096,
       "isShort": true,
       "description": "¿Puedes seguirme el ritmo?"
     },
@@ -60,7 +80,7 @@
       "url": "https://www.youtube.com/shorts/bOv8dSopFr0",
       "published": "2026-12-05T18:45:21+00:00",
       "thumb": "https://i3.ytimg.com/vi/bOv8dSopFr0/hqdefault.jpg",
-      "views": 1001,
+      "views": 1002,
       "isShort": true,
       "description": "La cabra grande se recostó otra vez junto al andén, masticando con calma y mirando fijo a cámara. Esa cara dice todo: no me importa. Yo me sentí identificado."
     },
@@ -70,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/oePwXJlSF4k",
       "published": "2026-12-05T14:43:17+00:00",
       "thumb": "https://i4.ytimg.com/vi/oePwXJlSF4k/hqdefault.jpg",
-      "views": 1012,
+      "views": 1013,
       "isShort": true,
       "description": "Será que adoptamos esta cabra para completar la manada. Es una cabra grande, de pelo rojizo, picando unas ramas secas detrás del muro, con la casita verde y blanca atrás. En esta casa la manada ya…"
     },
@@ -80,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/_kbtHKcoL_4",
       "published": "2026-12-04T15:34:52+00:00",
       "thumb": "https://i4.ytimg.com/vi/_kbtHKcoL_4/hqdefault.jpg",
-      "views": 7148,
+      "views": 7910,
       "isShort": true,
       "description": "La fiestera y los mantenidos están en la cama, a medio dormir, esperando. Pregunto: «¿Qué será que no huele a almuerzo?». Vuelvo a preguntar: «¿Ah? ¿No huele a almuerzo?». Y al final: «¿Qué será?».…"
     },
@@ -100,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/3YHW7m4vtp0",
       "published": "2026-12-03T17:00:40+00:00",
       "thumb": "https://i4.ytimg.com/vi/3YHW7m4vtp0/hqdefault.jpg",
-      "views": 5055,
+      "views": 5081,
       "isShort": true,
       "description": "La nueva mantenida no desea trabajar, solo comer, dormir y jugar con sus dueños. #cat"
     },
@@ -120,7 +140,7 @@
       "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
       "published": "2026-12-02T18:23:57+00:00",
       "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
-      "views": 1014,
+      "views": 1015,
       "isShort": true,
       "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
     },
@@ -130,29 +150,9 @@
       "url": "https://www.youtube.com/shorts/vSEUa-xYNwk",
       "published": "2026-12-01T21:00:02+00:00",
       "thumb": "https://i3.ytimg.com/vi/vSEUa-xYNwk/hqdefault.jpg",
-      "views": 1017,
+      "views": 1019,
       "isShort": true,
       "description": "Se armó la pelea urgente en la cobija: la fiestera está de espaldas y los mantenidos no la sueltan. El café se despierta, camina hasta el montón y entra como árbitro… o como refuerzo. Él dice que se…"
-    },
-    {
-      "id": "pN3Nbf8Ef9I",
-      "title": "Un problema en la vista 👀 #Shorts #Perritos",
-      "url": "https://www.youtube.com/shorts/pN3Nbf8Ef9I",
-      "published": "2026-12-01T15:00:25+00:00",
-      "thumb": "https://i1.ytimg.com/vi/pN3Nbf8Ef9I/hqdefault.jpg",
-      "views": 1005,
-      "isShort": true,
-      "description": "Le preguntaron por qué no trabaja y dijo que tenía un problema en la vista. ¿Cuál era? Con esa mirada, la disculpa se entiende sola."
-    },
-    {
-      "id": "JFbiHi0gjns",
-      "title": "Me olió a almuerzo, me apuro. 🏎️🐶 #shorts #car",
-      "url": "https://www.youtube.com/shorts/JFbiHi0gjns",
-      "published": "2026-11-30T21:52:25+00:00",
-      "thumb": "https://i3.ytimg.com/vi/JFbiHi0gjns/hqdefault.jpg",
-      "views": 1000,
-      "isShort": true,
-      "description": "Me olió a almuerzo y no hubo quien lo parara. Estaba tranquilito en la cobija, abrió los ojitos y ¡sale disparado hacia la cámara!"
     }
   ]
 }
