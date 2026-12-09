@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-08T22:02:49-05:00",
-  "updated": "2026-12-08T22:02:49-05:00",
+  "fetchedAt": "2026-12-09T14:41:46-05:00",
+  "updated": "2026-12-09T14:41:46-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "SJatmN6pew8",
+      "title": "Ya no es Valentino, ahora es Luigi 🐶 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/SJatmN6pew8",
+      "published": "2026-12-09T17:15:30+00:00",
+      "thumb": "https://i4.ytimg.com/vi/SJatmN6pew8/hqdefault.jpg",
+      "views": 594,
+      "isShort": true,
+      "description": "¿Se acuerdan de Valentino, el campeón de los mantenidos? Se fue a vivir con una nueva familia y me mandaron este video: ahora se llama Luigi, tiene patio, hojas para morder y un niño que juega con…"
+    },
     {
       "id": "WvUfMg7PKMk",
       "title": "Nadie se acerca al jefe 🐶 #shorts #dog",
       "url": "https://www.youtube.com/shorts/WvUfMg7PKMk",
       "published": "2026-12-08T00:27:38+00:00",
       "thumb": "https://i4.ytimg.com/vi/WvUfMg7PKMk/hqdefault.jpg",
-      "views": 1888,
+      "views": 3005,
       "isShort": true,
       "description": "El perrito de arnés rosado no deja de ladrar: se tomó muy en serio su trabajo de guardaespaldas. Detrás de él, el golden está sentado tan campante, como si nada. Y cuando aparece alguien en moto,…"
     },
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/xVPY4aDVMT0",
       "published": "2026-12-07T21:30:10+00:00",
       "thumb": "https://i1.ytimg.com/vi/xVPY4aDVMT0/hqdefault.jpg",
-      "views": 706,
+      "views": 709,
       "isShort": true,
       "description": "Este par de gatos se puso en modo espía para bajarse una palomita. El atigrado se quedó congelado con la pata estirada como si fuera una misión imposible, el naranja vigilando… y la paloma ni se…"
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/pBVyPlsAwko",
       "published": "2026-12-07T17:45:11+00:00",
       "thumb": "https://i1.ytimg.com/vi/pBVyPlsAwko/hqdefault.jpg",
-      "views": 1008,
+      "views": 1035,
       "isShort": true,
       "description": "Hoy Valentino, el campeón de los mantenidos, abandona la casa estudio. Se va para otro hogar igual de bonito. En este video, el ladrón de llaves se despide a su manera: con el llavero en la boca y…"
     },
@@ -50,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/4TemaopQkgc",
       "published": "2026-12-06T22:15:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/4TemaopQkgc/hqdefault.jpg",
-      "views": 5706,
+      "views": 7000,
       "isShort": true,
       "description": "El dorado, uno de los mantenidos, se me acercó por la alfombra, se sentó y me miró con esa carita. En el audio se oye \"mira qué hermosura\" y \"mi pequeño bichito peludo\", y al final se lanza hacia mí…"
     },
@@ -60,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/TQ0K3mRPz4o",
       "published": "2026-12-05T22:30:38+00:00",
       "thumb": "https://i1.ytimg.com/vi/TQ0K3mRPz4o/hqdefault.jpg",
-      "views": 3008,
+      "views": 3021,
       "isShort": true,
       "description": "Encontré a los mantenidos en el sofá, a oscuras, y en cuanto prendí la luz del celular se lanzaron a esconderse entre las almohadas. Algo hicieron. El café se quedó en el hueco con cara de culpable,…"
     },
@@ -70,7 +80,7 @@
       "url": "https://www.youtube.com/shorts/P9OUOqBhLF8",
       "published": "2026-12-05T20:40:41+00:00",
       "thumb": "https://i1.ytimg.com/vi/P9OUOqBhLF8/hqdefault.jpg",
-      "views": 1325,
+      "views": 1375,
       "isShort": true,
       "description": "¿Puedes seguirme el ritmo?"
     },
@@ -80,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/bOv8dSopFr0",
       "published": "2026-12-05T18:45:21+00:00",
       "thumb": "https://i3.ytimg.com/vi/bOv8dSopFr0/hqdefault.jpg",
-      "views": 1002,
+      "views": 998,
       "isShort": true,
       "description": "La cabra grande se recostó otra vez junto al andén, masticando con calma y mirando fijo a cámara. Esa cara dice todo: no me importa. Yo me sentí identificado."
     },
@@ -90,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/oePwXJlSF4k",
       "published": "2026-12-05T14:43:17+00:00",
       "thumb": "https://i4.ytimg.com/vi/oePwXJlSF4k/hqdefault.jpg",
-      "views": 1017,
+      "views": 1021,
       "isShort": true,
       "description": "Será que adoptamos esta cabra para completar la manada. Es una cabra grande, de pelo rojizo, picando unas ramas secas detrás del muro, con la casita verde y blanca atrás. En esta casa la manada ya…"
     },
@@ -100,7 +110,7 @@
       "url": "https://www.youtube.com/shorts/_kbtHKcoL_4",
       "published": "2026-12-04T15:34:52+00:00",
       "thumb": "https://i4.ytimg.com/vi/_kbtHKcoL_4/hqdefault.jpg",
-      "views": 8389,
+      "views": 8406,
       "isShort": true,
       "description": "La fiestera y los mantenidos están en la cama, a medio dormir, esperando. Pregunto: «¿Qué será que no huele a almuerzo?». Vuelvo a preguntar: «¿Ah? ¿No huele a almuerzo?». Y al final: «¿Qué será?».…"
     },
@@ -143,16 +153,6 @@
       "views": 1015,
       "isShort": true,
       "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
-    },
-    {
-      "id": "vSEUa-xYNwk",
-      "title": "911 Pelea urgente, llegó el café 🐶 #Shorts #dog",
-      "url": "https://www.youtube.com/shorts/vSEUa-xYNwk",
-      "published": "2026-12-01T21:00:02+00:00",
-      "thumb": "https://i3.ytimg.com/vi/vSEUa-xYNwk/hqdefault.jpg",
-      "views": 1019,
-      "isShort": true,
-      "description": "Se armó la pelea urgente en la cobija: la fiestera está de espaldas y los mantenidos no la sueltan. El café se despierta, camina hasta el montón y entra como árbitro… o como refuerzo. Él dice que se…"
     }
   ]
 }
