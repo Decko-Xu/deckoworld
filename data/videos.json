@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-08T12:27:33-05:00",
-  "updated": "2026-12-08T12:27:33-05:00",
+  "fetchedAt": "2026-12-08T22:02:49-05:00",
+  "updated": "2026-12-08T22:02:49-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/WvUfMg7PKMk",
       "published": "2026-12-08T00:27:38+00:00",
       "thumb": "https://i4.ytimg.com/vi/WvUfMg7PKMk/hqdefault.jpg",
-      "views": 1321,
+      "views": 1888,
       "isShort": true,
       "description": "El perrito de arnés rosado no deja de ladrar: se tomó muy en serio su trabajo de guardaespaldas. Detrás de él, el golden está sentado tan campante, como si nada. Y cuando aparece alguien en moto,…"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/xVPY4aDVMT0",
       "published": "2026-12-07T21:30:10+00:00",
       "thumb": "https://i1.ytimg.com/vi/xVPY4aDVMT0/hqdefault.jpg",
-      "views": 703,
+      "views": 706,
       "isShort": true,
       "description": "Este par de gatos se puso en modo espía para bajarse una palomita. El atigrado se quedó congelado con la pata estirada como si fuera una misión imposible, el naranja vigilando… y la paloma ni se…"
     },
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/pBVyPlsAwko",
       "published": "2026-12-07T17:45:11+00:00",
       "thumb": "https://i1.ytimg.com/vi/pBVyPlsAwko/hqdefault.jpg",
-      "views": 938,
+      "views": 1008,
       "isShort": true,
       "description": "Hoy Valentino, el campeón de los mantenidos, abandona la casa estudio. Se va para otro hogar igual de bonito. En este video, el ladrón de llaves se despide a su manera: con el llavero en la boca y…"
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/-vtjE2l92-s",
       "published": "2026-12-06T22:45:12+00:00",
       "thumb": "https://i2.ytimg.com/vi/-vtjE2l92-s/hqdefault.jpg",
-      "views": 784,
+      "views": 785,
       "isShort": true,
       "description": "Policarpo, mi gato atigrado gris, el mantenido, estaba en la cobija junto a la ventana, lamiéndose la pata con toda la tranquilidad del mundo. En el audio ella se defiende: que no es mantenido, que…"
     },
@@ -50,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/4TemaopQkgc",
       "published": "2026-12-06T22:15:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/4TemaopQkgc/hqdefault.jpg",
-      "views": 4172,
+      "views": 5706,
       "isShort": true,
       "description": "El dorado, uno de los mantenidos, se me acercó por la alfombra, se sentó y me miró con esa carita. En el audio se oye \"mira qué hermosura\" y \"mi pequeño bichito peludo\", y al final se lanza hacia mí…"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/TQ0K3mRPz4o",
       "published": "2026-12-05T22:30:38+00:00",
       "thumb": "https://i1.ytimg.com/vi/TQ0K3mRPz4o/hqdefault.jpg",
-      "views": 2984,
+      "views": 3008,
       "isShort": true,
       "description": "Encontré a los mantenidos en el sofá, a oscuras, y en cuanto prendí la luz del celular se lanzaron a esconderse entre las almohadas. Algo hicieron. El café se quedó en el hueco con cara de culpable,…"
     },
@@ -70,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/P9OUOqBhLF8",
       "published": "2026-12-05T20:40:41+00:00",
       "thumb": "https://i1.ytimg.com/vi/P9OUOqBhLF8/hqdefault.jpg",
-      "views": 1284,
+      "views": 1325,
       "isShort": true,
       "description": "¿Puedes seguirme el ritmo?"
     },
@@ -100,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/_kbtHKcoL_4",
       "published": "2026-12-04T15:34:52+00:00",
       "thumb": "https://i4.ytimg.com/vi/_kbtHKcoL_4/hqdefault.jpg",
-      "views": 8297,
+      "views": 8389,
       "isShort": true,
       "description": "La fiestera y los mantenidos están en la cama, a medio dormir, esperando. Pregunto: «¿Qué será que no huele a almuerzo?». Vuelvo a preguntar: «¿Ah? ¿No huele a almuerzo?». Y al final: «¿Qué será?».…"
     },
@@ -110,7 +110,7 @@
       "url": "https://www.youtube.com/shorts/FfN4YS9fFHI",
       "published": "2026-12-03T22:43:33+00:00",
       "thumb": "https://i3.ytimg.com/vi/FfN4YS9fFHI/hqdefault.jpg",
-      "views": 1003,
+      "views": 1006,
       "isShort": true,
       "description": "La nueva mantenida, la gatita atigrada que acaba de llegar, se concentra en lo suyo: el tazón. El narrador dice que es el animal más vago de la creación y que su especialidad es no hacer nada. En…"
     },
@@ -120,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/3YHW7m4vtp0",
       "published": "2026-12-03T17:00:40+00:00",
       "thumb": "https://i4.ytimg.com/vi/3YHW7m4vtp0/hqdefault.jpg",
-      "views": 5081,
+      "views": 5083,
       "isShort": true,
       "description": "La nueva mantenida no desea trabajar, solo comer, dormir y jugar con sus dueños. #cat"
     },
