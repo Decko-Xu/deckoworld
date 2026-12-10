@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-09T14:41:46-05:00",
-  "updated": "2026-12-09T14:41:46-05:00",
+  "fetchedAt": "2026-12-10T07:05:10-05:00",
+  "updated": "2026-12-10T07:05:10-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "u_a-_fB3paA",
+      "title": "La nueva mantenida no trabaja 🐱 #Shorts #cat",
+      "url": "https://www.youtube.com/shorts/u_a-_fB3paA",
+      "published": "2026-12-10T00:00:14+00:00",
+      "thumb": "https://i2.ytimg.com/vi/u_a-_fB3paA/hqdefault.jpg",
+      "views": 770,
+      "isShort": true,
+      "description": "Llegó una nueva mantenida a la casa y ya dejó claro cómo va a ser esto: no trabaja, no aporta nada, solo juega, duerme y muerde. Aquí la ven peleando con un palito, asustándose sola con un ruido y…"
+    },
     {
       "id": "SJatmN6pew8",
       "title": "Ya no es Valentino, ahora es Luigi 🐶 #Shorts #dog",
       "url": "https://www.youtube.com/shorts/SJatmN6pew8",
       "published": "2026-12-09T17:15:30+00:00",
       "thumb": "https://i4.ytimg.com/vi/SJatmN6pew8/hqdefault.jpg",
-      "views": 594,
+      "views": 793,
       "isShort": true,
       "description": "¿Se acuerdan de Valentino, el campeón de los mantenidos? Se fue a vivir con una nueva familia y me mandaron este video: ahora se llama Luigi, tiene patio, hojas para morder y un niño que juega con…"
     },
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/WvUfMg7PKMk",
       "published": "2026-12-08T00:27:38+00:00",
       "thumb": "https://i4.ytimg.com/vi/WvUfMg7PKMk/hqdefault.jpg",
-      "views": 3005,
+      "views": 3969,
       "isShort": true,
       "description": "El perrito de arnés rosado no deja de ladrar: se tomó muy en serio su trabajo de guardaespaldas. Detrás de él, el golden está sentado tan campante, como si nada. Y cuando aparece alguien en moto,…"
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/xVPY4aDVMT0",
       "published": "2026-12-07T21:30:10+00:00",
       "thumb": "https://i1.ytimg.com/vi/xVPY4aDVMT0/hqdefault.jpg",
-      "views": 709,
+      "views": 711,
       "isShort": true,
       "description": "Este par de gatos se puso en modo espía para bajarse una palomita. El atigrado se quedó congelado con la pata estirada como si fuera una misión imposible, el naranja vigilando… y la paloma ni se…"
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/pBVyPlsAwko",
       "published": "2026-12-07T17:45:11+00:00",
       "thumb": "https://i1.ytimg.com/vi/pBVyPlsAwko/hqdefault.jpg",
-      "views": 1035,
+      "views": 1064,
       "isShort": true,
       "description": "Hoy Valentino, el campeón de los mantenidos, abandona la casa estudio. Se va para otro hogar igual de bonito. En este video, el ladrón de llaves se despide a su manera: con el llavero en la boca y…"
     },
@@ -50,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/-vtjE2l92-s",
       "published": "2026-12-06T22:45:12+00:00",
       "thumb": "https://i2.ytimg.com/vi/-vtjE2l92-s/hqdefault.jpg",
-      "views": 785,
+      "views": 786,
       "isShort": true,
       "description": "Policarpo, mi gato atigrado gris, el mantenido, estaba en la cobija junto a la ventana, lamiéndose la pata con toda la tranquilidad del mundo. En el audio ella se defiende: que no es mantenido, que…"
     },
@@ -60,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/4TemaopQkgc",
       "published": "2026-12-06T22:15:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/4TemaopQkgc/hqdefault.jpg",
-      "views": 7000,
+      "views": 7025,
       "isShort": true,
       "description": "El dorado, uno de los mantenidos, se me acercó por la alfombra, se sentó y me miró con esa carita. En el audio se oye \"mira qué hermosura\" y \"mi pequeño bichito peludo\", y al final se lanza hacia mí…"
     },
@@ -70,7 +80,7 @@
       "url": "https://www.youtube.com/shorts/TQ0K3mRPz4o",
       "published": "2026-12-05T22:30:38+00:00",
       "thumb": "https://i1.ytimg.com/vi/TQ0K3mRPz4o/hqdefault.jpg",
-      "views": 3021,
+      "views": 3028,
       "isShort": true,
       "description": "Encontré a los mantenidos en el sofá, a oscuras, y en cuanto prendí la luz del celular se lanzaron a esconderse entre las almohadas. Algo hicieron. El café se quedó en el hueco con cara de culpable,…"
     },
@@ -80,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/P9OUOqBhLF8",
       "published": "2026-12-05T20:40:41+00:00",
       "thumb": "https://i1.ytimg.com/vi/P9OUOqBhLF8/hqdefault.jpg",
-      "views": 1375,
+      "views": 1378,
       "isShort": true,
       "description": "¿Puedes seguirme el ritmo?"
     },
@@ -90,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/bOv8dSopFr0",
       "published": "2026-12-05T18:45:21+00:00",
       "thumb": "https://i3.ytimg.com/vi/bOv8dSopFr0/hqdefault.jpg",
-      "views": 998,
+      "views": 1004,
       "isShort": true,
       "description": "La cabra grande se recostó otra vez junto al andén, masticando con calma y mirando fijo a cámara. Esa cara dice todo: no me importa. Yo me sentí identificado."
     },
@@ -100,7 +110,7 @@
       "url": "https://www.youtube.com/shorts/oePwXJlSF4k",
       "published": "2026-12-05T14:43:17+00:00",
       "thumb": "https://i4.ytimg.com/vi/oePwXJlSF4k/hqdefault.jpg",
-      "views": 1021,
+      "views": 1020,
       "isShort": true,
       "description": "Será que adoptamos esta cabra para completar la manada. Es una cabra grande, de pelo rojizo, picando unas ramas secas detrás del muro, con la casita verde y blanca atrás. En esta casa la manada ya…"
     },
@@ -110,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/_kbtHKcoL_4",
       "published": "2026-12-04T15:34:52+00:00",
       "thumb": "https://i4.ytimg.com/vi/_kbtHKcoL_4/hqdefault.jpg",
-      "views": 8406,
+      "views": 8420,
       "isShort": true,
       "description": "La fiestera y los mantenidos están en la cama, a medio dormir, esperando. Pregunto: «¿Qué será que no huele a almuerzo?». Vuelvo a preguntar: «¿Ah? ¿No huele a almuerzo?». Y al final: «¿Qué será?».…"
     },
@@ -143,16 +153,6 @@
       "views": 994,
       "isShort": true,
       "description": "Los cuatro mantenidos comen juntos, del mismo plato de papel. Llega la fiestera, mira a cámara con esos ojos y se sienta frente a su propio tazón de metal: rango de jefa de la casa. El café, el…"
-    },
-    {
-      "id": "uaj4O6G0umw",
-      "title": "Modo Navidad, nivel mantenida 🐱 #Shorts #cat",
-      "url": "https://www.youtube.com/shorts/uaj4O6G0umw",
-      "published": "2026-12-02T18:23:57+00:00",
-      "thumb": "https://i2.ytimg.com/vi/uaj4O6G0umw/hqdefault.jpg",
-      "views": 1015,
-      "isShort": true,
-      "description": "Modo juego activado: la gatita, la nueva mantenida, entrena en la bañera para la Navidad. Caza el ratón de juguete, se pelea con el papel dorado, se tira de costado y se queda mirando como si ya…"
     }
   ]
 }
