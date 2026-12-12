@@ -1,16 +1,36 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-11T03:44:55-05:00",
-  "updated": "2026-12-11T03:44:55-05:00",
+  "fetchedAt": "2026-12-11T23:47:59-05:00",
+  "updated": "2026-12-11T23:47:59-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "8OuiUk-El68",
+      "title": "En la cárcel por mantenido 🐶🔒 #shorts #dog",
+      "url": "https://www.youtube.com/shorts/8OuiUk-El68",
+      "published": "2026-12-11T22:45:21+00:00",
+      "thumb": "https://i1.ytimg.com/vi/8OuiUk-El68/hqdefault.jpg",
+      "views": 1079,
+      "isShort": true,
+      "description": "Por fin cayó uno de los mantenidos: directo a la cárcel por no trabajar ni aportar nada en la casa. Miren esa cara de inocente mirando a la cámara… primero busca por dónde fugarse y después pone…"
+    },
+    {
+      "id": "P7RCnEZ0x4U",
+      "title": "Mamá vs. el mantenido: Round 1 🥊 #shorts",
+      "url": "https://www.youtube.com/shorts/P7RCnEZ0x4U",
+      "published": "2026-12-11T14:52:10+00:00",
+      "thumb": "https://i1.ytimg.com/vi/P7RCnEZ0x4U/hqdefault.jpg",
+      "views": 788,
+      "isShort": true,
+      "description": "Hoy hubo pelea estelar en la casa: la mamá contra uno de los mantenidos, con campana de ring y todo. Hubo agarre, descanso en la esquina, emboscada para el Round 2 y hasta se salieron del…"
+    },
     {
       "id": "t1eOf1W9h2E",
       "title": "Este no se bañó ayer ni hoy 🐱 #Shorts #cat",
       "url": "https://www.youtube.com/shorts/t1eOf1W9h2E",
       "published": "2026-12-10T17:44:45+00:00",
       "thumb": "https://i1.ytimg.com/vi/t1eOf1W9h2E/hqdefault.jpg",
-      "views": 1279,
+      "views": 4350,
       "isShort": true,
       "description": "Iba en la camioneta y me encontré a este gato trepado en la reja como si nada. Le puse la noticia que le correspondía, porque esa cara de \"a mí qué\" no miente: no se bañó ayer, ni hoy, y al parecer…"
     },
@@ -40,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/WvUfMg7PKMk",
       "published": "2026-12-08T00:27:38+00:00",
       "thumb": "https://i4.ytimg.com/vi/WvUfMg7PKMk/hqdefault.jpg",
-      "views": 4522,
+      "views": 5033,
       "isShort": true,
       "description": "El perrito de arnés rosado no deja de ladrar: se tomó muy en serio su trabajo de guardaespaldas. Detrás de él, el golden está sentado tan campante, como si nada. Y cuando aparece alguien en moto,…"
     },
@@ -50,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/xVPY4aDVMT0",
       "published": "2026-12-07T21:30:10+00:00",
       "thumb": "https://i1.ytimg.com/vi/xVPY4aDVMT0/hqdefault.jpg",
-      "views": 712,
+      "views": 719,
       "isShort": true,
       "description": "Este par de gatos se puso en modo espía para bajarse una palomita. El atigrado se quedó congelado con la pata estirada como si fuera una misión imposible, el naranja vigilando… y la paloma ni se…"
     },
@@ -60,7 +80,7 @@
       "url": "https://www.youtube.com/shorts/pBVyPlsAwko",
       "published": "2026-12-07T17:45:11+00:00",
       "thumb": "https://i1.ytimg.com/vi/pBVyPlsAwko/hqdefault.jpg",
-      "views": 1106,
+      "views": 1112,
       "isShort": true,
       "description": "Hoy Valentino, el campeón de los mantenidos, abandona la casa estudio. Se va para otro hogar igual de bonito. En este video, el ladrón de llaves se despide a su manera: con el llavero en la boca y…"
     },
@@ -70,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/-vtjE2l92-s",
       "published": "2026-12-06T22:45:12+00:00",
       "thumb": "https://i2.ytimg.com/vi/-vtjE2l92-s/hqdefault.jpg",
-      "views": 786,
+      "views": 788,
       "isShort": true,
       "description": "Policarpo, mi gato atigrado gris, el mantenido, estaba en la cobija junto a la ventana, lamiéndose la pata con toda la tranquilidad del mundo. En el audio ella se defiende: que no es mantenido, que…"
     },
@@ -80,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/4TemaopQkgc",
       "published": "2026-12-06T22:15:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/4TemaopQkgc/hqdefault.jpg",
-      "views": 7047,
+      "views": 7051,
       "isShort": true,
       "description": "El dorado, uno de los mantenidos, se me acercó por la alfombra, se sentó y me miró con esa carita. En el audio se oye \"mira qué hermosura\" y \"mi pequeño bichito peludo\", y al final se lanza hacia mí…"
     },
@@ -90,7 +110,7 @@
       "url": "https://www.youtube.com/shorts/TQ0K3mRPz4o",
       "published": "2026-12-05T22:30:38+00:00",
       "thumb": "https://i1.ytimg.com/vi/TQ0K3mRPz4o/hqdefault.jpg",
-      "views": 3028,
+      "views": 3031,
       "isShort": true,
       "description": "Encontré a los mantenidos en el sofá, a oscuras, y en cuanto prendí la luz del celular se lanzaron a esconderse entre las almohadas. Algo hicieron. El café se quedó en el hueco con cara de culpable,…"
     },
@@ -100,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/P9OUOqBhLF8",
       "published": "2026-12-05T20:40:41+00:00",
       "thumb": "https://i1.ytimg.com/vi/P9OUOqBhLF8/hqdefault.jpg",
-      "views": 1390,
+      "views": 1392,
       "isShort": true,
       "description": "¿Puedes seguirme el ritmo?"
     },
@@ -110,7 +130,7 @@
       "url": "https://www.youtube.com/shorts/bOv8dSopFr0",
       "published": "2026-12-05T18:45:21+00:00",
       "thumb": "https://i3.ytimg.com/vi/bOv8dSopFr0/hqdefault.jpg",
-      "views": 1004,
+      "views": 1005,
       "isShort": true,
       "description": "La cabra grande se recostó otra vez junto al andén, masticando con calma y mirando fijo a cámara. Esa cara dice todo: no me importa. Yo me sentí identificado."
     },
@@ -120,7 +140,7 @@
       "url": "https://www.youtube.com/shorts/oePwXJlSF4k",
       "published": "2026-12-05T14:43:17+00:00",
       "thumb": "https://i4.ytimg.com/vi/oePwXJlSF4k/hqdefault.jpg",
-      "views": 1020,
+      "views": 1021,
       "isShort": true,
       "description": "Será que adoptamos esta cabra para completar la manada. Es una cabra grande, de pelo rojizo, picando unas ramas secas detrás del muro, con la casita verde y blanca atrás. En esta casa la manada ya…"
     },
@@ -130,29 +150,9 @@
       "url": "https://www.youtube.com/shorts/_kbtHKcoL_4",
       "published": "2026-12-04T15:34:52+00:00",
       "thumb": "https://i4.ytimg.com/vi/_kbtHKcoL_4/hqdefault.jpg",
-      "views": 8437,
+      "views": 8440,
       "isShort": true,
       "description": "La fiestera y los mantenidos están en la cama, a medio dormir, esperando. Pregunto: «¿Qué será que no huele a almuerzo?». Vuelvo a preguntar: «¿Ah? ¿No huele a almuerzo?». Y al final: «¿Qué será?».…"
-    },
-    {
-      "id": "FfN4YS9fFHI",
-      "title": "Su especialidad: comer 🐱 #Shorts",
-      "url": "https://www.youtube.com/shorts/FfN4YS9fFHI",
-      "published": "2026-12-03T22:43:33+00:00",
-      "thumb": "https://i3.ytimg.com/vi/FfN4YS9fFHI/hqdefault.jpg",
-      "views": 1006,
-      "isShort": true,
-      "description": "La nueva mantenida, la gatita atigrada que acaba de llegar, se concentra en lo suyo: el tazón. El narrador dice que es el animal más vago de la creación y que su especialidad es no hacer nada. En…"
-    },
-    {
-      "id": "3YHW7m4vtp0",
-      "title": "No me veo trabajando. #cats",
-      "url": "https://www.youtube.com/shorts/3YHW7m4vtp0",
-      "published": "2026-12-03T17:00:40+00:00",
-      "thumb": "https://i4.ytimg.com/vi/3YHW7m4vtp0/hqdefault.jpg",
-      "views": 5083,
-      "isShort": true,
-      "description": "La nueva mantenida no desea trabajar, solo comer, dormir y jugar con sus dueños. #cat"
     }
   ]
 }
