@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-12T16:17:05-05:00",
-  "updated": "2026-12-12T16:17:05-05:00",
+  "fetchedAt": "2026-12-13T05:50:48-05:00",
+  "updated": "2026-12-13T05:50:48-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/a8GyyyZ7KgU",
       "published": "2026-12-12T17:15:19+00:00",
       "thumb": "https://i2.ytimg.com/vi/a8GyyyZ7KgU/hqdefault.jpg",
-      "views": 1168,
+      "views": 1226,
       "isShort": true,
       "description": "Esto no es un hotel, señorita, ¡la casa se respeta! Un segundo de desorden y de una vez la pusieron en su sitio contra el sofá… miren esa cara boca arriba antes de que la mamá se fuera caminando…"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/8OuiUk-El68",
       "published": "2026-12-11T22:45:21+00:00",
       "thumb": "https://i1.ytimg.com/vi/8OuiUk-El68/hqdefault.jpg",
-      "views": 1089,
+      "views": 1091,
       "isShort": true,
       "description": "Por fin cayó uno de los mantenidos: directo a la cárcel por no trabajar ni aportar nada en la casa. Miren esa cara de inocente mirando a la cámara… primero busca por dónde fugarse y después pone…"
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/t1eOf1W9h2E",
       "published": "2026-12-10T17:44:45+00:00",
       "thumb": "https://i1.ytimg.com/vi/t1eOf1W9h2E/hqdefault.jpg",
-      "views": 5809,
+      "views": 6061,
       "isShort": true,
       "description": "Iba en la camioneta y me encontré a este gato trepado en la reja como si nada. Le puse la noticia que le correspondía, porque esa cara de \"a mí qué\" no miente: no se bañó ayer, ni hoy, y al parecer…"
     },
@@ -70,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/WvUfMg7PKMk",
       "published": "2026-12-08T00:27:38+00:00",
       "thumb": "https://i4.ytimg.com/vi/WvUfMg7PKMk/hqdefault.jpg",
-      "views": 5033,
+      "views": 5034,
       "isShort": true,
       "description": "El perrito de arnés rosado no deja de ladrar: se tomó muy en serio su trabajo de guardaespaldas. Detrás de él, el golden está sentado tan campante, como si nada. Y cuando aparece alguien en moto,…"
     },
@@ -120,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/TQ0K3mRPz4o",
       "published": "2026-12-05T22:30:38+00:00",
       "thumb": "https://i1.ytimg.com/vi/TQ0K3mRPz4o/hqdefault.jpg",
-      "views": 3031,
+      "views": 3032,
       "isShort": true,
       "description": "Encontré a los mantenidos en el sofá, a oscuras, y en cuanto prendí la luz del celular se lanzaron a esconderse entre las almohadas. Algo hicieron. El café se quedó en el hueco con cara de culpable,…"
     },
