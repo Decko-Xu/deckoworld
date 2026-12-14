@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-13T05:50:48-05:00",
-  "updated": "2026-12-13T05:50:48-05:00",
+  "fetchedAt": "2026-12-13T21:56:15-05:00",
+  "updated": "2026-12-13T21:56:15-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/a8GyyyZ7KgU",
       "published": "2026-12-12T17:15:19+00:00",
       "thumb": "https://i2.ytimg.com/vi/a8GyyyZ7KgU/hqdefault.jpg",
-      "views": 1226,
+      "views": 1270,
       "isShort": true,
       "description": "Esto no es un hotel, señorita, ¡la casa se respeta! Un segundo de desorden y de una vez la pusieron en su sitio contra el sofá… miren esa cara boca arriba antes de que la mamá se fuera caminando…"
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/t1eOf1W9h2E",
       "published": "2026-12-10T17:44:45+00:00",
       "thumb": "https://i1.ytimg.com/vi/t1eOf1W9h2E/hqdefault.jpg",
-      "views": 6061,
+      "views": 6191,
       "isShort": true,
       "description": "Iba en la camioneta y me encontré a este gato trepado en la reja como si nada. Le puse la noticia que le correspondía, porque esa cara de \"a mí qué\" no miente: no se bañó ayer, ni hoy, y al parecer…"
     },
@@ -80,7 +80,7 @@
       "url": "https://www.youtube.com/shorts/xVPY4aDVMT0",
       "published": "2026-12-07T21:30:10+00:00",
       "thumb": "https://i1.ytimg.com/vi/xVPY4aDVMT0/hqdefault.jpg",
-      "views": 721,
+      "views": 722,
       "isShort": true,
       "description": "Este par de gatos se puso en modo espía para bajarse una palomita. El atigrado se quedó congelado con la pata estirada como si fuera una misión imposible, el naranja vigilando… y la paloma ni se…"
     },
@@ -110,7 +110,7 @@
       "url": "https://www.youtube.com/shorts/4TemaopQkgc",
       "published": "2026-12-06T22:15:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/4TemaopQkgc/hqdefault.jpg",
-      "views": 7051,
+      "views": 7055,
       "isShort": true,
       "description": "El dorado, uno de los mantenidos, se me acercó por la alfombra, se sentó y me miró con esa carita. En el audio se oye \"mira qué hermosura\" y \"mi pequeño bichito peludo\", y al final se lanza hacia mí…"
     },
@@ -130,7 +130,7 @@
       "url": "https://www.youtube.com/shorts/P9OUOqBhLF8",
       "published": "2026-12-05T20:40:41+00:00",
       "thumb": "https://i1.ytimg.com/vi/P9OUOqBhLF8/hqdefault.jpg",
-      "views": 1392,
+      "views": 1393,
       "isShort": true,
       "description": "¿Puedes seguirme el ritmo?"
     },
