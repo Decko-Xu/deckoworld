@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-15T12:40:29-05:00",
-  "updated": "2026-12-15T12:40:29-05:00",
+  "fetchedAt": "2026-12-16T03:16:21-05:00",
+  "updated": "2026-12-16T03:16:21-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "XSVyp1n8bbc",
+      "title": "Me mandaron a dormir y yo tenía otros planes #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/XSVyp1n8bbc",
+      "published": "2026-12-15T17:45:04+00:00",
+      "thumb": "https://i1.ytimg.com/vi/XSVyp1n8bbc/hqdefault.jpg",
+      "views": 894,
+      "isShort": true,
+      "description": "Son las horas de dormir, me lo susurran bajito… pero yo estaba muy ocupado investigando esa pulsera roja y esa muñeca tan rica para mordisquear. Me siento, miro a la cámara con mi mejor cara de…"
+    },
     {
       "id": "a8GyyyZ7KgU",
       "title": "¡Esto no es un hotel, señorita! 🐶 #Shorts #dog",
       "url": "https://www.youtube.com/shorts/a8GyyyZ7KgU",
       "published": "2026-12-12T17:15:19+00:00",
       "thumb": "https://i2.ytimg.com/vi/a8GyyyZ7KgU/hqdefault.jpg",
-      "views": 1305,
+      "views": 1333,
       "isShort": true,
       "description": "Esto no es un hotel, señorita, ¡la casa se respeta! Un segundo de desorden y de una vez la pusieron en su sitio contra el sofá… miren esa cara boca arriba antes de que la mamá se fuera caminando…"
     },
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/8OuiUk-El68",
       "published": "2026-12-11T22:45:21+00:00",
       "thumb": "https://i1.ytimg.com/vi/8OuiUk-El68/hqdefault.jpg",
-      "views": 1091,
+      "views": 1093,
       "isShort": true,
       "description": "Por fin cayó uno de los mantenidos: directo a la cárcel por no trabajar ni aportar nada en la casa. Miren esa cara de inocente mirando a la cámara… primero busca por dónde fugarse y después pone…"
     },
@@ -30,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/P7RCnEZ0x4U",
       "published": "2026-12-11T14:52:10+00:00",
       "thumb": "https://i1.ytimg.com/vi/P7RCnEZ0x4U/hqdefault.jpg",
-      "views": 787,
+      "views": 788,
       "isShort": true,
       "description": "Hoy hubo pelea estelar en la casa: la mamá contra uno de los mantenidos, con campana de ring y todo. Hubo agarre, descanso en la esquina, emboscada para el Round 2 y hasta se salieron del…"
     },
@@ -60,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/SJatmN6pew8",
       "published": "2026-12-09T17:15:30+00:00",
       "thumb": "https://i4.ytimg.com/vi/SJatmN6pew8/hqdefault.jpg",
-      "views": 791,
+      "views": 796,
       "isShort": true,
       "description": "¿Se acuerdan de Valentino, el campeón de los mantenidos? Se fue a vivir con una nueva familia y me mandaron este video: ahora se llama Luigi, tiene patio, hojas para morder y un niño que juega con…"
     },
@@ -80,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/xVPY4aDVMT0",
       "published": "2026-12-07T21:30:10+00:00",
       "thumb": "https://i1.ytimg.com/vi/xVPY4aDVMT0/hqdefault.jpg",
-      "views": 758,
+      "views": 759,
       "isShort": true,
       "description": "Este par de gatos se puso en modo espía para bajarse una palomita. El atigrado se quedó congelado con la pata estirada como si fuera una misión imposible, el naranja vigilando… y la paloma ni se…"
     },
@@ -143,16 +153,6 @@
       "views": 1005,
       "isShort": true,
       "description": "La cabra grande se recostó otra vez junto al andén, masticando con calma y mirando fijo a cámara. Esa cara dice todo: no me importa. Yo me sentí identificado."
-    },
-    {
-      "id": "oePwXJlSF4k",
-      "title": "¿La adoptamos para la manada? #shorts #goat #goal t",
-      "url": "https://www.youtube.com/shorts/oePwXJlSF4k",
-      "published": "2026-12-05T14:43:17+00:00",
-      "thumb": "https://i4.ytimg.com/vi/oePwXJlSF4k/hqdefault.jpg",
-      "views": 1021,
-      "isShort": true,
-      "description": "Será que adoptamos esta cabra para completar la manada. Es una cabra grande, de pelo rojizo, picando unas ramas secas detrás del muro, con la casita verde y blanca atrás. En esta casa la manada ya…"
     }
   ]
 }
