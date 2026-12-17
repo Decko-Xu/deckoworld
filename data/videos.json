@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-16T22:55:28-05:00",
-  "updated": "2026-12-16T22:55:28-05:00",
+  "fetchedAt": "2026-12-17T07:05:29-05:00",
+  "updated": "2026-12-17T07:05:29-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/XSVyp1n8bbc",
       "published": "2026-12-15T17:45:04+00:00",
       "thumb": "https://i1.ytimg.com/vi/XSVyp1n8bbc/hqdefault.jpg",
-      "views": 911,
+      "views": 1020,
       "isShort": true,
       "description": "Son las horas de dormir, me lo susurran bajito… pero yo estaba muy ocupado investigando esa pulsera roja y esa muñeca tan rica para mordisquear. Me siento, miro a la cámara con mi mejor cara de…"
     },
