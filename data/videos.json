@@ -1,16 +1,36 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-17T07:05:29-05:00",
-  "updated": "2026-12-17T07:05:29-05:00",
+  "fetchedAt": "2026-12-17T16:37:40-05:00",
+  "updated": "2026-12-17T16:37:40-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "XZmcNQiJkLY",
+      "title": "El gato de la vecina vino a reclamar y no acepta excusas #Shorts #cat",
+      "url": "https://www.youtube.com/shorts/XZmcNQiJkLY",
+      "published": "2026-12-17T20:00:15+00:00",
+      "thumb": "https://i1.ytimg.com/vi/XZmcNQiJkLY/hqdefault.jpg",
+      "views": 788,
+      "isShort": true,
+      "description": "Mi vecina me compartió este video de su gato, y el señor llegó con una lista de quejas: \"¿Y mi comida?\", \"Llevo dos minutos esperando, señora…\", y cuando se acerca a la cámara, el reclamo ya es…"
+    },
+    {
+      "id": "wGG6-MArAcQ",
+      "title": "Llegué a la casa nueva y esta cama ya es mía #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/wGG6-MArAcQ",
+      "published": "2026-12-17T16:45:39+00:00",
+      "thumb": "https://i4.ytimg.com/vi/wGG6-MArAcQ/hqdefault.jpg",
+      "views": 1028,
+      "isShort": true,
+      "description": "Casa nueva, cama nueva… y un cachorrito crema que llegó con la idea muy clara de tomar posesión. Se trepa, se acomoda, insiste y vuelve a insistir, mientras el de suéter azul mira a la cámara como…"
+    },
     {
       "id": "XSVyp1n8bbc",
       "title": "Me mandaron a dormir y yo tenía otros planes #Shorts #dog",
       "url": "https://www.youtube.com/shorts/XSVyp1n8bbc",
       "published": "2026-12-15T17:45:04+00:00",
       "thumb": "https://i1.ytimg.com/vi/XSVyp1n8bbc/hqdefault.jpg",
-      "views": 1020,
+      "views": 1022,
       "isShort": true,
       "description": "Son las horas de dormir, me lo susurran bajito… pero yo estaba muy ocupado investigando esa pulsera roja y esa muñeca tan rica para mordisquear. Me siento, miro a la cámara con mi mejor cara de…"
     },
@@ -133,26 +153,6 @@
       "views": 3032,
       "isShort": true,
       "description": "Encontré a los mantenidos en el sofá, a oscuras, y en cuanto prendí la luz del celular se lanzaron a esconderse entre las almohadas. Algo hicieron. El café se quedó en el hueco con cara de culpable,…"
-    },
-    {
-      "id": "P9OUOqBhLF8",
-      "title": "¿Puedes seguirme el ritmo? #GATOS #cat",
-      "url": "https://www.youtube.com/shorts/P9OUOqBhLF8",
-      "published": "2026-12-05T20:40:41+00:00",
-      "thumb": "https://i1.ytimg.com/vi/P9OUOqBhLF8/hqdefault.jpg",
-      "views": 1394,
-      "isShort": true,
-      "description": "¿Puedes seguirme el ritmo?"
-    },
-    {
-      "id": "bOv8dSopFr0",
-      "title": "No me importa, y se nota 🐐 #shorts #goat",
-      "url": "https://www.youtube.com/shorts/bOv8dSopFr0",
-      "published": "2026-12-05T18:45:21+00:00",
-      "thumb": "https://i3.ytimg.com/vi/bOv8dSopFr0/hqdefault.jpg",
-      "views": 1005,
-      "isShort": true,
-      "description": "La cabra grande se recostó otra vez junto al andén, masticando con calma y mirando fijo a cámara. Esa cara dice todo: no me importa. Yo me sentí identificado."
     }
   ]
 }
