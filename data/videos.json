@@ -1,9 +1,19 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-18T06:46:30-05:00",
-  "updated": "2026-12-18T06:46:30-05:00",
+  "fetchedAt": "2026-12-18T12:06:54-05:00",
+  "updated": "2026-12-18T12:06:54-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "KMYsaBx9_GQ",
+      "title": "¿#netflix  o miedo? Misión Imposible 🕶️ #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/KMYsaBx9_GQ",
+      "published": "2026-12-18T16:50:19+00:00",
+      "thumb": "https://i4.ytimg.com/vi/KMYsaBx9_GQ/hqdefault.jpg",
+      "views": 179,
+      "isShort": true,
+      "description": "El mono se acomodó en la cama y se puso en modo agente secreto viendo Misión Imposible, súper concentrado. ¿Netflix o miedo? Yo creo que un poquito de las dos. Y cuando se dio cuenta de que lo…"
+    },
     {
       "id": "YrZLQPk300o",
       "title": "Tampoco Trabaja y no deja Dormir. #shorts #dog",
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/XZmcNQiJkLY",
       "published": "2026-12-17T20:00:15+00:00",
       "thumb": "https://i1.ytimg.com/vi/XZmcNQiJkLY/hqdefault.jpg",
-      "views": 1225,
+      "views": 1238,
       "isShort": true,
       "description": "Mi vecina me compartió este video de su gato, y el señor llegó con una lista de quejas: \"¿Y mi comida?\", \"Llevo dos minutos esperando, señora…\", y cuando se acerca a la cámara, el reclamo ya es…"
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/XSVyp1n8bbc",
       "published": "2026-12-15T17:45:04+00:00",
       "thumb": "https://i1.ytimg.com/vi/XSVyp1n8bbc/hqdefault.jpg",
-      "views": 1022,
+      "views": 1023,
       "isShort": true,
       "description": "Son las horas de dormir, me lo susurran bajito… pero yo estaba muy ocupado investigando esa pulsera roja y esa muñeca tan rica para mordisquear. Me siento, miro a la cámara con mi mejor cara de…"
     },
@@ -143,16 +153,6 @@
       "views": 788,
       "isShort": true,
       "description": "Policarpo, mi gato atigrado gris, el mantenido, estaba en la cobija junto a la ventana, lamiéndose la pata con toda la tranquilidad del mundo. En el audio ella se defiende: que no es mantenido, que…"
-    },
-    {
-      "id": "4TemaopQkgc",
-      "title": "¿Me llevas, hermosura? 🐶 #shorts #dog",
-      "url": "https://www.youtube.com/shorts/4TemaopQkgc",
-      "published": "2026-12-06T22:15:25+00:00",
-      "thumb": "https://i1.ytimg.com/vi/4TemaopQkgc/hqdefault.jpg",
-      "views": 7059,
-      "isShort": true,
-      "description": "El dorado, uno de los mantenidos, se me acercó por la alfombra, se sentó y me miró con esa carita. En el audio se oye \"mira qué hermosura\" y \"mi pequeño bichito peludo\", y al final se lanza hacia mí…"
     }
   ]
 }
