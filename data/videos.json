@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-17T22:14:04-05:00",
-  "updated": "2026-12-17T22:14:04-05:00",
+  "fetchedAt": "2026-12-18T06:46:30-05:00",
+  "updated": "2026-12-18T06:46:30-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/YrZLQPk300o",
       "published": "2026-12-17T22:00:03+00:00",
       "thumb": "https://i2.ytimg.com/vi/YrZLQPk300o/hqdefault.jpg",
-      "views": 890,
+      "views": 897,
       "isShort": true,
       "description": "¿En tu casa quién es el vecino intenso: el que no para de molestar o el que aguanta todo con cara de paciencia? 🐾"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/XZmcNQiJkLY",
       "published": "2026-12-17T20:00:15+00:00",
       "thumb": "https://i1.ytimg.com/vi/XZmcNQiJkLY/hqdefault.jpg",
-      "views": 1178,
+      "views": 1225,
       "isShort": true,
       "description": "Mi vecina me compartió este video de su gato, y el señor llegó con una lista de quejas: \"¿Y mi comida?\", \"Llevo dos minutos esperando, señora…\", y cuando se acerca a la cámara, el reclamo ya es…"
     },
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/wGG6-MArAcQ",
       "published": "2026-12-17T16:45:39+00:00",
       "thumb": "https://i4.ytimg.com/vi/wGG6-MArAcQ/hqdefault.jpg",
-      "views": 1040,
+      "views": 1054,
       "isShort": true,
       "description": "Casa nueva, cama nueva… y un cachorrito crema que llegó con la idea muy clara de tomar posesión. Se trepa, se acomoda, insiste y vuelve a insistir, mientras el de suéter azul mira a la cámara como…"
     },
