@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-18T16:26:08-05:00",
-  "updated": "2026-12-18T16:26:08-05:00",
+  "fetchedAt": "2026-12-18T22:07:42-05:00",
+  "updated": "2026-12-18T22:07:42-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "4iBbLBLmolo",
+      "title": "¡Llamen a los bomberos! Emergencia 🚒 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/4iBbLBLmolo",
+      "published": "2026-12-18T23:30:19+00:00",
+      "thumb": "https://i1.ytimg.com/vi/4iBbLBLmolo/hqdefault.jpg",
+      "views": 1026,
+      "isShort": true,
+      "description": "Por fin sacamos al mono al patio a pasear… y lo primero que hizo fue activar la manguera de emergencia en pleno adoquín, como todo un bombero profesional en servicio. Chorrito por aquí, chorrito por…"
+    },
     {
       "id": "tkg8y-0cP34",
       "title": "Se le acabó la batería a mitad del camino 🪫 #shorts #dog",
       "url": "https://www.youtube.com/shorts/tkg8y-0cP34",
       "published": "2026-12-18T21:00:21+00:00",
       "thumb": "https://i1.ytimg.com/vi/tkg8y-0cP34/hqdefault.jpg",
-      "views": 279,
+      "views": 1687,
       "isShort": true,
       "description": "El mono iba saliendo de la cama muy decidido, pero a mitad de camino se le acabó la batería: 5%… 2%… 0%. Y ahí quedó, resbalándose dormido hacia la alfombra, sin fuerzas ni para abrir los ojos.…"
     },
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/KMYsaBx9_GQ",
       "published": "2026-12-18T16:50:19+00:00",
       "thumb": "https://i4.ytimg.com/vi/KMYsaBx9_GQ/hqdefault.jpg",
-      "views": 895,
+      "views": 931,
       "isShort": true,
       "description": "El mono se acomodó en la cama y se puso en modo agente secreto viendo Misión Imposible, súper concentrado. ¿Netflix o miedo? Yo creo que un poquito de las dos. Y cuando se dio cuenta de que lo…"
     },
@@ -40,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/XZmcNQiJkLY",
       "published": "2026-12-17T20:00:15+00:00",
       "thumb": "https://i1.ytimg.com/vi/XZmcNQiJkLY/hqdefault.jpg",
-      "views": 1261,
+      "views": 1296,
       "isShort": true,
       "description": "Mi vecina me compartió este video de su gato, y el señor llegó con una lista de quejas: \"¿Y mi comida?\", \"Llevo dos minutos esperando, señora…\", y cuando se acerca a la cámara, el reclamo ya es…"
     },
@@ -50,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/wGG6-MArAcQ",
       "published": "2026-12-17T16:45:39+00:00",
       "thumb": "https://i4.ytimg.com/vi/wGG6-MArAcQ/hqdefault.jpg",
-      "views": 1054,
+      "views": 1055,
       "isShort": true,
       "description": "Casa nueva, cama nueva… y un cachorrito crema que llegó con la idea muy clara de tomar posesión. Se trepa, se acomoda, insiste y vuelve a insistir, mientras el de suéter azul mira a la cámara como…"
     },
@@ -60,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/XSVyp1n8bbc",
       "published": "2026-12-15T17:45:04+00:00",
       "thumb": "https://i1.ytimg.com/vi/XSVyp1n8bbc/hqdefault.jpg",
-      "views": 1023,
+      "views": 1024,
       "isShort": true,
       "description": "Son las horas de dormir, me lo susurran bajito… pero yo estaba muy ocupado investigando esa pulsera roja y esa muñeca tan rica para mordisquear. Me siento, miro a la cámara con mi mejor cara de…"
     },
@@ -143,16 +153,6 @@
       "views": 758,
       "isShort": true,
       "description": "Este par de gatos se puso en modo espía para bajarse una palomita. El atigrado se quedó congelado con la pata estirada como si fuera una misión imposible, el naranja vigilando… y la paloma ni se…"
-    },
-    {
-      "id": "pBVyPlsAwko",
-      "title": "Adiós, Valentino: el campeón se va 🐶 #Shorts #dog",
-      "url": "https://www.youtube.com/shorts/pBVyPlsAwko",
-      "published": "2026-12-07T17:45:11+00:00",
-      "thumb": "https://i1.ytimg.com/vi/pBVyPlsAwko/hqdefault.jpg",
-      "views": 1112,
-      "isShort": true,
-      "description": "Hoy Valentino, el campeón de los mantenidos, abandona la casa estudio. Se va para otro hogar igual de bonito. En este video, el ladrón de llaves se despide a su manera: con el llavero en la boca y…"
     }
   ]
 }
