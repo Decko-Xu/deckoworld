@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-19T06:14:08-05:00",
-  "updated": "2026-12-19T06:14:08-05:00",
+  "fetchedAt": "2026-12-19T11:16:22-05:00",
+  "updated": "2026-12-19T11:16:22-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/4iBbLBLmolo",
       "published": "2026-12-18T23:30:19+00:00",
       "thumb": "https://i1.ytimg.com/vi/4iBbLBLmolo/hqdefault.jpg",
-      "views": 1093,
+      "views": 1219,
       "isShort": true,
       "description": "Por fin sacamos al mono al patio a pasear… y lo primero que hizo fue activar la manguera de emergencia en pleno adoquín, como todo un bombero profesional en servicio. Chorrito por aquí, chorrito por…"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/tkg8y-0cP34",
       "published": "2026-12-18T21:00:21+00:00",
       "thumb": "https://i1.ytimg.com/vi/tkg8y-0cP34/hqdefault.jpg",
-      "views": 2387,
+      "views": 2410,
       "isShort": true,
       "description": "El mono iba saliendo de la cama muy decidido, pero a mitad de camino se le acabó la batería: 5%… 2%… 0%. Y ahí quedó, resbalándose dormido hacia la alfombra, sin fuerzas ni para abrir los ojos.…"
     },
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/KMYsaBx9_GQ",
       "published": "2026-12-18T16:50:19+00:00",
       "thumb": "https://i4.ytimg.com/vi/KMYsaBx9_GQ/hqdefault.jpg",
-      "views": 956,
+      "views": 970,
       "isShort": true,
       "description": "El mono se acomodó en la cama y se puso en modo agente secreto viendo Misión Imposible, súper concentrado. ¿Netflix o miedo? Yo creo que un poquito de las dos. Y cuando se dio cuenta de que lo…"
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/YrZLQPk300o",
       "published": "2026-12-17T22:00:03+00:00",
       "thumb": "https://i2.ytimg.com/vi/YrZLQPk300o/hqdefault.jpg",
-      "views": 896,
+      "views": 1180,
       "isShort": true,
       "description": "¿En tu casa quién es el vecino intenso: el que no para de molestar o el que aguanta todo con cara de paciencia? 🐾"
     },
@@ -50,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/XZmcNQiJkLY",
       "published": "2026-12-17T20:00:15+00:00",
       "thumb": "https://i1.ytimg.com/vi/XZmcNQiJkLY/hqdefault.jpg",
-      "views": 1315,
+      "views": 1318,
       "isShort": true,
       "description": "Mi vecina me compartió este video de su gato, y el señor llegó con una lista de quejas: \"¿Y mi comida?\", \"Llevo dos minutos esperando, señora…\", y cuando se acerca a la cámara, el reclamo ya es…"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/wGG6-MArAcQ",
       "published": "2026-12-17T16:45:39+00:00",
       "thumb": "https://i4.ytimg.com/vi/wGG6-MArAcQ/hqdefault.jpg",
-      "views": 1119,
+      "views": 1205,
       "isShort": true,
       "description": "Casa nueva, cama nueva… y un cachorrito crema que llegó con la idea muy clara de tomar posesión. Se trepa, se acomoda, insiste y vuelve a insistir, mientras el de suéter azul mira a la cámara como…"
     },
