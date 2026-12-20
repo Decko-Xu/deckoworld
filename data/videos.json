@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-20T06:23:47-05:00",
-  "updated": "2026-12-20T06:23:47-05:00",
+  "fetchedAt": "2026-12-20T11:31:28-05:00",
+  "updated": "2026-12-20T11:31:28-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/4iBbLBLmolo",
       "published": "2026-12-18T23:30:19+00:00",
       "thumb": "https://i1.ytimg.com/vi/4iBbLBLmolo/hqdefault.jpg",
-      "views": 2189,
+      "views": 2191,
       "isShort": true,
       "description": "Por fin sacamos al mono al patio a pasear… y lo primero que hizo fue activar la manguera de emergencia en pleno adoquín, como todo un bombero profesional en servicio. Chorrito por aquí, chorrito por…"
     },
@@ -50,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/XZmcNQiJkLY",
       "published": "2026-12-17T20:00:15+00:00",
       "thumb": "https://i1.ytimg.com/vi/XZmcNQiJkLY/hqdefault.jpg",
-      "views": 1342,
+      "views": 1345,
       "isShort": true,
       "description": "Mi vecina me compartió este video de su gato, y el señor llegó con una lista de quejas: \"¿Y mi comida?\", \"Llevo dos minutos esperando, señora…\", y cuando se acerca a la cámara, el reclamo ya es…"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/wGG6-MArAcQ",
       "published": "2026-12-17T16:45:39+00:00",
       "thumb": "https://i4.ytimg.com/vi/wGG6-MArAcQ/hqdefault.jpg",
-      "views": 1205,
+      "views": 1206,
       "isShort": true,
       "description": "Casa nueva, cama nueva… y un cachorrito crema que llegó con la idea muy clara de tomar posesión. Se trepa, se acomoda, insiste y vuelve a insistir, mientras el de suéter azul mira a la cámara como…"
     },
