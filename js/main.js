@@ -220,3 +220,50 @@
   if(rm && rm.addEventListener) rm.addEventListener("change", apply);
   v.addEventListener("error", function(){ v.style.display="none"; }, true);
 })();
+
+/* Sonido de la portada: solo se activa o silencia con el botón (los navegadores bloquean el audio automático). */
+(function(){
+  var btn=document.querySelector("[data-audio-toggle]");
+  var au=document.getElementById("heroAudio");
+  if(!btn||!au) return;
+  var label=btn.querySelector("[data-audio-label]");
+  var TARGET=0.6, FADE_IN=1200, FADE_OUT=350;
+  var fadeTimer=null, wantOn=false;
+  function setUI(on){
+    btn.classList.toggle("is-on",on);
+    btn.setAttribute("aria-pressed",String(on));
+    var t=on?"Silenciar el sonido de las olas":"Activar el sonido de las olas";
+    btn.setAttribute("aria-label",t); btn.setAttribute("title",t);
+    if(label) label.textContent=on?"Silenciar":"Sonido";
+  }
+  function stopFade(){ if(fadeTimer){ clearInterval(fadeTimer); fadeTimer=null; } }
+  function fade(to,ms,done){
+    stopFade();
+    var from=au.volume, t0=Date.now();
+    fadeTimer=setInterval(function(){
+      var k=Math.min(1,(Date.now()-t0)/ms);
+      var e=0.5-0.5*Math.cos(Math.PI*k);
+      try{ au.volume=Math.max(0,Math.min(1,from+(to-from)*e)); }catch(err){}
+      if(k>=1){ stopFade(); if(done) done(); }
+    },30);
+  }
+  function turnOn(){
+    wantOn=true;
+    try{ au.volume=0; }catch(e){}
+    var p=au.play();
+    var ok=function(){ if(!wantOn) return; setUI(true); fade(TARGET,FADE_IN); };
+    var fail=function(){ wantOn=false; setUI(false); };
+    if(p&&p.then) p.then(ok,fail); else ok();
+  }
+  function turnOff(){
+    wantOn=false;
+    setUI(false);
+    fade(0,FADE_OUT,function(){ if(!wantOn){ au.pause(); try{ au.volume=TARGET; }catch(e){} } });
+  }
+  btn.addEventListener("click",function(e){
+    e.preventDefault(); e.stopPropagation();
+    if(wantOn) turnOff(); else turnOn();
+  });
+  au.addEventListener("error",function(){ btn.hidden=true; },true);
+  setUI(false);
+})();

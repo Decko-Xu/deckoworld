@@ -372,3 +372,30 @@ html[data-theme="light"] .logo img,html[data-theme="light"] .footer-brand img{fi
 @media (prefers-reduced-motion: reduce){
   .hero-media .hero-cover-media{display:none}
 }
+
+/* Sonido de la portada: botón discreto tipo píldora, abajo a la derecha del escenario. */
+.hero-audio-btn{position:absolute;right:clamp(10px,2.2cqw,28px);bottom:clamp(8px,1.8cqw,24px);z-index:3;display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px 0 11px;border-radius:999px;border:1px solid rgba(255,255,255,.26);background:rgba(9,11,15,.58);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#F1F5F9;font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.04em;line-height:1;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.35);transition:border-color .2s,background .2s,color .2s,box-shadow .2s}
+.hero-audio-btn:hover{border-color:rgba(255,255,255,.5);background:rgba(9,11,15,.78)}
+.hero-audio-btn:focus-visible{outline:2px solid var(--red-h);outline-offset:2px}
+.hero-audio-btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+.hero-audio-btn .ico-snd-on{display:none}
+.hero-audio-btn.is-on{border-color:rgba(220,38,38,.75);box-shadow:0 4px 18px rgba(0,0,0,.35),0 0 0 1px rgba(220,38,38,.25),0 0 16px rgba(220,38,38,.22)}
+.hero-audio-btn.is-on .ico-snd-off{display:none}
+.hero-audio-btn.is-on .ico-snd-on{display:block;color:#F87171}
+.hero-audio-btn.is-on::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);box-shadow:0 0 8px rgba(220,38,38,.8);flex:none;animation:heroAudioPulse 2.2s ease-in-out infinite}
+@keyframes heroAudioPulse{0%,100%{opacity:1}50%{opacity:.45}}
+html[data-theme="light"] .hero-audio-btn{background:rgba(248,250,252,.82);border-color:rgba(15,23,42,.22);color:#0F172A;box-shadow:0 4px 16px rgba(0,0,0,.28)}
+html[data-theme="light"] .hero-audio-btn:hover{background:rgba(255,255,255,.94);border-color:rgba(15,23,42,.4)}
+html[data-theme="light"] .hero-audio-btn.is-on{border-color:rgba(220,38,38,.8)}
+html[data-theme="light"] .hero-audio-btn.is-on .ico-snd-on{color:var(--red)}
+#heroAudio{display:none}
+@media (max-width:600px){
+  .hero-audio-btn{right:8px;bottom:7px;height:30px;padding:0 10px 0 8px;gap:5px;font-size:11px}
+  .hero-audio-btn svg{width:15px;height:15px}
+  .hero-audio-btn.is-on::after{width:5px;height:5px}
+}
+@media (max-width:360px){
+  .hero-audio-btn{padding:0 8px}
+  .hero-audio-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}
+@media (prefers-reduced-motion: reduce){.hero-audio-btn.is-on::after{animation:none}}

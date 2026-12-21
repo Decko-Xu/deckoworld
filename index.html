@@ -22,12 +22,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://i.ytimg.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/portada_limpia_oscura.jpg?v=20261221e">
+<link rel="preload" as="image" href="assets/portada_limpia_oscura.jpg?v=20261221f">
 <script>
 /* Aplica el tema guardado antes del primer pintado (oscuro por defecto) */
 (function(){try{var t=localStorage.getItem("dw-theme");if(t==="light"){document.documentElement.setAttribute("data-theme","light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#F8FAFC");}}catch(e){}})();
 </script>
-<link rel="stylesheet" href="css/styles.css?v=20261221e">
+<link rel="stylesheet" href="css/styles.css?v=20261221f">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -65,15 +65,21 @@
 <main id="contenido">
   <section class="hero" id="inicio">
     <div class="hero-media">
-      <img class="hero-cover hero-cover-still" src="assets/portada_limpia_oscura.jpg?v=20261221e" width="2560" height="1440" alt="Portada: el faro de Nazaré bajo una tormenta eléctrica, con el cuervo de Decko volando sobre el mar." fetchpriority="high">
-      <video class="hero-cover hero-cover-media" autoplay muted loop playsinline preload="auto" poster="assets/portada_limpia_oscura.jpg?v=20261221e" width="1920" height="1080" aria-hidden="true" tabindex="-1" disablepictureinpicture>
-        <source src="assets/portada_olas_loop.mp4?v=20261221e" type="video/mp4">
+      <img class="hero-cover hero-cover-still" src="assets/portada_limpia_oscura.jpg?v=20261221f" width="2560" height="1440" alt="Portada: el faro de Nazaré bajo una tormenta eléctrica, con el cuervo de Decko volando sobre el mar." fetchpriority="high">
+      <video class="hero-cover hero-cover-media" autoplay muted loop playsinline preload="auto" poster="assets/portada_limpia_oscura.jpg?v=20261221f" width="1920" height="1080" aria-hidden="true" tabindex="-1" disablepictureinpicture>
+        <source src="assets/portada_olas_loop.mp4?v=20261221f" type="video/mp4">
       </video>
       <div class="hero-cover-copy">
         <h1 class="hero-cover-title">El planeta de Decko.</h1>
         <span class="hero-cover-rule" aria-hidden="true"></span>
         <p class="hero-cover-sub">Keep life simple</p>
       </div>
+      <button class="hero-audio-btn" type="button" data-audio-toggle aria-pressed="false" aria-label="Activar el sonido de las olas" title="Activar el sonido de las olas">
+        <svg class="ico-snd-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.2h3.4L12 5.4v13.2L7.4 14.8H4a1 1 0 0 1-1-1v-3.6a1 1 0 0 1 1-1z"/><path d="M16 9.2l5 5.6M21 9.2l-5 5.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        <svg class="ico-snd-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.2h3.4L12 5.4v13.2L7.4 14.8H4a1 1 0 0 1-1-1v-3.6a1 1 0 0 1 1-1z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8M18 6a8.4 8.4 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        <span class="hero-audio-label" data-audio-label>Sonido</span>
+      </button>
+      <audio id="heroAudio" loop preload="metadata"><source src="assets/sonido_portada.mp3?v=20261221f" type="audio/mpeg"></audio>
     </div>
   </section>
 
@@ -222,6 +228,6 @@ Las vivencias diarias de una vida, los recuerdos que construimos y el camino que
   </div>
 </div>
 
-<script src="js/main.js?v=20261221e" defer></script>
+<script src="js/main.js?v=20261221f" defer></script>
 </body>
 </html>
