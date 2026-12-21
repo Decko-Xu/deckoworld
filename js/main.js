@@ -221,15 +221,14 @@
   v.addEventListener("error", function(){ v.style.display="none"; }, true);
 })();
 
-/* Sonido de la portada: intenta sonar al entrar; si el navegador lo bloquea, arranca al primer toque/clic y deja el botón Silenciar. */
+/* Sonido de la portada: intenta entrar con sonido al cargar; sin arranque al hacer clic fuera del botón. */
 (function(){
   var btn=document.querySelector("[data-audio-toggle]");
   var au=document.getElementById("heroAudio");
   if(!btn||!au) return;
   var label=btn.querySelector("[data-audio-label]");
   var TARGET=0.6, FADE_IN=1000, FADE_OUT=350;
-  var fadeTimer=null, wantOn=true, userMuted=false, unlockArmed=false;
-  var unlockEvents=["pointerdown","touchstart","keydown","click"];
+  var fadeTimer=null, wantOn=false;
   function setUI(on){
     btn.classList.toggle("is-on",on);
     btn.setAttribute("aria-pressed",String(on));
@@ -248,45 +247,16 @@
       if(k>=1){ stopFade(); if(done) done(); }
     },30);
   }
-  function disarmUnlock(){
-    if(!unlockArmed) return;
-    unlockArmed=false;
-    unlockEvents.forEach(function(ev){ window.removeEventListener(ev,onFirstGesture,true); });
-  }
-  function armUnlock(){
-    if(unlockArmed||userMuted) return;
-    unlockArmed=true;
-    unlockEvents.forEach(function(ev){ window.addEventListener(ev,onFirstGesture,true); });
-  }
-  function onFirstGesture(e){
-    if(userMuted) { disarmUnlock(); return; }
-    if(e && e.target && btn.contains(e.target)) return;
-    disarmUnlock();
-    turnOn();
-  }
   function turnOn(){
-    userMuted=false;
     wantOn=true;
     try{ au.volume=0; }catch(e){}
     var p=au.play();
-    var ok=function(){
-      if(!wantOn||userMuted) return;
-      disarmUnlock();
-      setUI(true);
-      fade(TARGET,FADE_IN);
-    };
-    var fail=function(){
-      if(userMuted) return;
-      wantOn=false;
-      setUI(false);
-      armUnlock();
-    };
+    var ok=function(){ if(!wantOn) return; setUI(true); fade(TARGET,FADE_IN); };
+    var fail=function(){ wantOn=false; setUI(false); };
     if(p&&p.then) p.then(ok,fail); else ok();
   }
   function turnOff(){
-    userMuted=true;
     wantOn=false;
-    disarmUnlock();
     setUI(false);
     fade(0,FADE_OUT,function(){ if(!wantOn){ au.pause(); try{ au.volume=TARGET; }catch(e){} } });
   }
@@ -294,7 +264,7 @@
     e.preventDefault(); e.stopPropagation();
     if(wantOn) turnOff(); else turnOn();
   });
-  au.addEventListener("error",function(){ disarmUnlock(); btn.hidden=true; },true);
+  au.addEventListener("error",function(){ btn.hidden=true; },true);
   setUI(false);
   turnOn();
 })();
