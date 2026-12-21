@@ -22,8 +22,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://i.ytimg.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/portada_limpia_oscura.jpg">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="preload" as="image" href="assets/portada_limpia_oscura.jpg?v=20261221e">
+<script>
+/* Aplica el tema guardado antes del primer pintado (oscuro por defecto) */
+(function(){try{var t=localStorage.getItem("dw-theme");if(t==="light"){document.documentElement.setAttribute("data-theme","light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#F8FAFC");}}catch(e){}})();
+</script>
+<link rel="stylesheet" href="css/styles.css?v=20261221e">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,21 +54,32 @@
       <a href="#acerca">Acerca</a>
       <a class="nav-cta" href="https://www.youtube.com/@DeckoWorld?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Ver el canal</a>
     </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Cambiar a modo claro" title="Cambiar a modo claro">
+      <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.2v2.6M12 19.2v2.6M2.2 12h2.6M19.2 12h2.6M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M5.1 18.9l1.8-1.8M17.1 6.9l1.8-1.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+      <span class="theme-toggle-label" data-theme-label>Claro</span>
+    </button>
   </div>
 </header>
 
 <main id="contenido">
   <section class="hero" id="inicio">
     <div class="hero-media">
-      <img class="hero-cover" src="assets/portada_limpia_oscura.jpg" width="2560" height="1440" alt="Portada: el faro de Nazaré bajo una tormenta eléctrica, con el cuervo de Decko volando sobre el mar." fetchpriority="high">
-      <h1 class="hero-cover-title">El planeta de Decko.</h1>
+      <img class="hero-cover hero-cover-still" src="assets/portada_limpia_oscura.jpg?v=20261221e" width="2560" height="1440" alt="Portada: el faro de Nazaré bajo una tormenta eléctrica, con el cuervo de Decko volando sobre el mar." fetchpriority="high">
+      <video class="hero-cover hero-cover-media" autoplay muted loop playsinline preload="auto" poster="assets/portada_limpia_oscura.jpg?v=20261221e" width="1920" height="1080" aria-hidden="true" tabindex="-1" disablepictureinpicture>
+        <source src="assets/portada_olas_loop.mp4?v=20261221e" type="video/mp4">
+      </video>
+      <div class="hero-cover-copy">
+        <h1 class="hero-cover-title">El planeta de Decko.</h1>
+        <span class="hero-cover-rule" aria-hidden="true"></span>
+        <p class="hero-cover-sub">Keep life simple</p>
+      </div>
     </div>
   </section>
 
   <section class="hero-bar" aria-label="Presentación y cifras">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h2 class="hero-title">Keep life simple.</h2>
           <p class="hero-intro">Exploro el mundo, las ideas y las historias que importan.<br>Viajes, reflexiones y aventuras reales contadas sin filtros.</p>
           <div class="hero-actions">
             <a class="btn btn-red" data-latest href="https://www.youtube.com/@DeckoWorld" target="_blank" rel="noopener noreferrer">Ver el último video <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a>
@@ -207,6 +222,6 @@ Las vivencias diarias de una vida, los recuerdos que construimos y el camino que
   </div>
 </div>
 
-<script src="js/main.js" defer></script>
+<script src="js/main.js?v=20261221e" defer></script>
 </body>
 </html>

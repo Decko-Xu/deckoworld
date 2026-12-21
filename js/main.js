@@ -21,6 +21,29 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") setOpen(false); });
   }
 
+  /* Theme toggle (claro / oscuro), guardado en localStorage */
+  const themeBtn = $("[data-theme-toggle]");
+  if (themeBtn) {
+    const root = document.documentElement;
+    const label = $("[data-theme-label]", themeBtn);
+    const meta = $('meta[name="theme-color"]');
+    const sync = () => {
+      const light = root.getAttribute("data-theme") === "light";
+      themeBtn.setAttribute("aria-pressed", String(light));
+      const next = light ? "Cambiar a modo oscuro" : "Cambiar a modo claro";
+      themeBtn.setAttribute("aria-label", next); themeBtn.setAttribute("title", next);
+      if (label) label.textContent = light ? "Oscuro" : "Claro";
+      if (meta) meta.setAttribute("content", light ? "#F8FAFC" : "#0B0D10");
+    };
+    sync();
+    themeBtn.addEventListener("click", () => {
+      const light = root.getAttribute("data-theme") === "light";
+      if (light) root.removeAttribute("data-theme"); else root.setAttribute("data-theme", "light");
+      try { localStorage.setItem("dw-theme", light ? "dark" : "light"); } catch (e) {}
+      sync();
+    });
+  }
+
   /* Video lightbox */
   const lb = $("[data-lightbox]");
   let lastFocus = null;
@@ -181,4 +204,19 @@
       const grid = $("[data-video-grid]");
       if (grid && grid.getAttribute("aria-busy") === "true") grid.innerHTML = '<p class="empty-msg">Los videos están en <a href="https://www.youtube.com/@DeckoWorld" target="_blank" rel="noopener noreferrer">YouTube @DeckoWorld</a>.</p>';
     });
+})();
+
+/* Portada animada: pausa si el usuario prefiere movimiento reducido; reintenta reproducir en silencio. */
+(function(){
+  var v=document.querySelector(".hero-cover-media");
+  if(!v) return;
+  var rm=window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+  function apply(){
+    if(rm && rm.matches){ v.pause(); v.removeAttribute("autoplay"); }
+    else { var p=v.play(); if(p && p.catch) p.catch(function(){}); }
+  }
+  v.muted=true;
+  apply();
+  if(rm && rm.addEventListener) rm.addEventListener("change", apply);
+  v.addEventListener("error", function(){ v.style.display="none"; }, true);
 })();
