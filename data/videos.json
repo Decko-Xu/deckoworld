@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-21T18:54:55-05:00",
-  "updated": "2026-12-21T18:54:55-05:00",
+  "fetchedAt": "2026-12-22T08:12:33-05:00",
+  "updated": "2026-12-22T08:12:33-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/chdLRtwfhow",
       "published": "2026-12-21T22:00:16+00:00",
       "thumb": "https://i4.ytimg.com/vi/chdLRtwfhow/hqdefault.jpg",
-      "views": 685,
+      "views": 820,
       "isShort": true,
       "description": "¿Pero qué tipo de gatos son esos? 🤔"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/ehZ050hxm2k",
       "published": "2026-12-21T20:00:00+00:00",
       "thumb": "https://i2.ytimg.com/vi/ehZ050hxm2k/hqdefault.jpg",
-      "views": 1046,
+      "views": 1059,
       "isShort": true,
       "description": "Este mantenido tiene 3 camas, suaves, calienticas y seguramente caras… y aun así escogió la caja de cartón de su comida. Ahí se acomodó como un rey en su cama VIP, y si alguien intenta sacarlo,…"
     },
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/5uUAExaquWU",
       "published": "2026-12-21T17:00:28+00:00",
       "thumb": "https://i2.ytimg.com/vi/5uUAExaquWU/hqdefault.jpg",
-      "views": 953,
+      "views": 955,
       "isShort": true,
       "description": "Les presento a los dos guardianes oficiales de la cuadra, maestros de la vigilancia… por unos segundos. Se paran firmes, miran todo con cara de \"por aquí no pasa nadie\", y no duran ni 10 segundos…"
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/F6dGnlVZaQQ",
       "published": "2026-12-21T16:45:25+00:00",
       "thumb": "https://i3.ytimg.com/vi/F6dGnlVZaQQ/hqdefault.jpg",
-      "views": 1515,
+      "views": 2191,
       "isShort": true,
       "description": "Esto ya es demasiado… y no sé qué hacer. 😅"
     },
@@ -50,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/4iBbLBLmolo",
       "published": "2026-12-18T23:30:19+00:00",
       "thumb": "https://i1.ytimg.com/vi/4iBbLBLmolo/hqdefault.jpg",
-      "views": 3162,
+      "views": 3278,
       "isShort": true,
       "description": "Por fin sacamos al mono al patio a pasear… y lo primero que hizo fue activar la manguera de emergencia en pleno adoquín, como todo un bombero profesional en servicio. Chorrito por aquí, chorrito por…"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/tkg8y-0cP34",
       "published": "2026-12-18T21:00:21+00:00",
       "thumb": "https://i1.ytimg.com/vi/tkg8y-0cP34/hqdefault.jpg",
-      "views": 2435,
+      "views": 2458,
       "isShort": true,
       "description": "El mono iba saliendo de la cama muy decidido, pero a mitad de camino se le acabó la batería: 5%… 2%… 0%. Y ahí quedó, resbalándose dormido hacia la alfombra, sin fuerzas ni para abrir los ojos.…"
     },
@@ -70,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/KMYsaBx9_GQ",
       "published": "2026-12-18T16:50:19+00:00",
       "thumb": "https://i4.ytimg.com/vi/KMYsaBx9_GQ/hqdefault.jpg",
-      "views": 1103,
+      "views": 1127,
       "isShort": true,
       "description": "El mono se acomodó en la cama y se puso en modo agente secreto viendo Misión Imposible, súper concentrado. ¿Netflix o miedo? Yo creo que un poquito de las dos. Y cuando se dio cuenta de que lo…"
     },
@@ -90,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/XZmcNQiJkLY",
       "published": "2026-12-17T20:00:15+00:00",
       "thumb": "https://i1.ytimg.com/vi/XZmcNQiJkLY/hqdefault.jpg",
-      "views": 1396,
+      "views": 1397,
       "isShort": true,
       "description": "Mi vecina me compartió este video de su gato, y el señor llegó con una lista de quejas: \"¿Y mi comida?\", \"Llevo dos minutos esperando, señora…\", y cuando se acerca a la cámara, el reclamo ya es…"
     },
@@ -150,7 +150,7 @@
       "url": "https://www.youtube.com/shorts/t1eOf1W9h2E",
       "published": "2026-12-10T17:44:45+00:00",
       "thumb": "https://i1.ytimg.com/vi/t1eOf1W9h2E/hqdefault.jpg",
-      "views": 6240,
+      "views": 6242,
       "isShort": true,
       "description": "Iba en la camioneta y me encontré a este gato trepado en la reja como si nada. Le puse la noticia que le correspondía, porque esa cara de \"a mí qué\" no miente: no se bañó ayer, ni hoy, y al parecer…"
     }
