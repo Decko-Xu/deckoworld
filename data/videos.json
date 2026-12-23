@@ -1,16 +1,36 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-23T07:53:08-05:00",
-  "updated": "2026-12-23T07:53:08-05:00",
+  "fetchedAt": "2026-12-23T17:25:36-05:00",
+  "updated": "2026-12-23T17:25:36-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "Bnmxtik3YoY",
+      "title": "Muy bonitos, pero imposible mantenerlos 🐥 #Shorts #pollitospio #pollitos",
+      "url": "https://www.youtube.com/shorts/Bnmxtik3YoY",
+      "published": "2026-12-23T20:30:09+00:00",
+      "thumb": "https://i3.ytimg.com/vi/Bnmxtik3YoY/hqdefault.jpg",
+      "views": 652,
+      "isShort": true,
+      "description": "Entré al galpón y esto estaba lleno de pollitos: unos sentados, otros comiendo y otros mirándome como si ya fueran de la familia. Muy bonitos y todo, no lo niego… pero mantenerlos a todos es…"
+    },
+    {
+      "id": "x4uLTZfwbhA",
+      "title": "Me persiguen y quieren entrar a la manada 🐔 #Shorts #gallinas",
+      "url": "https://www.youtube.com/shorts/x4uLTZfwbhA",
+      "published": "2026-12-23T17:00:25+00:00",
+      "thumb": "https://i1.ytimg.com/vi/x4uLTZfwbhA/hqdefault.jpg",
+      "views": 783,
+      "isShort": true,
+      "description": "Yo caminando tranquilo por el patio y estas tres gallinas, dos cafés y una negra, detrás de mí como si fueran mi sombra. No sé si me quieren pedir comida, si me están vigilando o si ya decidieron…"
+    },
     {
       "id": "chdLRtwfhow",
       "title": "¡Policía! Se tomaron el árbol de gatos 🚔 #Shorts #dog #cat",
       "url": "https://www.youtube.com/shorts/chdLRtwfhow",
       "published": "2026-12-21T22:00:16+00:00",
       "thumb": "https://i4.ytimg.com/vi/chdLRtwfhow/hqdefault.jpg",
-      "views": 1042,
+      "views": 1043,
       "isShort": true,
       "description": "¿Pero qué tipo de gatos son esos? 🤔"
     },
@@ -40,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/F6dGnlVZaQQ",
       "published": "2026-12-21T16:45:25+00:00",
       "thumb": "https://i3.ytimg.com/vi/F6dGnlVZaQQ/hqdefault.jpg",
-      "views": 2804,
+      "views": 2857,
       "isShort": true,
       "description": "Esto ya es demasiado… y no sé qué hacer. 😅"
     },
@@ -50,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/4iBbLBLmolo",
       "published": "2026-12-18T23:30:19+00:00",
       "thumb": "https://i1.ytimg.com/vi/4iBbLBLmolo/hqdefault.jpg",
-      "views": 3551,
+      "views": 3553,
       "isShort": true,
       "description": "Por fin sacamos al mono al patio a pasear… y lo primero que hizo fue activar la manguera de emergencia en pleno adoquín, como todo un bombero profesional en servicio. Chorrito por aquí, chorrito por…"
     },
@@ -80,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/YrZLQPk300o",
       "published": "2026-12-17T22:00:03+00:00",
       "thumb": "https://i2.ytimg.com/vi/YrZLQPk300o/hqdefault.jpg",
-      "views": 1195,
+      "views": 1196,
       "isShort": true,
       "description": "¿En tu casa quién es el vecino intenso: el que no para de molestar o el que aguanta todo con cara de paciencia? 🐾"
     },
@@ -133,26 +153,6 @@
       "views": 1094,
       "isShort": true,
       "description": "Por fin cayó uno de los mantenidos: directo a la cárcel por no trabajar ni aportar nada en la casa. Miren esa cara de inocente mirando a la cámara… primero busca por dónde fugarse y después pone…"
-    },
-    {
-      "id": "P7RCnEZ0x4U",
-      "title": "Mamá vs. el mantenido: Round 1 🥊 #shorts",
-      "url": "https://www.youtube.com/shorts/P7RCnEZ0x4U",
-      "published": "2026-12-11T14:52:10+00:00",
-      "thumb": "https://i1.ytimg.com/vi/P7RCnEZ0x4U/hqdefault.jpg",
-      "views": 790,
-      "isShort": true,
-      "description": "Hoy hubo pelea estelar en la casa: la mamá contra uno de los mantenidos, con campana de ring y todo. Hubo agarre, descanso en la esquina, emboscada para el Round 2 y hasta se salieron del…"
-    },
-    {
-      "id": "t1eOf1W9h2E",
-      "title": "Este no se bañó ayer ni hoy 🐱 #Shorts #cat",
-      "url": "https://www.youtube.com/shorts/t1eOf1W9h2E",
-      "published": "2026-12-10T17:44:45+00:00",
-      "thumb": "https://i1.ytimg.com/vi/t1eOf1W9h2E/hqdefault.jpg",
-      "views": 6246,
-      "isShort": true,
-      "description": "Iba en la camioneta y me encontré a este gato trepado en la reja como si nada. Le puse la noticia que le correspondía, porque esa cara de \"a mí qué\" no miente: no se bañó ayer, ni hoy, y al parecer…"
     }
   ]
 }
