@@ -1,16 +1,26 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-24T07:57:54-05:00",
-  "updated": "2026-12-24T07:57:54-05:00",
+  "fetchedAt": "2026-12-24T17:20:38-05:00",
+  "updated": "2026-12-24T17:20:38-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "fPyTRVJiVOo",
+      "title": "Este amor entre el gato y el perrito ❤️ #Shorts #cat",
+      "url": "https://www.youtube.com/shorts/fPyTRVJiVOo",
+      "published": "2026-12-24T15:15:28+00:00",
+      "thumb": "https://i3.ytimg.com/vi/fPyTRVJiVOo/hqdefault.jpg",
+      "views": 1055,
+      "isShort": true,
+      "description": "El perrito blanco estaba tranquilo en la banca, con su patito amarillo al lado, cuando llegó el gato negro. Primero lo miró, después se le acercó y terminó acurrucado contra él, acariciándole la…"
+    },
     {
       "id": "Bnmxtik3YoY",
       "title": "Muy bonitos, pero imposible mantenerlos 🐥 #Shorts #pollitospio #pollitos",
       "url": "https://www.youtube.com/shorts/Bnmxtik3YoY",
       "published": "2026-12-23T20:30:09+00:00",
       "thumb": "https://i3.ytimg.com/vi/Bnmxtik3YoY/hqdefault.jpg",
-      "views": 847,
+      "views": 852,
       "isShort": true,
       "description": "Entré al galpón y esto estaba lleno de pollitos: unos sentados, otros comiendo y otros mirándome como si ya fueran de la familia. Muy bonitos y todo, no lo niego… pero mantenerlos a todos es…"
     },
@@ -20,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/x4uLTZfwbhA",
       "published": "2026-12-23T17:00:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/x4uLTZfwbhA/hqdefault.jpg",
-      "views": 787,
+      "views": 789,
       "isShort": true,
       "description": "Yo caminando tranquilo por el patio y estas tres gallinas, dos cafés y una negra, detrás de mí como si fueran mi sombra. No sé si me quieren pedir comida, si me están vigilando o si ya decidieron…"
     },
@@ -60,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/F6dGnlVZaQQ",
       "published": "2026-12-21T16:45:25+00:00",
       "thumb": "https://i3.ytimg.com/vi/F6dGnlVZaQQ/hqdefault.jpg",
-      "views": 2904,
+      "views": 2935,
       "isShort": true,
       "description": "Esto ya es demasiado… y no sé qué hacer. 😅"
     },
@@ -110,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/XZmcNQiJkLY",
       "published": "2026-12-17T20:00:15+00:00",
       "thumb": "https://i1.ytimg.com/vi/XZmcNQiJkLY/hqdefault.jpg",
-      "views": 1398,
+      "views": 1399,
       "isShort": true,
       "description": "Mi vecina me compartió este video de su gato, y el señor llegó con una lista de quejas: \"¿Y mi comida?\", \"Llevo dos minutos esperando, señora…\", y cuando se acerca a la cámara, el reclamo ya es…"
     },
@@ -143,16 +153,6 @@
       "views": 1340,
       "isShort": true,
       "description": "Esto no es un hotel, señorita, ¡la casa se respeta! Un segundo de desorden y de una vez la pusieron en su sitio contra el sofá… miren esa cara boca arriba antes de que la mamá se fuera caminando…"
-    },
-    {
-      "id": "8OuiUk-El68",
-      "title": "En la cárcel por mantenido 🐶🔒 #shorts #dog",
-      "url": "https://www.youtube.com/shorts/8OuiUk-El68",
-      "published": "2026-12-11T22:45:21+00:00",
-      "thumb": "https://i1.ytimg.com/vi/8OuiUk-El68/hqdefault.jpg",
-      "views": 1094,
-      "isShort": true,
-      "description": "Por fin cayó uno de los mantenidos: directo a la cárcel por no trabajar ni aportar nada en la casa. Miren esa cara de inocente mirando a la cámara… primero busca por dónde fugarse y después pone…"
     }
   ]
 }
