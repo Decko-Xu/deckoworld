@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-23T17:25:36-05:00",
-  "updated": "2026-12-23T17:25:36-05:00",
+  "fetchedAt": "2026-12-24T07:57:54-05:00",
+  "updated": "2026-12-24T07:57:54-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/Bnmxtik3YoY",
       "published": "2026-12-23T20:30:09+00:00",
       "thumb": "https://i3.ytimg.com/vi/Bnmxtik3YoY/hqdefault.jpg",
-      "views": 652,
+      "views": 847,
       "isShort": true,
       "description": "Entré al galpón y esto estaba lleno de pollitos: unos sentados, otros comiendo y otros mirándome como si ya fueran de la familia. Muy bonitos y todo, no lo niego… pero mantenerlos a todos es…"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/x4uLTZfwbhA",
       "published": "2026-12-23T17:00:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/x4uLTZfwbhA/hqdefault.jpg",
-      "views": 783,
+      "views": 787,
       "isShort": true,
       "description": "Yo caminando tranquilo por el patio y estas tres gallinas, dos cafés y una negra, detrás de mí como si fueran mi sombra. No sé si me quieren pedir comida, si me están vigilando o si ya decidieron…"
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/ehZ050hxm2k",
       "published": "2026-12-21T20:00:00+00:00",
       "thumb": "https://i2.ytimg.com/vi/ehZ050hxm2k/hqdefault.jpg",
-      "views": 1061,
+      "views": 1062,
       "isShort": true,
       "description": "Este mantenido tiene 3 camas, suaves, calienticas y seguramente caras… y aun así escogió la caja de cartón de su comida. Ahí se acomodó como un rey en su cama VIP, y si alguien intenta sacarlo,…"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/F6dGnlVZaQQ",
       "published": "2026-12-21T16:45:25+00:00",
       "thumb": "https://i3.ytimg.com/vi/F6dGnlVZaQQ/hqdefault.jpg",
-      "views": 2857,
+      "views": 2904,
       "isShort": true,
       "description": "Esto ya es demasiado… y no sé qué hacer. 😅"
     },
@@ -70,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/4iBbLBLmolo",
       "published": "2026-12-18T23:30:19+00:00",
       "thumb": "https://i1.ytimg.com/vi/4iBbLBLmolo/hqdefault.jpg",
-      "views": 3553,
+      "views": 3554,
       "isShort": true,
       "description": "Por fin sacamos al mono al patio a pasear… y lo primero que hizo fue activar la manguera de emergencia en pleno adoquín, como todo un bombero profesional en servicio. Chorrito por aquí, chorrito por…"
     },
