@@ -1,16 +1,46 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-25T07:50:28-05:00",
-  "updated": "2026-12-25T07:50:28-05:00",
+  "fetchedAt": "2026-12-25T17:18:42-05:00",
+  "updated": "2026-12-25T17:18:42-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "UcbjP5xcEls",
+      "title": "Trae basura a la casa… como no limpia 🐾 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/UcbjP5xcEls",
+      "published": "2026-12-25T21:30:22+00:00",
+      "thumb": "https://i2.ytimg.com/vi/UcbjP5xcEls/hqdefault.jpg",
+      "views": 526,
+      "isShort": true,
+      "description": "El cachorrito dorado salió de paseo de noche, encontró una vaina seca casi más grande que él y decidió llevarla orgulloso directo para la casa… claro, como él no barre ni limpia. Yo cargo la bolsa,…"
+    },
+    {
+      "id": "PDfhV-Qp71I",
+      "title": "No hacen caso y la mamá haciendo yoga 🐾 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/PDfhV-Qp71I",
+      "published": "2026-12-25T18:15:17+00:00",
+      "thumb": "https://i1.ytimg.com/vi/PDfhV-Qp71I/hqdefault.jpg",
+      "views": 1158,
+      "isShort": true,
+      "description": "Los hijos no hacen caso, y la mamá haciendo yoga. El cachorrito café sigue entretenido mordisqueando palitos y hojas secas, aunque le diga que no. Y mientras tanto la mamá, toda una mantenida, se…"
+    },
+    {
+      "id": "RHfBVQj1f04",
+      "title": "Salen a la calle y no hacen caso 🐾 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/RHfBVQj1f04",
+      "published": "2026-12-25T15:00:37+00:00",
+      "thumb": "https://i3.ytimg.com/vi/RHfBVQj1f04/hqdefault.jpg",
+      "views": 949,
+      "isShort": true,
+      "description": "Es que no hacen caso cuando salen a la calle, ¿qué pasa? El blanquito peludo se va por su lado, el dorado sale disparado como si tuviera una cita importante, y el blanco con manchas café llega a…"
+    },
     {
       "id": "nJxmQY5zHF8",
       "title": "Duerme así y no paga arriendo 😴 #Shorts #CAT",
       "url": "https://www.youtube.com/shorts/nJxmQY5zHF8",
       "published": "2026-12-24T23:01:11+00:00",
       "thumb": "https://i3.ytimg.com/vi/nJxmQY5zHF8/hqdefault.jpg",
-      "views": 1017,
+      "views": 1045,
       "isShort": true,
       "description": "Aquí está el mantenido, boca arriba en la hamaca de la ventana, con una pata agarrada al cordón y la boca abierta, dormido como si no tuviera ninguna preocupación. Y al final se estira con todas las…"
     },
@@ -20,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/fPyTRVJiVOo",
       "published": "2026-12-24T15:15:28+00:00",
       "thumb": "https://i3.ytimg.com/vi/fPyTRVJiVOo/hqdefault.jpg",
-      "views": 1476,
+      "views": 1824,
       "isShort": true,
       "description": "El perrito blanco estaba tranquilo en la banca, con su patito amarillo al lado, cuando llegó el gato negro. Primero lo miró, después se le acercó y terminó acurrucado contra él, acariciándole la…"
     },
@@ -30,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/Bnmxtik3YoY",
       "published": "2026-12-23T20:30:09+00:00",
       "thumb": "https://i3.ytimg.com/vi/Bnmxtik3YoY/hqdefault.jpg",
-      "views": 1038,
+      "views": 1034,
       "isShort": true,
       "description": "Entré al galpón y esto estaba lleno de pollitos: unos sentados, otros comiendo y otros mirándome como si ya fueran de la familia. Muy bonitos y todo, no lo niego… pero mantenerlos a todos es…"
     },
@@ -80,7 +110,7 @@
       "url": "https://www.youtube.com/shorts/F6dGnlVZaQQ",
       "published": "2026-12-21T16:45:25+00:00",
       "thumb": "https://i3.ytimg.com/vi/F6dGnlVZaQQ/hqdefault.jpg",
-      "views": 2938,
+      "views": 2935,
       "isShort": true,
       "description": "Esto ya es demasiado… y no sé qué hacer. 😅"
     },
@@ -123,36 +153,6 @@
       "views": 1196,
       "isShort": true,
       "description": "¿En tu casa quién es el vecino intenso: el que no para de molestar o el que aguanta todo con cara de paciencia? 🐾"
-    },
-    {
-      "id": "XZmcNQiJkLY",
-      "title": "El gato de la vecina vino a reclamar y no acepta excusas #Shorts #cat",
-      "url": "https://www.youtube.com/shorts/XZmcNQiJkLY",
-      "published": "2026-12-17T20:00:15+00:00",
-      "thumb": "https://i1.ytimg.com/vi/XZmcNQiJkLY/hqdefault.jpg",
-      "views": 1399,
-      "isShort": true,
-      "description": "Mi vecina me compartió este video de su gato, y el señor llegó con una lista de quejas: \"¿Y mi comida?\", \"Llevo dos minutos esperando, señora…\", y cuando se acerca a la cámara, el reclamo ya es…"
-    },
-    {
-      "id": "wGG6-MArAcQ",
-      "title": "Llegué a la casa nueva y esta cama ya es mía #Shorts #dog",
-      "url": "https://www.youtube.com/shorts/wGG6-MArAcQ",
-      "published": "2026-12-17T16:45:39+00:00",
-      "thumb": "https://i4.ytimg.com/vi/wGG6-MArAcQ/hqdefault.jpg",
-      "views": 1207,
-      "isShort": true,
-      "description": "Casa nueva, cama nueva… y un cachorrito crema que llegó con la idea muy clara de tomar posesión. Se trepa, se acomoda, insiste y vuelve a insistir, mientras el de suéter azul mira a la cámara como…"
-    },
-    {
-      "id": "XSVyp1n8bbc",
-      "title": "Me mandaron a dormir y yo tenía otros planes #Shorts #dog",
-      "url": "https://www.youtube.com/shorts/XSVyp1n8bbc",
-      "published": "2026-12-15T17:45:04+00:00",
-      "thumb": "https://i1.ytimg.com/vi/XSVyp1n8bbc/hqdefault.jpg",
-      "views": 1026,
-      "isShort": true,
-      "description": "Son las horas de dormir, me lo susurran bajito… pero yo estaba muy ocupado investigando esa pulsera roja y esa muñeca tan rica para mordisquear. Me siento, miro a la cámara con mi mejor cara de…"
     }
   ]
 }
