@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-25T17:18:42-05:00",
-  "updated": "2026-12-25T17:18:42-05:00",
+  "fetchedAt": "2026-12-26T07:07:56-05:00",
+  "updated": "2026-12-26T07:07:56-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/UcbjP5xcEls",
       "published": "2026-12-25T21:30:22+00:00",
       "thumb": "https://i2.ytimg.com/vi/UcbjP5xcEls/hqdefault.jpg",
-      "views": 526,
+      "views": 1021,
       "isShort": true,
       "description": "El cachorrito dorado salió de paseo de noche, encontró una vaina seca casi más grande que él y decidió llevarla orgulloso directo para la casa… claro, como él no barre ni limpia. Yo cargo la bolsa,…"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/PDfhV-Qp71I",
       "published": "2026-12-25T18:15:17+00:00",
       "thumb": "https://i1.ytimg.com/vi/PDfhV-Qp71I/hqdefault.jpg",
-      "views": 1158,
+      "views": 1594,
       "isShort": true,
       "description": "Los hijos no hacen caso, y la mamá haciendo yoga. El cachorrito café sigue entretenido mordisqueando palitos y hojas secas, aunque le diga que no. Y mientras tanto la mamá, toda una mantenida, se…"
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/nJxmQY5zHF8",
       "published": "2026-12-24T23:01:11+00:00",
       "thumb": "https://i3.ytimg.com/vi/nJxmQY5zHF8/hqdefault.jpg",
-      "views": 1045,
+      "views": 1117,
       "isShort": true,
       "description": "Aquí está el mantenido, boca arriba en la hamaca de la ventana, con una pata agarrada al cordón y la boca abierta, dormido como si no tuviera ninguna preocupación. Y al final se estira con todas las…"
     },
@@ -50,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/fPyTRVJiVOo",
       "published": "2026-12-24T15:15:28+00:00",
       "thumb": "https://i3.ytimg.com/vi/fPyTRVJiVOo/hqdefault.jpg",
-      "views": 1824,
+      "views": 2231,
       "isShort": true,
       "description": "El perrito blanco estaba tranquilo en la banca, con su patito amarillo al lado, cuando llegó el gato negro. Primero lo miró, después se le acercó y terminó acurrucado contra él, acariciándole la…"
     },
@@ -110,7 +110,7 @@
       "url": "https://www.youtube.com/shorts/F6dGnlVZaQQ",
       "published": "2026-12-21T16:45:25+00:00",
       "thumb": "https://i3.ytimg.com/vi/F6dGnlVZaQQ/hqdefault.jpg",
-      "views": 2935,
+      "views": 2938,
       "isShort": true,
       "description": "Esto ya es demasiado… y no sé qué hacer. 😅"
     },
@@ -120,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/4iBbLBLmolo",
       "published": "2026-12-18T23:30:19+00:00",
       "thumb": "https://i1.ytimg.com/vi/4iBbLBLmolo/hqdefault.jpg",
-      "views": 3554,
+      "views": 3557,
       "isShort": true,
       "description": "Por fin sacamos al mono al patio a pasear… y lo primero que hizo fue activar la manguera de emergencia en pleno adoquín, como todo un bombero profesional en servicio. Chorrito por aquí, chorrito por…"
     },
