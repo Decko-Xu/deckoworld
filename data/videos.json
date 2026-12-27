@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-27T07:22:11-05:00",
-  "updated": "2026-12-27T07:22:11-05:00",
+  "fetchedAt": "2026-12-27T16:41:42-05:00",
+  "updated": "2026-12-27T16:41:42-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/QCigsPrgQec",
       "published": "2026-12-26T22:09:55+00:00",
       "thumb": "https://i2.ytimg.com/vi/QCigsPrgQec/hqdefault.jpg",
-      "views": 800,
+      "views": 799,
       "isShort": true,
       "description": "Cuentan que los gatos son los mejores compañero de vida. y este es asi, relax total. Suscríbete si te nace, y dale like solo si de verdad te gustó. Aquí nadie obliga a nadie 🐦‍⬛"
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/1XJAitKbzWM",
       "published": "2026-12-26T15:30:10+00:00",
       "thumb": "https://i2.ytimg.com/vi/1XJAitKbzWM/hqdefault.jpg",
-      "views": 918,
+      "views": 917,
       "isShort": true,
       "description": "La mamá se arregló bien elegante, con su vestido de Navidad y su moño rojo, lista para la fiesta. El blanquito, con su suéter navideño de renos, aprovechó para bajar las escaleras como si nadie lo…"
     },
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/UcbjP5xcEls",
       "published": "2026-12-25T21:30:22+00:00",
       "thumb": "https://i2.ytimg.com/vi/UcbjP5xcEls/hqdefault.jpg",
-      "views": 1019,
+      "views": 1020,
       "isShort": true,
       "description": "El cachorrito dorado salió de paseo de noche, encontró una vaina seca casi más grande que él y decidió llevarla orgulloso directo para la casa… claro, como él no barre ni limpia. Yo cargo la bolsa,…"
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/PDfhV-Qp71I",
       "published": "2026-12-25T18:15:17+00:00",
       "thumb": "https://i1.ytimg.com/vi/PDfhV-Qp71I/hqdefault.jpg",
-      "views": 1621,
+      "views": 1675,
       "isShort": true,
       "description": "Los hijos no hacen caso, y la mamá haciendo yoga. El cachorrito café sigue entretenido mordisqueando palitos y hojas secas, aunque le diga que no. Y mientras tanto la mamá, toda una mantenida, se…"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/nJxmQY5zHF8",
       "published": "2026-12-24T23:01:11+00:00",
       "thumb": "https://i3.ytimg.com/vi/nJxmQY5zHF8/hqdefault.jpg",
-      "views": 1141,
+      "views": 1162,
       "isShort": true,
       "description": "Aquí está el mantenido, boca arriba en la hamaca de la ventana, con una pata agarrada al cordón y la boca abierta, dormido como si no tuviera ninguna preocupación. Y al final se estira con todas las…"
     },
@@ -70,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/fPyTRVJiVOo",
       "published": "2026-12-24T15:15:28+00:00",
       "thumb": "https://i3.ytimg.com/vi/fPyTRVJiVOo/hqdefault.jpg",
-      "views": 2823,
+      "views": 3183,
       "isShort": true,
       "description": "El perrito blanco estaba tranquilo en la banca, con su patito amarillo al lado, cuando llegó el gato negro. Primero lo miró, después se le acercó y terminó acurrucado contra él, acariciándole la…"
     },
