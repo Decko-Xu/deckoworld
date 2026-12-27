@@ -1,28 +1,28 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-26T16:13:25-05:00",
-  "updated": "2026-12-26T16:13:25-05:00",
+  "fetchedAt": "2026-12-27T07:22:11-05:00",
+  "updated": "2026-12-27T07:22:11-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "QCigsPrgQec",
+      "title": "El gato relax si existe. #Cat #Shorts #gatos",
+      "url": "https://www.youtube.com/shorts/QCigsPrgQec",
+      "published": "2026-12-26T22:09:55+00:00",
+      "thumb": "https://i2.ytimg.com/vi/QCigsPrgQec/hqdefault.jpg",
+      "views": 800,
+      "isShort": true,
+      "description": "Cuentan que los gatos son los mejores compañero de vida. y este es asi, relax total. Suscríbete si te nace, y dale like solo si de verdad te gustó. Aquí nadie obliga a nadie 🐦‍⬛"
+    },
     {
       "id": "1XJAitKbzWM",
       "title": "La mamá de fiesta y los hijitos… 🎄😅 #Shorts #dog",
       "url": "https://www.youtube.com/shorts/1XJAitKbzWM",
       "published": "2026-12-26T15:30:10+00:00",
       "thumb": "https://i2.ytimg.com/vi/1XJAitKbzWM/hqdefault.jpg",
-      "views": 903,
+      "views": 918,
       "isShort": true,
       "description": "La mamá se arregló bien elegante, con su vestido de Navidad y su moño rojo, lista para la fiesta. El blanquito, con su suéter navideño de renos, aprovechó para bajar las escaleras como si nadie lo…"
-    },
-    {
-      "id": "GxE3drcyoc4",
-      "title": "¡Feliz Navidad de parte de Los Mantenidos! 🎄🐾 #Shorts #cat",
-      "url": "https://www.youtube.com/shorts/GxE3drcyoc4",
-      "published": "2026-12-26T15:30:00+00:00",
-      "thumb": "https://i4.ytimg.com/vi/GxE3drcyoc4/hqdefault.jpg",
-      "views": 3,
-      "isShort": true,
-      "description": "¡Feliz Navidad y un 2027 lleno de cosas buenas! 🎄✨ ¿Cuál de los cinco gatos tiene los mejores pasos de baile? Los Mantenidos se pusieron su mejor pinta navideña para desearte una Feliz Navidad y un…"
     },
     {
       "id": "UcbjP5xcEls",
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/PDfhV-Qp71I",
       "published": "2026-12-25T18:15:17+00:00",
       "thumb": "https://i1.ytimg.com/vi/PDfhV-Qp71I/hqdefault.jpg",
-      "views": 1582,
+      "views": 1621,
       "isShort": true,
       "description": "Los hijos no hacen caso, y la mamá haciendo yoga. El cachorrito café sigue entretenido mordisqueando palitos y hojas secas, aunque le diga que no. Y mientras tanto la mamá, toda una mantenida, se…"
     },
@@ -50,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/RHfBVQj1f04",
       "published": "2026-12-25T15:00:37+00:00",
       "thumb": "https://i3.ytimg.com/vi/RHfBVQj1f04/hqdefault.jpg",
-      "views": 946,
+      "views": 1023,
       "isShort": true,
       "description": "Es que no hacen caso cuando salen a la calle, ¿qué pasa? El blanquito peludo se va por su lado, el dorado sale disparado como si tuviera una cita importante, y el blanco con manchas café llega a…"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/nJxmQY5zHF8",
       "published": "2026-12-24T23:01:11+00:00",
       "thumb": "https://i3.ytimg.com/vi/nJxmQY5zHF8/hqdefault.jpg",
-      "views": 1121,
+      "views": 1141,
       "isShort": true,
       "description": "Aquí está el mantenido, boca arriba en la hamaca de la ventana, con una pata agarrada al cordón y la boca abierta, dormido como si no tuviera ninguna preocupación. Y al final se estira con todas las…"
     },
@@ -70,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/fPyTRVJiVOo",
       "published": "2026-12-24T15:15:28+00:00",
       "thumb": "https://i3.ytimg.com/vi/fPyTRVJiVOo/hqdefault.jpg",
-      "views": 2444,
+      "views": 2823,
       "isShort": true,
       "description": "El perrito blanco estaba tranquilo en la banca, con su patito amarillo al lado, cuando llegó el gato negro. Primero lo miró, después se le acercó y terminó acurrucado contra él, acariciándole la…"
     },
@@ -90,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/x4uLTZfwbhA",
       "published": "2026-12-23T17:00:25+00:00",
       "thumb": "https://i1.ytimg.com/vi/x4uLTZfwbhA/hqdefault.jpg",
-      "views": 790,
+      "views": 791,
       "isShort": true,
       "description": "Yo caminando tranquilo por el patio y estas tres gallinas, dos cafés y una negra, detrás de mí como si fueran mi sombra. No sé si me quieren pedir comida, si me están vigilando o si ya decidieron…"
     },
@@ -100,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/chdLRtwfhow",
       "published": "2026-12-21T22:00:16+00:00",
       "thumb": "https://i4.ytimg.com/vi/chdLRtwfhow/hqdefault.jpg",
-      "views": 1044,
+      "views": 1045,
       "isShort": true,
       "description": "¿Pero qué tipo de gatos son esos? 🤔"
     },
