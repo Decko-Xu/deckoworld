@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-27T16:41:42-05:00",
-  "updated": "2026-12-27T16:41:42-05:00",
+  "fetchedAt": "2026-12-27T22:55:07-05:00",
+  "updated": "2026-12-27T22:55:07-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/1XJAitKbzWM",
       "published": "2026-12-26T15:30:10+00:00",
       "thumb": "https://i2.ytimg.com/vi/1XJAitKbzWM/hqdefault.jpg",
-      "views": 917,
+      "views": 925,
       "isShort": true,
       "description": "La mamá se arregló bien elegante, con su vestido de Navidad y su moño rojo, lista para la fiesta. El blanquito, con su suéter navideño de renos, aprovechó para bajar las escaleras como si nadie lo…"
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/PDfhV-Qp71I",
       "published": "2026-12-25T18:15:17+00:00",
       "thumb": "https://i1.ytimg.com/vi/PDfhV-Qp71I/hqdefault.jpg",
-      "views": 1675,
+      "views": 1737,
       "isShort": true,
       "description": "Los hijos no hacen caso, y la mamá haciendo yoga. El cachorrito café sigue entretenido mordisqueando palitos y hojas secas, aunque le diga que no. Y mientras tanto la mamá, toda una mantenida, se…"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/nJxmQY5zHF8",
       "published": "2026-12-24T23:01:11+00:00",
       "thumb": "https://i3.ytimg.com/vi/nJxmQY5zHF8/hqdefault.jpg",
-      "views": 1162,
+      "views": 1177,
       "isShort": true,
       "description": "Aquí está el mantenido, boca arriba en la hamaca de la ventana, con una pata agarrada al cordón y la boca abierta, dormido como si no tuviera ninguna preocupación. Y al final se estira con todas las…"
     },
@@ -70,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/fPyTRVJiVOo",
       "published": "2026-12-24T15:15:28+00:00",
       "thumb": "https://i3.ytimg.com/vi/fPyTRVJiVOo/hqdefault.jpg",
-      "views": 3183,
+      "views": 3525,
       "isShort": true,
       "description": "El perrito blanco estaba tranquilo en la banca, con su patito amarillo al lado, cuando llegó el gato negro. Primero lo miró, después se le acercó y terminó acurrucado contra él, acariciándole la…"
     },
