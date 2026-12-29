@@ -1,16 +1,36 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-29T09:14:15-05:00",
-  "updated": "2026-12-29T09:14:15-05:00",
+  "fetchedAt": "2026-12-29T17:56:41-05:00",
+  "updated": "2026-12-29T17:56:41-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "2fQwP5Fsd4U",
+      "title": "Esta pelea se acabó de golpe 🥊🐾 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/2fQwP5Fsd4U",
+      "published": "2026-12-29T21:00:07+00:00",
+      "thumb": "https://i3.ytimg.com/vi/2fQwP5Fsd4U/hqdefault.jpg",
+      "views": 704,
+      "isShort": true,
+      "description": "Estaba viendo la pelea más intensa de los mantenidos: mordisquitos, patas al aire y vueltas por toda la cobija. Un solo ruidito bastó para que se les olvidara por qué estaban peleando."
+    },
+    {
+      "id": "BkHYnzjZCLs",
+      "title": "Este gato nació para posar 📸😺 #Shorts #cat",
+      "url": "https://www.youtube.com/shorts/BkHYnzjZCLs",
+      "published": "2026-12-29T16:45:10+00:00",
+      "thumb": "https://i3.ytimg.com/vi/BkHYnzjZCLs/hqdefault.jpg",
+      "views": 920,
+      "isShort": true,
+      "description": "Me quedé mirando a este fotogénico y no encontré ni un solo ángulo malo. Posa, se arregla las paticas y al final se tapa la carita como si le diera pena tanta atención."
+    },
     {
       "id": "EQ7RDEt_l2Y",
       "title": "No limpian, pero acumulan todo 🧹🐾 #Shorts #dog",
       "url": "https://www.youtube.com/shorts/EQ7RDEt_l2Y",
       "published": "2026-12-28T22:30:27+00:00",
       "thumb": "https://i2.ytimg.com/vi/EQ7RDEt_l2Y/hqdefault.jpg",
-      "views": 1227,
+      "views": 1481,
       "isShort": true,
       "description": "Claro, ellos no limpian la casa, pero eso sí: recogen cada hoja y ramita que encuentran para acumular mugre con total orgullo. Estos mantenidos son acumuladores profesionales."
     },
@@ -20,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/aafMhxJJKn0",
       "published": "2026-12-28T18:21:22+00:00",
       "thumb": "https://i2.ytimg.com/vi/aafMhxJJKn0/hqdefault.jpg",
-      "views": 902,
+      "views": 906,
       "isShort": true,
       "description": "Estaban profundamente dormidos, sin moverse un centímetro… hasta que sonaron las llaves de la puerta. En medio segundo pasaron de modo siesta a listos para la calle. Estos mantenidos no perdonan un…"
     },
@@ -30,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/QCigsPrgQec",
       "published": "2026-12-26T22:09:55+00:00",
       "thumb": "https://i2.ytimg.com/vi/QCigsPrgQec/hqdefault.jpg",
-      "views": 1023,
+      "views": 1022,
       "isShort": true,
       "description": "Cuentan que los gatos son los mejores compañero de vida. y este es asi, relax total. Suscríbete si te nace, y dale like solo si de verdad te gustó. Aquí nadie obliga a nadie 🐦‍⬛"
     },
@@ -60,7 +80,7 @@
       "url": "https://www.youtube.com/shorts/PDfhV-Qp71I",
       "published": "2026-12-25T18:15:17+00:00",
       "thumb": "https://i1.ytimg.com/vi/PDfhV-Qp71I/hqdefault.jpg",
-      "views": 1870,
+      "views": 1895,
       "isShort": true,
       "description": "Los hijos no hacen caso, y la mamá haciendo yoga. El cachorrito café sigue entretenido mordisqueando palitos y hojas secas, aunque le diga que no. Y mientras tanto la mamá, toda una mantenida, se…"
     },
@@ -90,7 +110,7 @@
       "url": "https://www.youtube.com/shorts/fPyTRVJiVOo",
       "published": "2026-12-24T15:15:28+00:00",
       "thumb": "https://i3.ytimg.com/vi/fPyTRVJiVOo/hqdefault.jpg",
-      "views": 3929,
+      "views": 3935,
       "isShort": true,
       "description": "El perrito blanco estaba tranquilo en la banca, con su patito amarillo al lado, cuando llegó el gato negro. Primero lo miró, después se le acercó y terminó acurrucado contra él, acariciándole la…"
     },
@@ -100,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/Bnmxtik3YoY",
       "published": "2026-12-23T20:30:09+00:00",
       "thumb": "https://i3.ytimg.com/vi/Bnmxtik3YoY/hqdefault.jpg",
-      "views": 1035,
+      "views": 1037,
       "isShort": true,
       "description": "Entré al galpón y esto estaba lleno de pollitos: unos sentados, otros comiendo y otros mirándome como si ya fueran de la familia. Muy bonitos y todo, no lo niego… pero mantenerlos a todos es…"
     },
@@ -130,29 +150,9 @@
       "url": "https://www.youtube.com/shorts/ehZ050hxm2k",
       "published": "2026-12-21T20:00:00+00:00",
       "thumb": "https://i2.ytimg.com/vi/ehZ050hxm2k/hqdefault.jpg",
-      "views": 1062,
+      "views": 1063,
       "isShort": true,
       "description": "Este mantenido tiene 3 camas, suaves, calienticas y seguramente caras… y aun así escogió la caja de cartón de su comida. Ahí se acomodó como un rey en su cama VIP, y si alguien intenta sacarlo,…"
-    },
-    {
-      "id": "5uUAExaquWU",
-      "title": "Estos dos cuidan la cuadra… durmiendo 😴 #Shorts #dog",
-      "url": "https://www.youtube.com/shorts/5uUAExaquWU",
-      "published": "2026-12-21T17:00:28+00:00",
-      "thumb": "https://i2.ytimg.com/vi/5uUAExaquWU/hqdefault.jpg",
-      "views": 1047,
-      "isShort": true,
-      "description": "Les presento a los dos guardianes oficiales de la cuadra, maestros de la vigilancia… por unos segundos. Se paran firmes, miran todo con cara de \"por aquí no pasa nadie\", y no duran ni 10 segundos…"
-    },
-    {
-      "id": "F6dGnlVZaQQ",
-      "title": "Esto ya es demasiado… ¿los adoptamos? 🐾 #Shorts #cat",
-      "url": "https://www.youtube.com/shorts/F6dGnlVZaQQ",
-      "published": "2026-12-21T16:45:25+00:00",
-      "thumb": "https://i3.ytimg.com/vi/F6dGnlVZaQQ/hqdefault.jpg",
-      "views": 2938,
-      "isShort": true,
-      "description": "Esto ya es demasiado… y no sé qué hacer. 😅"
     }
   ]
 }
