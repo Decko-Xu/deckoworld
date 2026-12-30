@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2026-12-30T08:25:04-05:00",
-  "updated": "2026-12-30T08:25:04-05:00",
+  "fetchedAt": "2026-12-30T18:05:55-05:00",
+  "updated": "2026-12-30T18:05:55-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/2fQwP5Fsd4U",
       "published": "2026-12-29T21:00:07+00:00",
       "thumb": "https://i3.ytimg.com/vi/2fQwP5Fsd4U/hqdefault.jpg",
-      "views": 898,
+      "views": 903,
       "isShort": true,
       "description": "Estaba viendo la pelea más intensa de los mantenidos: mordisquitos, patas al aire y vueltas por toda la cobija. Un solo ruidito bastó para que se les olvidara por qué estaban peleando."
     },
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/shorts/BkHYnzjZCLs",
       "published": "2026-12-29T16:45:10+00:00",
       "thumb": "https://i3.ytimg.com/vi/BkHYnzjZCLs/hqdefault.jpg",
-      "views": 1024,
+      "views": 1059,
       "isShort": true,
       "description": "Me quedé mirando a este fotogénico y no encontré ni un solo ángulo malo. Posa, se arregla las paticas y al final se tapa la carita como si le diera pena tanta atención."
     },
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/EQ7RDEt_l2Y",
       "published": "2026-12-28T22:30:27+00:00",
       "thumb": "https://i2.ytimg.com/vi/EQ7RDEt_l2Y/hqdefault.jpg",
-      "views": 2159,
+      "views": 2233,
       "isShort": true,
       "description": "Claro, ellos no limpian la casa, pero eso sí: recogen cada hoja y ramita que encuentran para acumular mugre con total orgullo. Estos mantenidos son acumuladores profesionales."
     },
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/aafMhxJJKn0",
       "published": "2026-12-28T18:21:22+00:00",
       "thumb": "https://i2.ytimg.com/vi/aafMhxJJKn0/hqdefault.jpg",
-      "views": 1056,
+      "views": 1054,
       "isShort": true,
       "description": "Estaban profundamente dormidos, sin moverse un centímetro… hasta que sonaron las llaves de la puerta. En medio segundo pasaron de modo siesta a listos para la calle. Estos mantenidos no perdonan un…"
     },
@@ -110,7 +110,7 @@
       "url": "https://www.youtube.com/shorts/fPyTRVJiVOo",
       "published": "2026-12-24T15:15:28+00:00",
       "thumb": "https://i3.ytimg.com/vi/fPyTRVJiVOo/hqdefault.jpg",
-      "views": 3939,
+      "views": 3949,
       "isShort": true,
       "description": "El perrito blanco estaba tranquilo en la banca, con su patito amarillo al lado, cuando llegó el gato negro. Primero lo miró, después se le acercó y terminó acurrucado contra él, acariciándole la…"
     },
