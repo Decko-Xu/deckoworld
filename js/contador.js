@@ -38,6 +38,7 @@
         var value = data && data.value;
         if (typeof value !== "number" || !Number.isSafeInteger(value) || value < 0) throw new Error("counter");
         remember();
+        value += 9998; /* punto de partida: la primera visita muestra 9.999 */
         var formatted = String(value).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
         text.textContent = formatted + (value === 1 ? " visita" : " visitas");
         el.hidden = false;
