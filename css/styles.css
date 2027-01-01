@@ -399,3 +399,11 @@ html[data-theme="light"] .hero-audio-btn.is-on .ico-snd-on{color:var(--red)}
   .hero-audio-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 }
 @media (prefers-reduced-motion: reduce){.hero-audio-btn.is-on::after{animation:none}}
+
+/* Contador discreto de visitas al pie de página */
+.site-footer .visit-counter{display:flex;align-items:center;justify-content:center;gap:6px;margin:0;padding:0 0 16px;font-family:var(--sans);font-size:12px;font-weight:400;line-height:1.4;letter-spacing:.01em;font-variant-numeric:tabular-nums;text-align:center;color:#8B96A8}
+.site-footer .visit-counter[hidden]{display:none}
+.site-footer .visit-counter svg{display:block;flex:none;width:13px;height:13px}
+.site-footer .visit-counter:hover svg{color:var(--red-h)}
+html[data-theme="light"] .site-footer .visit-counter{color:#64748B}
+html[data-theme="light"] .site-footer .visit-counter:hover svg{color:var(--red)}
