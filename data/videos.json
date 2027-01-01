@@ -1,16 +1,46 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2027-01-01T09:11:42-05:00",
-  "updated": "2027-01-01T09:11:42-05:00",
+  "fetchedAt": "2027-01-01T18:00:13-05:00",
+  "updated": "2027-01-01T18:00:13-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
+    {
+      "id": "iavS0ZxQEMQ",
+      "title": "De paseo y nadie colabora con nada 🐾 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/iavS0ZxQEMQ",
+      "published": "2027-01-01T22:00:23+00:00",
+      "thumb": "https://i2.ytimg.com/vi/iavS0ZxQEMQ/hqdefault.jpg",
+      "views": 611,
+      "isShort": true,
+      "description": "Los saqué a pasear con la esperanza de que ayudaran en algo. Uno se quedó de supervisor mirando al horizonte, otro vino a revisar la cámara, nadie recogió el juguete y terminaron en una reunión de…"
+    },
+    {
+      "id": "gTBsq0INt1E",
+      "title": "Valhalla me está llamando 🔥⚔️ #Shorts #valhallan",
+      "url": "https://www.youtube.com/shorts/gTBsq0INt1E",
+      "published": "2027-01-01T19:34:34+00:00",
+      "thumb": "https://i4.ytimg.com/vi/gTBsq0INt1E/hqdefault.jpg",
+      "views": 1100,
+      "isShort": true,
+      "description": "Hoy quise probar algo distinto en el canal: un poco de música épica con alma vikinga. Fuego, nieve y una voz que te llama a casa. Cuéntame si te gustaría ver más de esto por aquí."
+    },
+    {
+      "id": "zBp_r3U7cv0",
+      "title": "Se volaron a pelear con la vecina 🥊🐾 #Shorts #dog",
+      "url": "https://www.youtube.com/shorts/zBp_r3U7cv0",
+      "published": "2027-01-01T18:50:47+00:00",
+      "thumb": "https://i3.ytimg.com/vi/zBp_r3U7cv0/hqdefault.jpg",
+      "views": 8,
+      "isShort": true,
+      "description": "Se abrió la puerta y estos dos no lo pensaron: salieron corriendo como si tuvieran una cuenta pendiente con la vecina. Los mantenidos no trabajan, pero para buscar pelea siempre están listos."
+    },
     {
       "id": "2fQwP5Fsd4U",
       "title": "Esta pelea se acabó de golpe 🥊🐾 #Shorts #dog",
       "url": "https://www.youtube.com/shorts/2fQwP5Fsd4U",
       "published": "2026-12-29T21:00:07+00:00",
       "thumb": "https://i3.ytimg.com/vi/2fQwP5Fsd4U/hqdefault.jpg",
-      "views": 1080,
+      "views": 1079,
       "isShort": true,
       "description": "Estaba viendo la pelea más intensa de los mantenidos: mordisquitos, patas al aire y vueltas por toda la cobija. Un solo ruidito bastó para que se les olvidara por qué estaban peleando."
     },
@@ -20,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/BkHYnzjZCLs",
       "published": "2026-12-29T16:45:10+00:00",
       "thumb": "https://i3.ytimg.com/vi/BkHYnzjZCLs/hqdefault.jpg",
-      "views": 1151,
+      "views": 1190,
       "isShort": true,
       "description": "Me quedé mirando a este fotogénico y no encontré ni un solo ángulo malo. Posa, se arregla las paticas y al final se tapa la carita como si le diera pena tanta atención."
     },
@@ -30,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/EQ7RDEt_l2Y",
       "published": "2026-12-28T22:30:27+00:00",
       "thumb": "https://i2.ytimg.com/vi/EQ7RDEt_l2Y/hqdefault.jpg",
-      "views": 3130,
+      "views": 3345,
       "isShort": true,
       "description": "Claro, ellos no limpian la casa, pero eso sí: recogen cada hoja y ramita que encuentran para acumular mugre con total orgullo. Estos mantenidos son acumuladores profesionales."
     },
@@ -123,36 +153,6 @@
       "views": 1037,
       "isShort": true,
       "description": "Entré al galpón y esto estaba lleno de pollitos: unos sentados, otros comiendo y otros mirándome como si ya fueran de la familia. Muy bonitos y todo, no lo niego… pero mantenerlos a todos es…"
-    },
-    {
-      "id": "x4uLTZfwbhA",
-      "title": "Me persiguen y quieren entrar a la manada 🐔 #Shorts #gallinas",
-      "url": "https://www.youtube.com/shorts/x4uLTZfwbhA",
-      "published": "2026-12-23T17:00:25+00:00",
-      "thumb": "https://i1.ytimg.com/vi/x4uLTZfwbhA/hqdefault.jpg",
-      "views": 791,
-      "isShort": true,
-      "description": "Yo caminando tranquilo por el patio y estas tres gallinas, dos cafés y una negra, detrás de mí como si fueran mi sombra. No sé si me quieren pedir comida, si me están vigilando o si ya decidieron…"
-    },
-    {
-      "id": "chdLRtwfhow",
-      "title": "¡Policía! Se tomaron el árbol de gatos 🚔 #Shorts #dog #cat",
-      "url": "https://www.youtube.com/shorts/chdLRtwfhow",
-      "published": "2026-12-21T22:00:16+00:00",
-      "thumb": "https://i4.ytimg.com/vi/chdLRtwfhow/hqdefault.jpg",
-      "views": 1045,
-      "isShort": true,
-      "description": "¿Pero qué tipo de gatos son esos? 🤔"
-    },
-    {
-      "id": "ehZ050hxm2k",
-      "title": "Tiene 3 camas y prefiere una caja 📦 #Shorts #cat",
-      "url": "https://www.youtube.com/shorts/ehZ050hxm2k",
-      "published": "2026-12-21T20:00:00+00:00",
-      "thumb": "https://i2.ytimg.com/vi/ehZ050hxm2k/hqdefault.jpg",
-      "views": 1063,
-      "isShort": true,
-      "description": "Este mantenido tiene 3 camas, suaves, calienticas y seguramente caras… y aun así escogió la caja de cartón de su comida. Ahí se acomodó como un rey en su cama VIP, y si alguien intenta sacarlo,…"
     }
   ]
 }
