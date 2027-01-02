@@ -1,7 +1,7 @@
 {
   "source": "RSS oficial de YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UCy3N1TamDtigaMVb2373SoA",
-  "fetchedAt": "2027-01-01T18:00:13-05:00",
-  "updated": "2027-01-01T18:00:13-05:00",
+  "fetchedAt": "2027-01-02T07:48:31-05:00",
+  "updated": "2027-01-02T07:48:31-05:00",
   "note": "Títulos, fechas, miniaturas y vistas tomados del RSS público. No inventar datos. Este archivo lo actualiza el flujo de GitHub Actions.",
   "videos": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/shorts/iavS0ZxQEMQ",
       "published": "2027-01-01T22:00:23+00:00",
       "thumb": "https://i2.ytimg.com/vi/iavS0ZxQEMQ/hqdefault.jpg",
-      "views": 611,
+      "views": 950,
       "isShort": true,
       "description": "Los saqué a pasear con la esperanza de que ayudaran en algo. Uno se quedó de supervisor mirando al horizonte, otro vino a revisar la cámara, nadie recogió el juguete y terminaron en una reunión de…"
     },
@@ -20,19 +20,9 @@
       "url": "https://www.youtube.com/shorts/gTBsq0INt1E",
       "published": "2027-01-01T19:34:34+00:00",
       "thumb": "https://i4.ytimg.com/vi/gTBsq0INt1E/hqdefault.jpg",
-      "views": 1100,
+      "views": 5980,
       "isShort": true,
       "description": "Hoy quise probar algo distinto en el canal: un poco de música épica con alma vikinga. Fuego, nieve y una voz que te llama a casa. Cuéntame si te gustaría ver más de esto por aquí."
-    },
-    {
-      "id": "zBp_r3U7cv0",
-      "title": "Se volaron a pelear con la vecina 🥊🐾 #Shorts #dog",
-      "url": "https://www.youtube.com/shorts/zBp_r3U7cv0",
-      "published": "2027-01-01T18:50:47+00:00",
-      "thumb": "https://i3.ytimg.com/vi/zBp_r3U7cv0/hqdefault.jpg",
-      "views": 8,
-      "isShort": true,
-      "description": "Se abrió la puerta y estos dos no lo pensaron: salieron corriendo como si tuvieran una cuenta pendiente con la vecina. Los mantenidos no trabajan, pero para buscar pelea siempre están listos."
     },
     {
       "id": "2fQwP5Fsd4U",
@@ -40,7 +30,7 @@
       "url": "https://www.youtube.com/shorts/2fQwP5Fsd4U",
       "published": "2026-12-29T21:00:07+00:00",
       "thumb": "https://i3.ytimg.com/vi/2fQwP5Fsd4U/hqdefault.jpg",
-      "views": 1079,
+      "views": 1089,
       "isShort": true,
       "description": "Estaba viendo la pelea más intensa de los mantenidos: mordisquitos, patas al aire y vueltas por toda la cobija. Un solo ruidito bastó para que se les olvidara por qué estaban peleando."
     },
@@ -50,7 +40,7 @@
       "url": "https://www.youtube.com/shorts/BkHYnzjZCLs",
       "published": "2026-12-29T16:45:10+00:00",
       "thumb": "https://i3.ytimg.com/vi/BkHYnzjZCLs/hqdefault.jpg",
-      "views": 1190,
+      "views": 1229,
       "isShort": true,
       "description": "Me quedé mirando a este fotogénico y no encontré ni un solo ángulo malo. Posa, se arregla las paticas y al final se tapa la carita como si le diera pena tanta atención."
     },
@@ -60,7 +50,7 @@
       "url": "https://www.youtube.com/shorts/EQ7RDEt_l2Y",
       "published": "2026-12-28T22:30:27+00:00",
       "thumb": "https://i2.ytimg.com/vi/EQ7RDEt_l2Y/hqdefault.jpg",
-      "views": 3345,
+      "views": 3371,
       "isShort": true,
       "description": "Claro, ellos no limpian la casa, pero eso sí: recogen cada hoja y ramita que encuentran para acumular mugre con total orgullo. Estos mantenidos son acumuladores profesionales."
     },
@@ -70,7 +60,7 @@
       "url": "https://www.youtube.com/shorts/aafMhxJJKn0",
       "published": "2026-12-28T18:21:22+00:00",
       "thumb": "https://i2.ytimg.com/vi/aafMhxJJKn0/hqdefault.jpg",
-      "views": 1054,
+      "views": 1056,
       "isShort": true,
       "description": "Estaban profundamente dormidos, sin moverse un centímetro… hasta que sonaron las llaves de la puerta. En medio segundo pasaron de modo siesta a listos para la calle. Estos mantenidos no perdonan un…"
     },
@@ -80,7 +70,7 @@
       "url": "https://www.youtube.com/shorts/QCigsPrgQec",
       "published": "2026-12-26T22:09:55+00:00",
       "thumb": "https://i2.ytimg.com/vi/QCigsPrgQec/hqdefault.jpg",
-      "views": 1022,
+      "views": 1024,
       "isShort": true,
       "description": "Cuentan que los gatos son los mejores compañero de vida. y este es asi, relax total. Suscríbete si te nace, y dale like solo si de verdad te gustó. Aquí nadie obliga a nadie 🐦‍⬛"
     },
@@ -100,7 +90,7 @@
       "url": "https://www.youtube.com/shorts/UcbjP5xcEls",
       "published": "2026-12-25T21:30:22+00:00",
       "thumb": "https://i2.ytimg.com/vi/UcbjP5xcEls/hqdefault.jpg",
-      "views": 1020,
+      "views": 1023,
       "isShort": true,
       "description": "El cachorrito dorado salió de paseo de noche, encontró una vaina seca casi más grande que él y decidió llevarla orgulloso directo para la casa… claro, como él no barre ni limpia. Yo cargo la bolsa,…"
     },
@@ -110,7 +100,7 @@
       "url": "https://www.youtube.com/shorts/PDfhV-Qp71I",
       "published": "2026-12-25T18:15:17+00:00",
       "thumb": "https://i1.ytimg.com/vi/PDfhV-Qp71I/hqdefault.jpg",
-      "views": 1895,
+      "views": 1898,
       "isShort": true,
       "description": "Los hijos no hacen caso, y la mamá haciendo yoga. El cachorrito café sigue entretenido mordisqueando palitos y hojas secas, aunque le diga que no. Y mientras tanto la mamá, toda una mantenida, se…"
     },
@@ -130,7 +120,7 @@
       "url": "https://www.youtube.com/shorts/nJxmQY5zHF8",
       "published": "2026-12-24T23:01:11+00:00",
       "thumb": "https://i3.ytimg.com/vi/nJxmQY5zHF8/hqdefault.jpg",
-      "views": 1198,
+      "views": 1200,
       "isShort": true,
       "description": "Aquí está el mantenido, boca arriba en la hamaca de la ventana, con una pata agarrada al cordón y la boca abierta, dormido como si no tuviera ninguna preocupación. Y al final se estira con todas las…"
     },
@@ -153,6 +143,16 @@
       "views": 1037,
       "isShort": true,
       "description": "Entré al galpón y esto estaba lleno de pollitos: unos sentados, otros comiendo y otros mirándome como si ya fueran de la familia. Muy bonitos y todo, no lo niego… pero mantenerlos a todos es…"
+    },
+    {
+      "id": "x4uLTZfwbhA",
+      "title": "Me persiguen y quieren entrar a la manada 🐔 #Shorts #gallinas",
+      "url": "https://www.youtube.com/shorts/x4uLTZfwbhA",
+      "published": "2026-12-23T17:00:25+00:00",
+      "thumb": "https://i1.ytimg.com/vi/x4uLTZfwbhA/hqdefault.jpg",
+      "views": 791,
+      "isShort": true,
+      "description": "Yo caminando tranquilo por el patio y estas tres gallinas, dos cafés y una negra, detrás de mí como si fueran mi sombra. No sé si me quieren pedir comida, si me están vigilando o si ya decidieron…"
     }
   ]
 }
